@@ -1,0 +1,29 @@
+[Unit]
+Description=Gifts API (Django + Gunicorn)
+After=network.target
+
+[Service]
+Type=simple
+
+# TODO: подставь реальные пути
+WorkingDirectory=PROJECT_DIR/apps/api
+
+# Важно: если используешь apps/api/.env, Django прочитает его автоматически.
+# Здесь Environment полезен, чтобы зафиксировать режим запуска.
+Environment=DJANGO_SETTINGS_MODULE=gifts_api.settings
+
+# TODO: подставь реальные пути до venv
+ExecStart=VENV_DIR/bin/gunicorn gifts_api.wsgi:application \
+  --bind 127.0.0.1:8000 \
+  --workers 3 \
+  --access-logfile - \
+  --error-logfile -
+
+Restart=always
+RestartSec=5
+
+# Не даём сервису писать куда попало
+UMask=007
+
+[Install]
+WantedBy=multi-user.target

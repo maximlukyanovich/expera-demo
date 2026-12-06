@@ -1,0 +1,1404 @@
+{
+  "meta": {
+    "siteName": "Expera",
+    "title": "Expera — Gift Certificates for Experiences",
+    "description": "Curated certificates in ₾ for experiences and activities in Georgia. The perfect gift — redeem when ready."
+  },
+  "video": {
+    "placeholder": "The video will appear here soon.",
+    "fallback": "If the video doesn't load, open it via the link.",
+    "cta": "Watch the video",
+    "loading": "Loading..."
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "switch": "Switch theme: {current}"
+  },
+  "locale": {
+    "ru": "RU",
+    "en": "EN",
+    "ka": "GE",
+    "switch": "Change language: {current}"
+  },
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "howItWorks": "How it works",
+    "partners": "Partners",
+    "faq": "FAQ",
+    "contacts": "Contacts"
+  },
+  "header": {
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "more": "More",
+    "theme": "Theme",
+    "language": "Language"
+  },
+  "support": {
+    "fab": {
+      "ariaLabel": "Help",
+      "title": "Need help?",
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp",
+      "contacts": "All contact options"
+    }
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "suggestions": "Suggest an experience",
+    "catalog": "Catalog",
+    "certificate": "Certificate",
+    "about": "About",
+    "howItWorks": "How it works",
+    "faq": "FAQ",
+    "partners": "Partners",
+    "contacts": "Contacts",
+    "terms": "Terms",
+    "offer": "Public offer",
+    "privacy": "Privacy policy",
+    "refund": "Refund",
+    "delivery": "Delivery",
+    "acceptableUse": "Acceptable use",
+    "checkout": "Certificate checkout"
+  },
+  "selection": {
+    "banner": {
+      "title": "Selecting Service for Certificate",
+      "balance": "Certificate value:",
+      "price": "Service price:",
+      "remainder": "Difference after selection:",
+      "insufficient": "Certificate value is insufficient",
+      "cancel": "Cancel",
+      "backToCertificate": "Back to Certificate"
+    },
+    "errors": {
+      "certificateLoadTitle": "Unable to load certificate",
+      "certificateLoadDescription": "Check the certificate link and try again."
+    },
+    "confirm": {
+      "title": "Confirm Service Selection",
+      "serviceName": "Service:",
+      "peopleCount": "People count:",
+      "price": "Price:",
+      "currentBalance": "Current value:",
+      "newBalance": "New value:",
+      "confirm": "Confirm Selection",
+      "cancel": "Cancel",
+      "confirming": "Confirming..."
+    }
+  },
+  "catalog": {
+    "title": "Catalog",
+    "description": "Browse experiences and open details.",
+    "descriptionSelect": "Select an experience to activate the certificate.",
+    "categoriesAll": "All",
+    "sortLabel": "Sort",
+    "sortByNew": "Newest first",
+    "sortByNewest": "Newest first",
+    "sortByPopularity": "By popularity",
+    "sortByPrice": "By price",
+    "sortByPriceAsc": "Price: low to high",
+    "sortByPriceDesc": "Price: high to low",
+    "sortByRating": "By popularity",
+    "searchLabel": "Search",
+    "searchPlaceholder": "Title, description",
+    "priceLabel": "Price, ₾",
+    "priceFrom": "From",
+    "priceTo": "To",
+    "categoriesLabel": "Categories",
+    "tagsLabel": "Themes",
+    "subcategoriesLabel": "Subcategories",
+    "subcategoriesHint": "Select a category to see subcategories.",
+    "filtersToggle": "Filters",
+    "filtersAll": "All",
+    "filtersReset": "Reset",
+    "applyFilters": "Apply",
+    "removeFilter": "Remove",
+    "viewLabel": "View mode",
+    "viewGrid": "Grid",
+    "viewList": "List",
+    "resultsCount": "Showing {shown} of {total}",
+    "cityLabel": "City",
+    "languagesLabel": "Languages",
+    "availabilityLabel": "Availability",
+    "availabilityYearRound": "Year-round",
+    "availabilitySeasonal": "Seasonal",
+    "seasonsLabel": "Seasons",
+    "peopleLabel": "People",
+    "peopleCount": "{value} ppl",
+    "filtersBadgeSearch": "Search: {value}",
+    "filtersBadgePrice": "Price: {min}–{max}",
+    "filtersBadgeCity": "City: {value}",
+    "filtersBadgeTag": "Theme: {value}",
+    "filtersBadgeSubcategory": "Subcategory: {value}",
+    "filtersBadgeAvailability": "Availability: {value}",
+    "filtersBadgeSeason": "Season: {value}",
+    "filtersBadgePeople": "{value} ppl",
+    "badgeTitleCity": "City: {value}",
+    "badgeTitleRating": "Rating: {value}",
+    "badgeTitleCategory": "Category: {value}",
+    "badgeTitleDuration": "Duration: {value}",
+    "badgeTitleSeason": "Seasonality: {value}",
+    "badgeTitlePeople": "People: {value}",
+    "badgeTitlePrice": "Price: {value}",
+    "emptyTitle": "Nothing found",
+    "emptyDescription": "There is nothing to display yet. Try again later or adjust your search.",
+    "emptyAction": "Back to home",
+    "suggestAction": "Suggest a new one",
+    "suggestPrompt": "Didn’t find the right experience?",
+    "suggestCta": "Suggest yours",
+    "loading": "Loading experiences…",
+    "loadMore": "Load more",
+    "showMore": "Show more",
+    "loadingMore": "Loading…",
+    "shownAll": "You’ve reached the end",
+    "choose": "Select",
+    "choosing": "Selecting…",
+    "buyAsGift": "Buy as a gift",
+    "errorTitle": "Loading error",
+    "errorDefault": "Failed to load data. Please try again later.",
+    "minutesShort": "min",
+    "hoursShort": "h",
+    "resultsTitle": "Experiences",
+    "city": {
+      "tbilisi": "Tbilisi",
+      "batumi": "Batumi"
+    },
+    "language": {
+      "ru": "Russian",
+      "en": "English",
+      "ka": "Georgian"
+    },
+    "season": {
+      "winter": "Winter",
+      "spring": "Spring",
+      "summer": "Summer",
+      "autumn": "Autumn"
+    },
+    "durationFrom": "from {value}",
+    "priceFromValue": "from {value}"
+  },
+  "experience": {
+    "details": "Details",
+    "processTitle": "More about it",
+    "locationTitle": "Location",
+    "meetingPointTitle": "Meeting point",
+    "meetingPointAddressTitle": "Meeting point",
+    "activityAreaTitle": "Activity area",
+    "locationMapTitle": "Meeting point map",
+    "mapAction": "Open map",
+    "locationApproxNote": "Approximate location",
+    "mapPointNote": "Map pin: meeting point",
+    "locationExactNote": "Exact address is available after certificate activation.",
+    "locationClarifyWithPartner": "Please confirm the exact time and location with the partner when booking.",
+    "copyAddress": "Copy address",
+    "showMap": "Show map",
+    "hideMap": "Hide map",
+    "copied": "Copied",
+    "copyFailed": "Copy failed",
+    "includesTitle": "What’s included",
+    "optionsTitle": "Options",
+    "availabilityTitle": "Seasonality",
+    "languagesTitle": "Service languages",
+    "partnerTitle": "Partner",
+    "reviewsTitle": "Reviews",
+    "reviewsEmpty": "No reviews yet",
+    "reviewRating": "Rating: {value}",
+    "peopleLabel": "{value} people",
+    "peopleLabelUpTo": "up to {value} people",
+    "peopleLabelAny": "By arrangement",
+    "selectPeopleCount": "Select number of people",
+    "discountLabel": "{value}% discount",
+    "ratingLabel": "Rating",
+    "categoriesLabel": "Categories",
+    "promoValidUntilLabel": "Discount until",
+    "mediaTitle": "Media",
+    "galleryOpen": "View photos",
+    "galleryPrev": "Previous photo",
+    "galleryNext": "Next photo",
+    "galleryCounter": "{current} / {total}",
+    "language": {
+      "ru": "Russian",
+      "en": "English",
+      "ka": "Georgian"
+    },
+    "city": {
+      "tbilisi": "Tbilisi",
+      "batumi": "Batumi"
+    },
+    "providerLabel": "Service provided by",
+    "cityLabel": "City",
+    "durationLabel": "Duration",
+    "minutesShort": "min",
+    "hoursShort": "h",
+    "priceLabel": "Price",
+    "note": "The service price is locked when you buy the certificate.",
+    "variantGroupPeople": "Number of people",
+    "variantGroupDuration": "Duration",
+    "variantGroupFormat": "Format",
+    "variantSurcharge": "+{value} ₾",
+    "variantUnavailable": "unavailable",
+    "variantSummaryLabel": "Option",
+    "servicePage": "Service page"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "This page does not exist or has been moved.",
+    "backHome": "Back to home",
+    "backCatalog": "Go to catalog"
+  },
+  "errorPage": {
+    "title": "Something went wrong",
+    "description": "An error occurred. Try refreshing the page or retry the action.",
+    "retry": "Retry",
+    "backHome": "Back to home"
+  },
+  "certificate": {
+    "title": "Certificate",
+    "status": "Status",
+    "balance": "Service price",
+    "servicePrice": "Service price",
+    "balanceRemaining": "Remaining balance",
+    "validFrom": "Valid from",
+    "expiresAt": "Valid until",
+    "validFromTo": "Valid from {from} to {to}",
+    "expired": "Expired",
+    "notYetValid": "Not active yet",
+    "notYetValidHint": "This certificate will become active on {from}.",
+    "active": "Not activated",
+    "activated": "Activated",
+    "refunded": "Refund completed",
+    "refundedHint": "A refund has been issued for this certificate — activation is no longer available.",
+    "depleted": "Used",
+    "refundRequestTitle": "Refund",
+    "refundRequestCta": "Request a refund",
+    "contactSupport": "Contact support",
+    "termsAndRefundLink": "Terms of use and refund",
+    "validityNote": "The certificate is valid until {at}.",
+    "validityActivateNote": "The certificate is valid until {at}. To use it, activate it before the validity period ends.",
+    "expiredGraceHint": "The certificate expired on {at}. It can no longer be activated or used. If you are the Buyer, you can contact support about a refund within 30 calendar days after expiry; refunds are made per the Refund Policy — normally to the original payment method.",
+    "expiredAfterGraceHint": "The certificate expired on {at}. It can no longer be activated or used. For any certificate-related questions, contact support. A refund after the set period is possible only where required by law, payment-system rules, or a separate Expera/partner decision.",
+    "refundRequestHint": "An ordinary certificate refund is available until the service has been rendered. The request is submitted by the Buyer; the refund is normally made to the original payment method.",
+    "initialAmount": "Purchase amount",
+    "voucherCardTitle": "Service price",
+    "voucherPriceHint": "Fixed at purchase",
+    "voucherService": "Your service",
+    "activationDetailsTitle": "Activation details",
+    "shortCode": "Certificate number",
+    "peopleCount": "People count",
+    "participantsCount": "Participants: {value}",
+    "giftedExperience": "Gifted experience",
+    "selectedExperience": "Selected for activation",
+    "wasReplaced": "The gifted experience was replaced",
+    "senderMessage": "Greeting text",
+    "noMessage": "No message left",
+    "activations": "Activations",
+    "noActivations": "This certificate has no activations yet",
+    "activationStatus": {
+      "activated": "Activated",
+      "booking_confirmed": "Booking confirmed",
+      "booking_declined": "Booking declined",
+      "redeemed": "Redeemed",
+      "no_show": "No-show",
+      "cancelled": "Cancelled"
+    },
+    "lockedPrice": "Locked price",
+    "activatedAt": "Activated",
+    "redeemedAt": "Redeemed",
+    "bookingDate": "Booking date",
+    "serviceDate": "Service date",
+    "nextStep": {
+      "label": "Next step",
+      "booking": "Booking",
+      "receive": "Receiving the service",
+      "guideHintAria": "Go to the “Booking and receiving the service” section"
+    },
+    "redemptionCode": "Activation code",
+    "selectExperience": "Select experience",
+    "changeExperience": "Change experience",
+    "activateCertificate": "Activate certificate",
+    "activateTitle": "Activate certificate",
+    "activateDescription": "After activation, the partner's contacts and a code for booking the selected service are revealed.",
+    "activateConfirmTitle": "Activate the certificate?",
+    "activateConfirmDescription": "Activation reveals the partner's contacts and a code to book the service.\nThe certificate is considered used after the service is delivered or a no-show is correctly recorded.",
+    "activateConfirmCancel": "Cancel",
+    "activateConfirmAction": "Activate certificate",
+    "activateSummaryExperience": "Service",
+    "activateSummaryParticipants": "Participants count",
+    "activateSummaryPrice": "Price",
+    "activateSuccessTitle": "Certificate activated",
+    "selectFirst": "Select an experience first",
+    "notProvided": "Not provided",
+    "chooseExperience": "Choose experience",
+    "activate": "Activate",
+    "activating": "Activating…",
+    "activateError": "Could not activate the certificate. Please try again.",
+    "hintBeforeActivation": "Activate the certificate when you're ready to use the service.",
+    "hintAfterActivation": "Show this code to the partner to book the experience.",
+    "postActivation": {
+      "title": "Booking and receiving the service",
+      "intro": "Below are the steps to book and receive the service.",
+      "step1": "Contact the partner and share the activation code.",
+      "step2": "Agree on the date and time of the service.",
+      "step3": "After the service, the partner confirms completion or marks <noShow>no-show</noShow> if the recipient did not attend.",
+      "noShowFootnoteAria": "Jump to the explanation below",
+      "noShowPolicy": "If a booking is confirmed and the recipient did not attend and did not notify the partner within the agreed deadline or, if none was agreed, at least 24 hours before the booking, a no-show is recorded — the certificate is considered used.",
+      "mapPointNote": "Map pin: meeting point",
+      "detailsTitle": "Booking details",
+      "partnerTitle": "Partner",
+      "partnerNameLabel": "Name",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "additionalDetailsTitle": "Additional details",
+      "addressLabel": "Address",
+      "locationTitle": "Location",
+      "meetingPointLabel": "Meeting point",
+      "venueLabel": "Venue",
+      "locationClarifyWithPartner": "Please confirm the exact time and location with the partner when booking.",
+      "mapAction": "Open map"
+    },
+    "pendingActivationHint": "Complete the current activation before selecting and activating the next service.",
+    "shareTitle": "Share certificate",
+    "shareLanguageLabel": "Certificate language",
+    "shareHint": "Scan the QR code or copy the link.",
+    "shareCopy": "Copy link",
+    "shareAction": "Share",
+    "pdf": {
+      "action": "PDF"
+    },
+    "purchaseBannerTitle": "Certificate issued!",
+    "purchaseBannerCertificate": "The certificate will be sent to {recipientEmail} on {validFrom}.",
+    "purchaseBannerConfirmation": "A purchase confirmation has been sent to {buyerEmail}.",
+    "print": {
+      "action": "Print",
+      "metaTitle": "Certificate print view",
+      "metaDescription": "Printable version of an Expera gift certificate.",
+      "heroAlt": "Expera gift certificate",
+      "label": "Expera",
+      "title": "Gift certificate",
+      "serviceFallback": "Gift experience",
+      "validFrom": "Valid from",
+      "validity": "Validity period",
+      "validityValue": "12 months",
+      "qrHint": "Scan the QR code to open the certificate page",
+      "footnote": "* Activation and certificate details are available on the certificate page via QR code.",
+      "steps": {
+        "1": "Open the certificate page via the QR code.",
+        "2": "Activate your certificate.",
+        "3": "After activation, follow the booking steps on the certificate page."
+      },
+      "closeFallbackHint": "The window could not be closed automatically.",
+      "printAgain": "Print again",
+      "back": "Back",
+      "toCertificate": "To certificate"
+    },
+    "viewDetails": "View details",
+    "servicePage": "Service page",
+    "closeModal": "Close",
+    "leaveReview": "Leave a review",
+    "howItWorksNote": "Want to learn more about how certificates work?",
+    "howItWorksLink": "How it works →"
+  },
+  "home": {
+    "eyebrow": "Experiences in Georgia",
+    "title": "Gift certificates for bright experiences in Georgia",
+    "description": "Give emotions, not things — the recipient decides when and how to use the gift.",
+    "ctaPrimary": "View picks",
+    "ctaSecondary": "How it works",
+    "videoTitle": "How the Expera gift certificate works",
+    "videoDescription": "From purchase to experiences — in one minute",
+    "featuredTitle": "Weekly picks",
+    "featuredDescription": "Trusted experiences most often chosen as a gift",
+    "featuredCta": "Open catalog",
+    "suggestPrompt": "Didn’t find the right experience?",
+    "suggestCta": "Suggest yours",
+    "howTitle": "How it works",
+    "how1": {
+      "title": "Select a gift",
+      "description": "Browse the <catalogLink>Expera catalog</catalogLink> and choose an experience for the recipient."
+    },
+    "how2": {
+      "title": "Open the certificate page",
+      "description": "Follow the link in the certificate to manage it."
+    },
+    "how3": {
+      "title": "Activate the certificate",
+      "description": "Activate the certificate when you're ready to use the service."
+    },
+    "how4": {
+      "title": "Contact the partner",
+      "description": "Share the activation code with the partner to confirm your booking."
+    },
+    "how5": {
+      "title": "Receive the service",
+      "description": "Coordinate with the partner on a convenient date and enjoy the experience."
+    },
+    "how6": {
+      "title": "One certificate — one service",
+      "description": "A certificate for the service chosen at purchase, at a fixed price; valid for 12 months."
+    },
+    "howTrustItems": [
+      "🎁 A real experience as a gift",
+      "⏳ No rush — the certificate is valid for 12 months",
+      "💳 Fair price — no surcharges or hidden terms"
+    ],
+    "benefits": {
+      "title": "Why Expera is convenient and safe",
+      "items": [
+        {
+          "title": "No fixed dates",
+          "description": "The recipient chooses when to use the gift."
+        },
+        {
+          "title": "Fixed price",
+          "description": "The price is locked at purchase — nothing extra to pay."
+        },
+        {
+          "title": "Direct partner contact",
+          "description": "After activation of the certificate, you contact the partner directly."
+        },
+        {
+          "title": "Instant delivery",
+          "description": "The e-certificate arrives by email instantly or on the date you choose."
+        },
+        {
+          "title": "Local experiences",
+          "description": "We work with local partners in Georgia."
+        }
+      ]
+    },
+    "geo": {
+      "title": "Where experiences are available",
+      "description": "The catalog is actively growing. Some experiences are already available, others are still onboarding.",
+      "batumi": "🟡 Batumi — catalog is being filled",
+      "tbilisi": "✅ Tbilisi — expanding actively",
+      "note": "We keep expanding the geography and adding new experiences."
+    },
+    "partners": {
+      "title": "Do you provide experiences?",
+      "description": "Join Expera and get customers with no subscription fees or upfront payments.",
+      "cta": "Become a partner →"
+    },
+    "faq": {
+      "title": "Still have questions?",
+      "cta": "Go to FAQ"
+    }
+  },
+  "contacts": {
+    "meta": {
+      "title": "Contacts",
+      "description": "We’re here to help and answer questions from users and partners."
+    },
+    "title": "Contacts",
+    "description": "We’re here to help and answer questions from users and partners.",
+    "channels": {
+      "title": "Contact options",
+      "messengersLabel": "Messengers",
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp",
+      "emailLabel": "Email",
+      "helloLabel": "General",
+      "supportLabel": "Support",
+      "partnersLabel": "Partners",
+      "phoneLabel": "Phone",
+      "respondWithin": "We usually respond within 24 hours",
+      "supportHoursLabel": "Customer support hours:",
+      "supportHoursValue": "Monday–Friday, {from}–{to} ({timezone})",
+      "orFillForm": "Or fill out <link>the contact form</link>."
+    },
+    "about": {
+      "title": "About Expera",
+      "text": "Expera is a platform for purchasing gift certificates for experiences in Georgia. Payments are processed securely on the bank’s payment page."
+    },
+    "form": {
+      "title": "Write to us",
+      "description": "Fill out the form — we’ll get back after reviewing your request.",
+      "nameLabel": "Name",
+      "namePlaceholder": "How should we address you",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@example.com",
+      "typeLabel": "Request type",
+      "typePlaceholder": "Select a type",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Briefly describe your question or proposal",
+      "note": "We respond in order and keep you updated.",
+      "submit": "Send",
+      "confirmTitle": "Submit suggestion?",
+      "confirmDescription": "After submission, the suggestion will go to moderation.",
+      "confirmCancel": "Cancel",
+      "confirmAction": "Confirm submit",
+      "submitting": "Sending…",
+      "successTitle": "Message sent",
+      "successDescription": "We’ve received your request and will contact you.",
+      "errorTitle": "Unable to send",
+      "errorDescription": "Please try again later.",
+      "errors": {
+        "formHasErrors": "Please check required fields",
+        "required": "This field is required",
+        "email": "Enter a valid email",
+        "endpointMissing": "The form is temporarily unavailable. Please try later."
+      },
+      "types": [
+        {
+          "value": "hello",
+          "label": "General"
+        },
+        {
+          "value": "support",
+          "label": "Support"
+        },
+        {
+          "value": "refund",
+          "label": "Refund request"
+        },
+        {
+          "value": "partners",
+          "label": "Partnership"
+        }
+      ],
+      "refund": {
+        "sectionTitle": "Refund request details",
+        "certificateIdLabel": "Certificate number",
+        "certificateIdPlaceholder": "Shown on the certificate",
+        "purchaseEmailLabel": "Email used for the purchase",
+        "purchaseEmailPlaceholder": "buyer@example.com",
+        "purchaseDateLabel": "Purchase date",
+        "purchaseDatePlaceholder": "Pick a date",
+        "purchaseAmountLabel": "Amount, GEL",
+        "purchaseAmountPlaceholder": "250",
+        "reasonLabel": "Reason",
+        "reasonPlaceholder": "Choose a reason",
+        "reasonHint": "You do not have to give a reason to withdraw within 14 days of the purchase.",
+        "reasons": [
+          {
+            "value": "duplicate_charge",
+            "label": "Duplicate charge"
+          },
+          {
+            "value": "not_received",
+            "label": "Certificate not received"
+          },
+          {
+            "value": "service_unavailable",
+            "label": "Service unavailable"
+          },
+          {
+            "value": "statutory_withdrawal",
+            "label": "Withdrawal from the purchase (within 14 days)"
+          },
+          {
+            "value": "other",
+            "label": "Other"
+          }
+        ],
+        "methodNote": "Refunds are normally paid back to the payment method used for the purchase. If that is technically impossible, we will agree another lawful method with you."
+      },
+      "partners": {
+        "sectionTitle": "Company details",
+        "companyNameLabel": "Company name",
+        "companyNamePlaceholder": "e.g. Tbilisi Spa Studio",
+        "websiteLabel": "Website or social links",
+        "websitePlaceholder": "https://… or @handle",
+        "phoneLabel": "Phone",
+        "phonePlaceholder": "+995 …",
+        "cityLabel": "City",
+        "cityPlaceholder": "Tbilisi, Batumi, etc.",
+        "serviceCategoryLabel": "Service category",
+        "serviceCategoryPlaceholder": "SPA, activities, tours, etc."
+      }
+    },
+    "legal": {
+      "title": "Documents",
+      "offer": "Public offer",
+      "privacy": "Privacy policy",
+      "refund": "Refund policy",
+      "delivery": "Delivery policy",
+      "acceptableUse": "Acceptable use",
+      "operatorTitle": "Legal information",
+      "operatorAddress": "Address",
+      "operatorTaxId": "Identification number",
+      "cardDescriptor": "On your bank statement the payment appears as: {descriptor}"
+    }
+  },
+  "footer": {
+    "home": "Home",
+    "about": "About",
+    "howItWorks": "How it works",
+    "faq": "FAQ",
+    "partners": "Partners",
+    "contacts": "Contacts",
+    "terms": "Terms",
+    "offer": "Public offer",
+    "privacy": "Privacy",
+    "refund": "Refund",
+    "delivery": "Delivery",
+    "acceptableUse": "Acceptable use",
+    "suggestions": "Can’t find it?",
+    "rights": "© Expera. All rights reserved.",
+    "operatedByShort": "Operated by {name}",
+    "taxIdShort": "Identification number: {taxId}"
+  },
+  "suggestions": {
+    "title": "Didn’t find the right gift?",
+    "subtitle": "Vote for ideas or suggest your own",
+    "searchLabel": "Search",
+    "searchPlaceholder": "Title or description",
+    "sortLabel": "Sort",
+    "sortTrending": "By interest",
+    "sortNew": "Newest first",
+    "filtersToggle": "Filters",
+    "filtersReset": "Reset",
+    "citiesLabel": "Cities",
+    "categoriesLabel": "Categories",
+    "interestLabel": "Interest level",
+    "popularityLabel": "Popularity",
+    "popularBadge": "Popular",
+    "voteAction": "I want this",
+    "voteLoading": "Saving…",
+    "voteSuccess": "Interest noted",
+    "voteErrorTitle": "Unable to save",
+    "voteError": "Please try again later.",
+    "listEmptyTitle": "No matching ideas yet",
+    "listEmptyDescription": "Try changing filters or submit your own idea.",
+    "listEmptyAction": "Suggest an experience",
+    "addedTitle": "Already added from user requests",
+    "addedDescription": "These ideas have already been implemented and added to the catalog.",
+    "addedLoadMore": "Show more",
+    "addedLoading": "Loading…",
+    "addedError": "Unable to load more. Please try again later.",
+    "addedLimitHint": "Showing {limit} ideas per batch",
+    "addedLink": "View experience",
+    "carouselPrev": "Previous slide",
+    "carouselNext": "Next slide",
+    "submitCtaTitle": "Can’t find the experience you need?",
+    "submitCtaDescription": "Suggest your own and we’ll review it.",
+    "submitCtaAction": "Suggest",
+    "statuses": {
+      "new": "New",
+      "review": "Under review",
+      "planned": "Planned",
+      "added": "Added",
+      "rejected": "Rejected"
+    },
+    "interestLevels": {
+      "NEW": "New",
+      "LOW": "Low interest",
+      "MEDIUM": "Medium interest",
+      "HIGH": "High interest"
+    },
+    "form": {
+      "title": "Suggest a new one",
+      "description": "Tell us what’s missing and we’ll add it to the roadmap.",
+      "titleLabel": "Title",
+      "titlePlaceholder": "For example: wine tasting tour",
+      "descriptionLabel": "Description",
+      "descriptionPlaceholder": "Briefly describe the idea",
+      "emailLabel": "Your email",
+      "emailPlaceholder": "We'll reach out if needed",
+      "cityLabel": "City",
+      "categoryLabel": "Category",
+      "allowOtherLabel": "Custom category",
+      "otherLabel": "Other",
+      "otherPlaceholder": "Describe your category",
+      "submit": "Send",
+      "submitting": "Sending…",
+      "confirmTitle": "Confirm suggestion submission?",
+      "confirmDescription": "After submission, the suggestion will go to moderation.",
+      "confirmCancel": "Cancel",
+      "confirmAction": "Confirm submit",
+      "successTitle": "Thank you!",
+      "successDescription": "We received your request and will review it.",
+      "successHint": "Want to vote for other ideas?",
+      "duplicateTitle": "Looks like it was suggested before",
+      "duplicateDescription": "We added your interest to the existing request.",
+      "errorTitle": "Failed to submit",
+      "errorDescription": "Please try again later.",
+      "errors": {
+        "formHasErrors": "Please check required fields",
+        "required": "Required field",
+        "citiesRequired": "Select at least one city"
+      }
+    }
+  },
+  "reviewForm": {
+    "metaTitle": "Leave a review",
+    "metaDescription": "Share your feedback on the experience from your certificate.",
+    "title": "Leave a review",
+    "description": "Tell us about your experience after redeeming the certificate.",
+    "serviceLabel": "Delivered service",
+    "serviceHeading": "Service",
+    "servicePlaceholder": "Select a service",
+    "serviceDeliveredAt": "Delivered on {date}",
+    "serviceAlreadyReviewed": "review already submitted",
+    "noDeliveredServices": "There are no delivered services for this certificate yet.",
+    "noAvailableServices": "Reviews have already been left for all delivered services.",
+    "authorLabel": "Your name",
+    "authorPlaceholder": "How should we address you",
+    "emailLabel": "Your email",
+    "emailPlaceholder": "We'll reach out if needed",
+    "ratingLabel": "Rating",
+    "ratingPlaceholder": "Select a rating",
+    "commentLabel": "Comment",
+    "commentPlaceholder": "Tell us how it went",
+    "submit": "Submit review",
+    "submitting": "Submitting…",
+    "cancel": "Cancel",
+    "confirmTitle": "Confirm review submission?",
+    "confirmDescription": "Your review will be sent for moderation and published after approval.",
+    "confirmCancel": "Cancel",
+    "confirmAction": "Submit review",
+    "successTitle": "Thanks for your review!",
+    "successDescription": "We received your review and sent it for moderation.",
+    "pendingHint": "After moderation, your review will appear on the experience page.",
+    "backToCertificate": "Back to certificate",
+    "errorTitle": "Failed to submit review",
+    "errorDescription": "Please check your data and try again.",
+    "errors": {
+      "required": "Required field",
+      "serviceRequired": "Please select a delivered service",
+      "ratingRequired": "Please select a rating from 1 to 5"
+    }
+  },
+  "about": {
+    "title": "About",
+    "description": "We curate gift certificates for premium experiences in Georgia."
+  },
+  "terms": {
+    "title": "Terms",
+    "description": "Terms and conditions (placeholder)."
+  },
+  "privacy": {
+    "title": "Privacy",
+    "description": "Privacy policy (placeholder)."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "description": "Answers to popular questions about Expera gift certificates.",
+    "hint1": "A real experience as a gift",
+    "hint2": "No rush — the certificate is valid for 12 months",
+    "hint3": "Fair price — no surcharges or hidden terms",
+    "items": [
+      {
+        "question": "What is an Expera gift certificate?",
+        "answer": "An Expera gift certificate is an electronic certificate for an experience in Georgia.\n\nAt purchase, you can choose the date and time when the certificate will be sent to the recipient. After that moment, the certificate becomes available via its link.\n\nThe service is chosen at purchase and fixed on the certificate."
+      },
+      {
+        "question": "What is no-show?",
+        "answer": "No-show means the booking was confirmed by the partner, but the recipient did not attend and did not notify the partner of a reschedule or cancellation within the agreed deadline (or, if none was agreed, at least 24 hours before the booking).\n\nIn this case, the certificate is considered used."
+      },
+      {
+        "question": "When will the recipient receive the certificate?",
+        "answer": "If you set a date and time, we’ll send the certificate to the recipient at the chosen moment. If you don’t set a date, the certificate will be sent right after purchase.\n\nBefore the start date, the certificate is available via the secret link in view-only mode, while actions (service selection and activation) are unavailable."
+      },
+      {
+        "question": "Can I change the selected service?",
+        "answer": "The service is chosen at purchase and fixed on the certificate — it cannot be changed.\n\nIf the selected service becomes unavailable at the partner, we refund the payment per the [Refund Policy](/refund) or, by agreement with the recipient, issue a new certificate for another service priced no higher than the amount paid. This is not a free exchange and creates no monetary balance."
+      },
+      {
+        "question": "What does \"activate the certificate\" mean?",
+        "answer": "Activating the certificate starts using the gift.\n\nAfter activation:\n\n- the partner's contacts are revealed;\n- the booking process begins;\n- the certificate is considered used after the service is delivered or a no-show is correctly recorded."
+      },
+      {
+        "question": "Is activation of the certificate the same as booking?",
+        "answer": "Activation of the certificate starts the booking process, but it does not choose the date by itself.\n\nAfter activation of the certificate, you contact the partner and agree on the date and time of the service."
+      },
+      {
+        "question": "How does the booking process work?",
+        "answer": "After certificate activation:\n\n- you receive the partner’s contacts and the activation code;\n- you contact the partner and share that code;\n- you agree on the date and time;\n- the partner confirms the booking."
+      },
+      {
+        "question": "What if I can't attend the service?",
+        "answer": "Cancellation or rescheduling is discussed directly with the partner during booking. Notify the partner in advance — within the agreed deadline, or at least 24 hours before the booking if none was agreed.\n\nIf the booking was confirmed but you did not show up and did not notify, a no-show is recorded and the certificate is considered used."
+      },
+      {
+        "question": "Does the certificate have an expiration date?",
+        "answer": "Yes. The certificate is valid for 12 months from the Start date set at purchase (if no date is set — from the purchase moment).\n\nDuring this period you can activate the certificate at any time. The certificate is for one service.\n\nAfter the validity period ends, the certificate can no longer be activated or used. The payment can be refunded within 30 calendar days after expiry per the [Refund Policy](/refund)."
+      },
+      {
+        "question": "Can I return the certificate?",
+        "answer": "Whether a refund is available depends on whether the service has been rendered.\n\nBefore activation of the certificate, a refund is possible per the [Refund Policy](/refund).\n\nAfter activation of the certificate but before the service is rendered, the Buyer may request a refund within 14 (fourteen) calendar days from the purchase date in accordance with the laws of Georgia.\n\nAfter the service has been rendered, no refund is issued, except in the cases provided by the laws of Georgia."
+      },
+      {
+        "question": "Where does the service take place and why isn't the exact address shown?",
+        "answer": "Before activation of the certificate, we show the approximate location to maintain flexibility and partner security.\n\nExact information and address become available after certificate activation."
+      },
+      {
+        "question": "Who confirms the booking and service delivery?",
+        "answer": "The partner — the experience provider — confirms both booking and service delivery.\n\nThe partner accepts the certificate by code and confirms the service completion."
+      },
+      {
+        "question": "Who should I contact if I have questions?",
+        "answer": "If your question is about the certificate or the Expera website — contact our support.\n\nIf your question is about the date, time, or service details — after activation of the certificate, it’s best to contact the partner directly."
+      }
+    ]
+  },
+  "partner": {
+    "contactType": {
+      "phone": "Phone",
+      "email": "Email",
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram",
+      "other": "Contact"
+    },
+    "redeemMeta": {
+      "title": "Partner: code check",
+      "description": "Check activation code and open booking confirmation page."
+    },
+    "activationMeta": {
+      "title": "Partner: booking",
+      "description": "Confirm booking and mark final service outcome."
+    },
+    "signPage": {
+      "metaTitle": "Sign partnership agreement",
+      "metaDescription": "Electronically sign your partnership agreement with Expera.",
+      "title": "Sign the agreement",
+      "description": "Review the agreement, fill in your details and sign. After signing the document will be available for download.",
+      "jumpToForm": "Fill in the details",
+      "jumpToDocument": "Back to the agreement",
+      "loading": "Loading agreement…",
+      "language": {
+        "ariaLabel": "Agreement language",
+        "en": "EN",
+        "ru": "RU",
+        "ka": "KA"
+      },
+      "disclaimer": {
+        "en": "The agreement will be executed in English. The Russian and Georgian versions are provided for reference only.",
+        "ru": "Соглашение будет оформлено на английском языке. Русская и грузинская версии предоставлены только для ознакомления.",
+        "ka": "ხელშეკრულება გაფორმდება ინგლისურად. რუსული და ქართული ვერსიები მოწოდებულია მხოლოდ გაცნობის მიზნით."
+      },
+      "form": {
+        "legalName": "Legal name / Individual entrepreneur full name",
+        "legalNameHint": "Party to the agreement: the full company name or the individual entrepreneur’s full name. Please enter your details in English.",
+        "companyName": "Company / brand",
+        "taxId": "Identification number",
+        "taxIdHint": "Identification number of the company or individual entrepreneur, as shown in the extract from the entrepreneurs registry.",
+        "legalAddress": "Legal address",
+        "legalAddressHint": "Registered address of the company or individual entrepreneur — as shown in the extract from the entrepreneurs registry. Shown to buyers as the seller's legal address; it is not part of the agreement text.",
+        "partnerName": "Name of the signatory",
+        "partnerNameHint": "Fill in if the agreement is signed by a company representative.",
+        "partnerPosition": "Position / title",
+        "email": "Email",
+        "emailTooltip": "We will send a copy of the signed agreement and new booking notifications to this address.",
+        "emailTooltipAria": "Email hint",
+        "invalidEmail": "Enter a valid email address.",
+        "signature": "Signature",
+        "signatureHint": "Sign using your mouse or touch screen.",
+        "signatureRequired": "Please draw your signature.",
+        "clearSignature": "Clear",
+        "agree": "I agree to the terms of the agreement",
+        "agreeRequired": "Please confirm that you agree to the terms.",
+        "requiredField": "This field is required.",
+        "previewBtn": "Preview",
+        "signBtn": "Sign"
+      },
+      "previewDialog": {
+        "title": "Agreement preview",
+        "close": "Close"
+      },
+      "confirmDialog": {
+        "title": "Sign the agreement?",
+        "description": "After signing the data cannot be changed. The signed PDF will be immediately available for download and sent to the email address you provided.",
+        "nonLatinWarning": "We recommend entering your details in Latin script — the agreement is legally executed in English.",
+        "cancel": "Cancel",
+        "confirm": "Sign"
+      },
+      "signed": {
+        "statusLabel": "Status",
+        "statusValue": "Signed",
+        "signedAtLabel": "Signed",
+        "viewBtn": "Open PDF",
+        "downloadBtn": "Download PDF",
+        "downloadBtnDisabledHint": "Available after the agreement is signed",
+        "description": "The agreement has been signed. Use the buttons above to open or download the PDF."
+      },
+      "toasts": {
+        "signed": "Agreement signed. Thank you!"
+      },
+      "errors": {
+        "invalidToken": "This link is invalid or has expired.",
+        "alreadySigned": "This agreement has already been signed.",
+        "generic": "Something went wrong. Please try again."
+      },
+      "demoSignedHint": "Demo version: signing was not saved. After a page refresh the agreement is unsigned again."
+    },
+    "status": {
+      "activated": "Activated",
+      "booking_confirmed": "Booking confirmed",
+      "booking_declined": "Booking declined",
+      "redeemed": "Service delivered",
+      "no_show": "No-show",
+      "cancelled": "Cancelled"
+    },
+    "errors": {
+      "invalid_code": "Code not found. Please check and try again.",
+      "expired": "The certificate has expired.",
+      "already_redeemed": "This activation is already completed.",
+      "invalid_state": "This action is not allowed for the current status.",
+      "invalid_token": "This link is invalid or expired.",
+      "reason_required": "Select a no-show reason.",
+      "throttled": "Too many requests. Please try later.",
+      "unknown": "Unable to complete the action. Please retry."
+    },
+    "redeemPage": {
+      "title": "Activation code check",
+      "description": "Enter the code shown by the customer to open booking page.",
+      "codeLabel": "Activation code",
+      "codePlaceholder": "Example: 123456",
+      "checkAction": "Check",
+      "checking": "Checking…",
+      "errorTitle": "Unable to verify code",
+      "summaryDescription": "Review details and open secure booking page.",
+      "city": "City",
+      "price": "Amount",
+      "serviceLink": "Service page",
+      "openBookingPage": "Open booking page"
+    },
+    "activationPage": {
+      "title": "Booking confirmation",
+      "description": "Confirm booking and then mark delivered service result.",
+      "summaryDescription": "Activation details via secure link",
+      "city": "City",
+      "price": "Amount",
+      "serviceLink": "Service page",
+      "people": "People",
+      "activatedAt": "Activated at",
+      "lastActionAt": "Last action",
+      "softOverdue": "{days} days ago",
+      "notAvailable": "—",
+      "actionsTitle": "Actions",
+      "actionsDescription": "Actions depend on current status.",
+      "confirmBooking": "Confirm booking",
+      "declineBooking": "Decline",
+      "redeem": "Confirm delivery",
+      "noShow": "Customer no-show",
+      "noShowGraceHint": "Customer didn't come but can come another time? Reschedule the booking — the value won't be consumed. \"Customer no-show\" consumes the value and creates a payout to you.",
+      "readonlyMessage": "Activation is finalized. No further actions available.",
+      "confirmBookingDialogTitle": "Confirm booking?",
+      "confirmBookingDialogDescription": "Confirm that booking is agreed with customer.",
+      "redeemDialogTitle": "Confirm service delivery?",
+      "redeemDialogDescription": "Once confirmed, the service will be marked as delivered and the paid amount will be transferred to the partner's payout.",
+      "declineDialogTitle": "Decline booking",
+      "declineDialogDescription": "Provide decline reason (optional).",
+      "declineReasonLabel": "Reason",
+      "declineReasonPlaceholder": "For example, no available slots",
+      "noShowDialogTitle": "Mark no-show",
+      "noShowDialogDescription": "Select reason and add comment if required.",
+      "noShowReasonLabel": "No-show reason",
+      "noShowReasonPlaceholder": "Select a reason",
+      "noShowCommentLabel": "Comment",
+      "noShowCommentPlaceholder": "Add comment",
+      "noShowCommentRequired": "Comment is required for selected reason.",
+      "actionErrorTitle": "Unable to complete action",
+      "loadErrorTitle": "Unable to load activation",
+      "loadErrorDescription": "Check the link and try again.",
+      "invalidTokenTitle": "Invalid link",
+      "invalidTokenDescription": "Token is missing or expired.",
+      "cancel": "Cancel",
+      "confirm": "Confirm",
+      "saving": "Saving…",
+      "bookingDate": "Booking date",
+      "bookingDateLabel": "Visit date and time",
+      "bookingDateRequired": "Select visit date and time",
+      "bookingDatePlaceholder": "Select date and time",
+      "rescheduleBooking": "Change booking date",
+      "rescheduleBookingDialogTitle": "Change booking date?",
+      "rescheduleBookingDialogDescription": "Enter the new visit date and time."
+    }
+  },
+  "partners": {
+    "hero": {
+      "title": "For partners",
+      "subtitle": "We invite local services and specialists to become partners of the platform.",
+      "ctaPrimary": "Send a request"
+    },
+    "idea": {
+      "title": "The idea",
+      "steps": {
+        "catalog": "Your service in the catalogue",
+        "gift": "Someone buys it as a gift",
+        "visit": "The recipient comes to you"
+      }
+    },
+    "audience": {
+      "title": "Who this is for",
+      "items": {
+        "spa": "SPA, massage, wellness services",
+        "active": "Active experiences",
+        "tours": "Excursions and tours",
+        "photo": "Photo sessions",
+        "sport": "Sports and outdoor activities",
+        "other": "Other gift experiences"
+      }
+    },
+    "video": {
+      "title": "How partnership works",
+      "description": "A short video on the path from buying a certificate to delivering the service."
+    },
+    "howItWorks": {
+      "title": "How it works",
+      "steps": {
+        "list": "You list your service in the Expera catalogue.",
+        "buy": "A client buys a certificate for your service.",
+        "book": "The client contacts you directly to book the service.",
+        "serve": "You provide the service.",
+        "payout": "We pay out your fee."
+      }
+    },
+    "benefits": {
+      "title": "Why it works for you",
+      "items": {
+        "clients": {
+          "title": "New clients at zero cost",
+          "description": "Expera brings clients — no advertising spend needed."
+        },
+        "result": {
+          "title": "Pay only for results",
+          "description": "Commission is charged only on redeemed certificates — listing your services costs nothing."
+        },
+        "channel": {
+          "title": "Extra sales channel",
+          "description": "Certificates sell online and complement your direct bookings."
+        },
+        "price": {
+          "title": "No price markup",
+          "description": "The client pays the same price as on your menu."
+        }
+      }
+    },
+    "conditions": {
+      "title": "Key conditions",
+      "items": {
+        "payout": "Payment — after confirming service delivery",
+        "commission": "Expera's commission is deducted from the client's payment — nothing to pay separately",
+        "noSubscription": "No subscription fees",
+        "noUpfront": "No upfront payments",
+        "contacts": "Your contacts are hidden until the client activates the certificate",
+        "confirmation": "You confirm each booking yourself",
+        "noShow": "If you confirmed a booking and the client did not attend and did not notify you about rescheduling or cancellation within the agreed deadline (or, if none was agreed, at least 24 hours before the booking), a no-show is recorded: the service is considered rendered and you receive the payout",
+        "pause": "You can temporarily pause service availability"
+      }
+    },
+    "example": {
+      "title": "Example",
+      "certificate": "Massage certificate · 150 ₾",
+      "steps": {
+        "book": "Client contacts you directly and books",
+        "serve": "You provide the service",
+        "payout": "Receive 120 ₾ (Expera commission — 30 ₾)*"
+      },
+      "footnote": "* Commission rate is agreed upon individually."
+    },
+    "quality": {
+      "title": "Quality control",
+      "description": "We care about service quality and partner reputation:",
+      "items": {
+        "feedback": "We collect feedback",
+        "complaints": "We respond to complaints",
+        "suspension": "We temporarily disable services when needed"
+      }
+    },
+    "howToStart": {
+      "title": "How to get started",
+      "text": "Just confirm the partnership — a simple one-page agreement.",
+      "cta": "Send a request"
+    },
+    "contacts": {
+      "title": "Contact",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "phoneNote": "Telegram, WhatsApp"
+    },
+    "pitch": {
+      "headerTitle": "Expera — a gift certificate platform for services in Georgia"
+    }
+  },
+  "actions": {
+    "back": "Back",
+    "close": "Close",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "reset": "Reset"
+  },
+  "checkout": {
+    "paymentNotice": "Payment will be completed on the bank’s secure page.",
+    "legalAcceptance": "By placing the order, you accept the terms of the <offer>Public Offer</offer> and the <refund>Refund Policy</refund>.",
+    "paymentNoticeLoading": "Checking payment mode…",
+    "paymentNoticeProvider": "Payment will be completed on the bank’s secure page.",
+    "paymentNoticeStub": "Payment will be processed on the bank’s secure page.",
+    "title": "Checkout",
+    "metaTitle": "Buy Certificate — Expera",
+    "metaDescription": "Get a gift certificate for an experience.",
+    "orderSummaryTitle": "Your Gift",
+    "experienceLabel": "Experience",
+    "optionLabel": "Option",
+    "providerLabel": "Seller",
+    "priceLabel": "Price",
+    "validityLabel": "Valid for",
+    "validity": "12 months",
+    "currency": "₾",
+    "people": "{count} people",
+    "formTitle": "Delivery details",
+    "buyerEmailLabel": "Your email",
+    "buyerEmailPlaceholder": "Enter your email",
+    "buyerEmailHint": "We'll send the purchase confirmation here.",
+    "recipientSameCheckbox": "Recipient is me (same email)",
+    "recipientEmailLabel": "Recipient's email",
+    "recipientEmailPlaceholder": "Enter recipient's email",
+    "recipientEmailHint": "We will email the certificate to this address at the selected time.",
+    "recipientNameLabel": "Recipient's name",
+    "recipientNameHint": "Shown on the certificate — check it in the preview.",
+    "recipientNameHintAria": "About the recipient's name",
+    "recipientNamePlaceholder": "Enter recipient's name",
+    "senderMessageLabel": "Greeting text",
+    "senderMessagePlaceholder": "Enter a greeting or wish",
+    "senderMessageMaxHint": "Up to {max} characters",
+    "senderMessageSensitiveHint": "The recipient will see this message and it is printed on the certificate. Please do not include information about health, religious beliefs or other specially sensitive matters.",
+    "senderMessageSensitiveHintAria": "About the gift message",
+    "certificateLanguageLabel": "Certificate language",
+    "certificateLanguageHint": "This is the language the recipient will see when opening the certificate link from the email.",
+    "selectDatePlaceholder": "Select date and time",
+    "validFromLabel": "Delivery date & time",
+    "validFromHint": "If not set, we'll send the certificate immediately.",
+    "earlyPerformanceConsentLabel": "I agree that the service may be provided before the 14-day withdrawal period expires; once the service has been fully provided, the right of withdrawal is lost.",
+    "previewButton": "Preview certificate",
+    "submitButton": "Pay",
+    "submitting": "Processing…",
+    "previewTitle": "Certificate Preview",
+    "previewNotice": "We will email the certificate to the recipient at the selected time.",
+    "previewFrom": "From:",
+    "previewTo": "To:",
+    "previewMessage": "Message:",
+    "previewExperience": "Experience:",
+    "previewAmount": "Amount:",
+    "previewClose": "Close",
+    "successTitle": "Certificate purchased!",
+    "successDescription": "We'll send the certificate to {recipientEmail} on {validFrom}. A confirmation was sent to {buyerEmail}.",
+    "successRedirectIn": "Automatic redirect to the certificate page in {seconds} sec.",
+    "successGoToCertificate": "Go to certificate",
+    "errorTitle": "Purchase failed",
+    "errorDescription": "Please check your details and try again.",
+    "notFoundTitle": "Experience not found",
+    "notFoundDescription": "Could not load the selected experience. Please choose from the catalog.",
+    "backToCatalog": "Back to catalog",
+    "accessNote": "The certificate will be available to the recipient from the start time. Before that, certificate actions are unavailable.",
+    "stubNotice": "Payment will be processed on the bank’s secure page.",
+    "confirmTitle": "Confirm payment",
+    "confirmDescription": "You are purchasing a certificate for {price} ₾. Please review the details before proceeding.",
+    "confirmCancel": "Cancel",
+    "confirmPay": "Pay {price} ₾",
+    "validation": {
+      "formHasErrors": "Please check required fields",
+      "buyerEmailRequired": "Please enter your email",
+      "buyerEmailInvalid": "Invalid email address",
+      "recipientEmailRequired": "Please enter recipient's email",
+      "recipientEmailInvalid": "Invalid recipient email address",
+      "senderMessageTooLong": "Text must be {max} characters or fewer"
+    },
+    "seller": {
+      "taxIdLabel": "Identification number",
+      "legalAddressLabel": "Registered address"
+    }
+  },
+  "checkoutReturn": {
+    "title": "Checking payment",
+    "pending": "Please wait — confirming payment…",
+    "paid": "Payment confirmed. Redirecting to your certificate…",
+    "failed": "Payment failed. Please try again.",
+    "cancelled": "Payment cancelled.",
+    "error": "Could not confirm payment. Please refresh or try again later.",
+    "tryAgain": "Try again",
+    "backToCatalog": "Back to catalog"
+  },
+  "checkoutSandbox": {
+    "badge": "Test bank",
+    "title": "Test payment",
+    "description": "This page stands in for the bank page: no money is charged. Pick a payment outcome to walk the whole scenario.",
+    "noOrder": "No order specified.",
+    "success": "Pay successfully",
+    "failure": "Decline payment",
+    "cancel": "Cancel"
+  },
+  "print": {
+    "toolbar": {
+      "printButton": "Print"
+    },
+    "howExperaWorks": {
+      "header": {
+        "title": "How Expera Works",
+        "subtitle": "A gift certificate for an experience with the option to change it before confirming redemption"
+      },
+      "steps": {
+        "1": {
+          "title": "Choose an experience",
+          "description": "The buyer picks a service from the Expera catalog."
+        },
+        "2": {
+          "title": "Purchase a certificate",
+          "description": "The certificate is bought as a gift and sent to the recipient."
+        },
+        "3": {
+          "title": "The recipient receives the certificate",
+          "description": "The certificate can be sent digitally or printed."
+        },
+        "4": {
+          "title": "The service is fixed",
+          "description": "The service and price are locked at purchase."
+        },
+        "5": {
+          "title": "Redemption is confirmed with a code",
+          "description": "The recipient shares the code with the partner; after the service is provided, the partner confirms redemption."
+        }
+      },
+      "highlights": {
+        "title": "Good to know",
+        "rules": {
+          "title": "Clear terms",
+          "description": "All certificate conditions are stated upfront."
+        },
+        "swap": {
+          "title": "Determinate payee",
+          "description": "The partner and service are known from the moment of purchase."
+        },
+        "balance": {
+          "title": "One service at a fixed price",
+          "description": "No surcharges or hidden terms."
+        },
+        "model": {
+          "title": "Model protection",
+          "description": "The partner gets paid only after confirming redemption."
+        }
+      },
+      "afterUse": {
+        "title": "What happens after redemption",
+        "description": "Once the service is confirmed, the certificate is considered used."
+      }
+    }
+  },
+  "demoBanner": {
+    "text": "Demo version: data is fictional, no money is charged, no emails are sent.",
+    "close": "Close"
+  },
+  "cookieBanner": {
+    "ariaLabel": "Cookie consent notice",
+    "text": "We use cookies to improve your experience on our website. By continuing to use the site, you agree to their use.",
+    "accept": "Accept"
+  },
+  "demo": {
+    "intro": {
+      "title": "Expera — project demo",
+      "lead": "Expera is a marketplace of experience gift certificates in Georgia. The buyer gifts a partner's service, the recipient picks the date, and the partner confirms the booking and the provision of the service.",
+      "status": "The project was frozen in August 2026, before its public launch. The site runs as a demo: all features are kept, the data is fictional.",
+      "safety": "Payment goes through a test bank and no money is charged. No emails are sent. Once a day the demo data is reset to its initial state.",
+      "menuHint": "Pages that are hard to reach through regular navigation are collected in the demo menu in the bottom-left corner: certificates in different states, the partner dashboard, the partner agreement.",
+      "confirm": "Go to the demo"
+    },
+    "menu": {
+      "trigger": "Demo menu",
+      "title": "Demo menu",
+      "subtitle": "Scenarios and pages that are hard to reach through regular navigation",
+      "about": "About the demo",
+      "hint": "How to get there",
+      "loadError": "Could not load the scenarios. Refresh the page.",
+      "groups": {
+        "buyer": "Buyer",
+        "recipient": "Recipient",
+        "partner": "Partner",
+        "documents": "Documents and service pages"
+      },
+      "recipientNote": "You get your own certificate by placing a gift order: its page opens after payment. Below are the states you cannot reach during a short visit.",
+      "items": {
+        "checkout": {
+          "title": "Gift checkout",
+          "description": "Service option, recipient details and payment through the test bank",
+          "hint": "On the test bank page, click “Pay successfully” — the certificate page opens. Activate the certificate: an activation code appears, and this menu gets a link to the partner dashboard."
+        },
+        "catalog": {
+          "title": "Experience catalog",
+          "description": "All services with city and category filters"
+        },
+        "certificateScheduled": {
+          "title": "Certificate with scheduled delivery",
+          "description": "Becomes valid in 7 days — activation is unavailable until then"
+        },
+        "certificateRedeemed": {
+          "title": "Used certificate",
+          "description": "The partner has confirmed the provision of the service"
+        },
+        "certificateReview": {
+          "title": "Certificate review",
+          "description": "Review form after the service is provided"
+        },
+        "certificateExpired": {
+          "title": "Expired certificate",
+          "description": "The validity period is over, activation is unavailable"
+        },
+        "partnerShortcut": {
+          "title": "Partner dashboard for this certificate",
+          "description": "Booking confirmation, rescheduling, marking the service as provided or a no-show",
+          "unavailable": "Open your certificate page and activate it — a link to the partner dashboard will appear here.",
+          "notActivated": "Activate the certificate first.",
+          "error": "Could not open the partner dashboard. Try again."
+        },
+        "partnerRedeem": {
+          "title": "Activation code check",
+          "description": "The partner enters the code shown by the recipient",
+          "hint": "The activation code appears on the certificate page after activation. Copy it and enter it on this page."
+        },
+        "agreementDraft": {
+          "title": "Signing the partner agreement",
+          "description": "Agreement with company details and a signature",
+          "hint": "In the demo, signing is not saved: the PDF downloads right away, and after a page refresh the agreement is unsigned again."
+        },
+        "agreementSigned": {
+          "title": "Signed partner agreement",
+          "description": "The agreement after signing, with the PDF"
+        },
+        "partners": {
+          "title": "Page for partners",
+          "description": "Partnership terms and videos for partners"
+        },
+        "offer": {
+          "title": "Public offer"
+        },
+        "terms": {
+          "title": "Terms of use"
+        },
+        "refund": {
+          "title": "Refund"
+        },
+        "delivery": {
+          "title": "Delivery"
+        },
+        "privacy": {
+          "title": "Privacy policy"
+        },
+        "acceptableUse": {
+          "title": "Acceptable use"
+        },
+        "partnerPitch": {
+          "title": "Presentation for partners",
+          "description": "Printable page"
+        },
+        "howExperaWorks": {
+          "title": "“How Expera works” leaflet",
+          "description": "Printable page"
+        }
+      }
+    },
+    "author": {
+      "contact": "Contact the developer"
+    },
+    "hint": {
+      "title": "Demo menu",
+      "text": "Scenarios and pages that are hard to reach through regular navigation: certificates in different states, the partner dashboard, the agreement. It also has hints on walking the buyer's and the partner's path.",
+      "accept": "Got it"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{% load static %}
+<div class="image-position"
+     data-image-position
+     data-source-field="{{ widget.image_position.source_field }}"
+     data-aspects="{{ widget.image_position.aspects_json }}"
+     data-placeholder="{{ widget.image_position.placeholder }}"
+     data-current-url="{{ widget.image_position.current_url }}">
+  <div class="image-position__controls">
+    {# Селектор без name: в POST уходит только число, а он лишь помогает его выставить. #}
+    <select class="image-position__preset" data-role="preset" aria-label="Быстрый выбор">
+      <option value="0">Верх</option>
+      <option value="50">Центр</option>
+      <option value="100">Низ</option>
+      <option value="" data-custom>Пользовательский</option>
+    </select>
+    <input type="{{ widget.type }}"
+           name="{{ widget.name }}"
+           value="{{ widget.value|default_if_none:'' }}"
+           data-role="value"
+           {% include "django/forms/widgets/attrs.html" %}>
+    <span class="image-position__unit">%</span>
+  </div>
+  <div class="image-position__previews" data-role="previews"></div>
+  {# Заполняется скриптом, когда обложка наследуется от первого фото галереи. #}
+  <p class="image-position__note" data-role="note" hidden></p>
+</div>

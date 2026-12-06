@@ -1,0 +1,5 @@
+export { PartnersChecklist } from './partners-checklist'
+export { PartnersContactsCard } from './partners-contacts-card'
+export { PartnersExampleCard } from './partners-example-card'
+export { PartnersIdeaFlow } from './partners-idea-flow'
+export { PartnersSteps } from './partners-steps'

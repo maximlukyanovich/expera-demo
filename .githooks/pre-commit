@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+set -eu
+
+# Запускаем линтер только для застейдженных файлов apps/web (быстро, без автофикса).
+# Автофикс — отдельной командой: pnpm web:lint:fix
+
+# Подхватываем Node из .nvmrc, если доступен nvm.
+NVM_DIR="${NVM_DIR:-$HOME/.nvm}"
+
+WEB_FILES=(
+	$(
+		git diff --cached --name-only --diff-filter=ACMR \
+			| grep -E '^apps/web/.*\.(js|jsx|ts|tsx|mjs|cjs)$' \
+			| sed 's#^apps/web/##'
+	)
+)
+
+if [ "${#WEB_FILES[@]}" -eq 0 ]; then
+	exit 0
+fi
+
+if [ -s "$NVM_DIR/nvm.sh" ]; then
+	. "$NVM_DIR/nvm.sh"
+fi
+
+if command -v nvm >/dev/null 2>&1 && [ -f "apps/web/.nvmrc" ]; then
+	NVM_VERSION="$(cat apps/web/.nvmrc)"
+	pushd apps/web >/dev/null
+	nvm exec --silent "$NVM_VERSION" corepack pnpm eslint -- "${WEB_FILES[@]}"
+	popd >/dev/null
+	exit 0
+fi
+
+if command -v pnpm >/dev/null 2>&1; then
+	pushd apps/web >/dev/null
+	pnpm eslint -- "${WEB_FILES[@]}"
+	popd >/dev/null
+else
+	pushd apps/web >/dev/null
+	corepack pnpm eslint -- "${WEB_FILES[@]}"
+	popd >/dev/null
+fi

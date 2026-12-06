@@ -1,0 +1,6041 @@
+[
+ {
+  "model": "catalog.city",
+  "pk": "0799230f-ef8e-4944-b365-83e368c7edbd",
+  "fields": {
+   "slug": "batumi",
+   "title": "Batumi",
+   "title_locative": "в Батуми",
+   "title_locative_ru": "в Батуми",
+   "title_locative_en": "in Batumi",
+   "title_locative_ka": "ბათუმში",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:27.913Z",
+   "updated_at": "2026-12-06T10:54:24.029Z"
+  }
+ },
+ {
+  "model": "catalog.city",
+  "pk": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+  "fields": {
+   "slug": "tbilisi",
+   "title": "Tbilisi",
+   "title_locative": "в Тбилиси",
+   "title_locative_ru": "в Тбилиси",
+   "title_locative_en": "in Tbilisi",
+   "title_locative_ka": "თბილისში",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:27.910Z",
+   "updated_at": "2026-12-06T10:54:24.027Z"
+  }
+ },
+ {
+  "model": "catalog.category",
+  "pk": "84221142-f6eb-44b7-935e-509c98673100",
+  "fields": {
+   "slug": "gastro",
+   "title": "Гастро",
+   "title_ru": "Гастро",
+   "title_en": "Gastro",
+   "title_ka": "გასტრო",
+   "description": "Гастрономические впечатления и дегустации.",
+   "description_ru": "Гастрономические впечатления и дегустации.",
+   "description_en": "Gastronomy experiences and tastings.",
+   "description_ka": "გასტრო გამოცდილებები და დეგუსტაციები.",
+   "image_url": "",
+   "icon": "🍽️",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.911Z",
+   "updated_at": "2026-11-29T16:26:49.041Z"
+  }
+ },
+ {
+  "model": "catalog.category",
+  "pk": "8759c769-825b-4dd8-bfff-055bc45c04ed",
+  "fields": {
+   "slug": "excursions",
+   "title": "Экскурсии",
+   "title_ru": "Экскурсии",
+   "title_en": "Excursions",
+   "title_ka": "ექსკურსიები",
+   "description": "Маршруты по Грузии и городские экскурсии.",
+   "description_ru": "Маршруты по Грузии и городские экскурсии.",
+   "description_en": "Routes around Georgia and city tours.",
+   "description_ka": "მარშრუტები საქართველოში და ქალაქის ტური.",
+   "image_url": "",
+   "icon": "🧭",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.914Z",
+   "updated_at": "2026-11-29T16:26:49.043Z"
+  }
+ },
+ {
+  "model": "catalog.category",
+  "pk": "9d045e00-e2a1-4ac1-a3ea-9eb40c717b22",
+  "fields": {
+   "slug": "photo_sessions",
+   "title": "Фотосессии",
+   "title_ru": "Фотосессии",
+   "title_en": "Photo Sessions",
+   "title_ka": "ფოტოსესიები",
+   "description": "Фотосессии для особенных моментов.",
+   "description_ru": "Фотосессии для особенных моментов.",
+   "description_en": "Photo sessions for special moments.",
+   "description_ka": "ფოტოსესიები განსაკუთრებული მომენტებისთვის.",
+   "image_url": "",
+   "icon": "📸",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.918Z",
+   "updated_at": "2026-11-29T16:26:49.046Z"
+  }
+ },
+ {
+  "model": "catalog.category",
+  "pk": "aa2f018d-2675-4aaf-8c7f-57841fc0a72e",
+  "fields": {
+   "slug": "spa_relax",
+   "title": "SPA & Relax",
+   "title_ru": "SPA & Relax",
+   "title_en": "SPA & Relax",
+   "title_ka": "SPA და რელაქსი",
+   "description": "Расслабление, восстановление и уход.",
+   "description_ru": "Расслабление, восстановление и уход.",
+   "description_en": "Relaxation, recovery, and self-care.",
+   "description_ka": "დასვენება, აღდგენა და მოვლა.",
+   "image_url": "",
+   "icon": "🧘",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.903Z",
+   "updated_at": "2026-12-06T10:54:24.031Z"
+  }
+ },
+ {
+  "model": "catalog.category",
+  "pk": "af8a0c53-a8e4-40c4-bbbe-c69a74d58155",
+  "fields": {
+   "slug": "active",
+   "title": "Активные",
+   "title_ru": "Активные",
+   "title_en": "Active Experiences",
+   "title_ka": "აქტიური გამოცდილებები",
+   "description": "Прогулки, природа и активный отдых.",
+   "description_ru": "Прогулки, природа и активный отдых.",
+   "description_en": "Walks, nature, and outdoor adventures.",
+   "description_ka": "სეირნობა, ბუნება და აქტიური დასვენება.",
+   "image_url": "",
+   "icon": "🏔",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.907Z",
+   "updated_at": "2026-11-29T16:26:49.038Z"
+  }
+ },
+ {
+  "model": "catalog.category",
+  "pk": "c3a15424-4ccd-40f3-b0c1-eafadf630446",
+  "fields": {
+   "slug": "sea",
+   "title": "Море",
+   "title_ru": "Море",
+   "title_en": "Sea",
+   "title_ka": "ზღვა",
+   "description": "Морские впечатления и отдых у воды.",
+   "description_ru": "Морские впечатления и отдых у воды.",
+   "description_en": "Sea experiences and seaside relaxation.",
+   "description_ka": "ზღვის შთაბეჭდილებები და დასვენება წყლის პირას.",
+   "image_url": "",
+   "icon": "🌊",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.898Z",
+   "updated_at": "2026-11-29T16:26:49.033Z"
+  }
+ },
+ {
+  "model": "catalog.subcategory",
+  "pk": "06df8793-4154-4152-b605-b3120dbc5d5d",
+  "fields": {
+   "category": "af8a0c53-a8e4-40c4-bbbe-c69a74d58155",
+   "slug": "sunset",
+   "title": "На закате",
+   "title_ru": "На закате",
+   "title_en": "Sunset",
+   "title_ka": "მზის ჩასვლა",
+   "description": "",
+   "description_ru": "",
+   "description_en": "",
+   "description_ka": "",
+   "icon": "🌅",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.937Z",
+   "updated_at": "2026-11-29T16:26:49.063Z"
+  }
+ },
+ {
+  "model": "catalog.subcategory",
+  "pk": "11be1fc1-2bf5-4582-a0cc-d87c3136ea00",
+  "fields": {
+   "category": "af8a0c53-a8e4-40c4-bbbe-c69a74d58155",
+   "slug": "beginner",
+   "title": "Для новичков",
+   "title_ru": "Для новичков",
+   "title_en": "Beginner",
+   "title_ka": "დამწყებთათვის",
+   "description": "",
+   "description_ru": "",
+   "description_en": "",
+   "description_ka": "",
+   "icon": "🐎",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.935Z",
+   "updated_at": "2026-11-29T16:26:49.059Z"
+  }
+ },
+ {
+  "model": "catalog.subcategory",
+  "pk": "22e3f593-3b3a-4b3a-98b3-97e56e917db1",
+  "fields": {
+   "category": "aa2f018d-2675-4aaf-8c7f-57841fc0a72e",
+   "slug": "hammam",
+   "title": "Хаммам",
+   "title_ru": "Хаммам",
+   "title_en": "Hammam",
+   "title_ka": "ჰამამი",
+   "description": "",
+   "description_ru": "",
+   "description_en": "",
+   "description_ka": "",
+   "icon": "🛁",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.925Z",
+   "updated_at": "2026-11-29T16:26:49.052Z"
+  }
+ },
+ {
+  "model": "catalog.subcategory",
+  "pk": "3016e5c6-4732-45d9-90a1-0c04dda52f25",
+  "fields": {
+   "category": "af8a0c53-a8e4-40c4-bbbe-c69a74d58155",
+   "slug": "hiking",
+   "title": "Хайкинг",
+   "title_ru": "Хайкинг",
+   "title_en": "Hiking",
+   "title_ka": "ჰაიკინგი",
+   "description": "",
+   "description_ru": "",
+   "description_en": "",
+   "description_ka": "",
+   "icon": "🥾",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.928Z",
+   "updated_at": "2026-11-29T16:26:49.054Z"
+  }
+ },
+ {
+  "model": "catalog.subcategory",
+  "pk": "758a4989-2906-4e25-afd4-bbcffd462cd5",
+  "fields": {
+   "category": "8759c769-825b-4dd8-bfff-055bc45c04ed",
+   "slug": "city-tour",
+   "title": "Городские",
+   "title_ru": "Городские",
+   "title_en": "City tours",
+   "title_ka": "ქალაქის ტურები",
+   "description": "",
+   "description_ru": "",
+   "description_en": "",
+   "description_ka": "",
+   "icon": "🏛️",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.947Z",
+   "updated_at": "2026-11-29T16:26:49.072Z"
+  }
+ },
+ {
+  "model": "catalog.subcategory",
+  "pk": "76f0b92d-b7e5-4a05-91b9-e15259d110fb",
+  "fields": {
+   "category": "8759c769-825b-4dd8-bfff-055bc45c04ed",
+   "slug": "sea-tour",
+   "title": "Морские",
+   "title_ru": "Морские",
+   "title_en": "Sea tours",
+   "title_ka": "ზღვის ტურები",
+   "description": "",
+   "description_ru": "",
+   "description_en": "",
+   "description_ka": "",
+   "icon": "🚤",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.950Z",
+   "updated_at": "2026-11-29T16:26:49.076Z"
+  }
+ },
+ {
+  "model": "catalog.subcategory",
+  "pk": "9b2c72c8-e7f6-441f-aa11-12d3522056be",
+  "fields": {
+   "category": "af8a0c53-a8e4-40c4-bbbe-c69a74d58155",
+   "slug": "adventure",
+   "title": "Приключения",
+   "title_ru": "Приключения",
+   "title_en": "Adventures",
+   "title_ka": "თავგადასავლები",
+   "description": "",
+   "description_ru": "",
+   "description_en": "",
+   "description_ka": "",
+   "icon": "⚡",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.931Z",
+   "updated_at": "2026-11-29T16:26:49.057Z"
+  }
+ },
+ {
+  "model": "catalog.subcategory",
+  "pk": "d6a729c0-38d3-4561-bea0-a5e9d1a514d8",
+  "fields": {
+   "category": "9d045e00-e2a1-4ac1-a3ea-9eb40c717b22",
+   "slug": "city",
+   "title": "Городская",
+   "title_ru": "Городская",
+   "title_en": "City",
+   "title_ka": "ქალაქური",
+   "description": "",
+   "description_ru": "",
+   "description_en": "",
+   "description_ka": "",
+   "icon": "🏙️",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.941Z",
+   "updated_at": "2026-11-29T16:26:49.066Z"
+  }
+ },
+ {
+  "model": "catalog.subcategory",
+  "pk": "df240ea2-367d-4763-abb0-3f366f92a9bc",
+  "fields": {
+   "category": "aa2f018d-2675-4aaf-8c7f-57841fc0a72e",
+   "slug": "massage",
+   "title": "Массаж",
+   "title_ru": "Массаж",
+   "title_en": "Massage",
+   "title_ka": "მასაჟი",
+   "description": "",
+   "description_ru": "",
+   "description_en": "",
+   "description_ka": "",
+   "icon": "💆",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.921Z",
+   "updated_at": "2026-11-29T16:26:49.049Z"
+  }
+ },
+ {
+  "model": "catalog.subcategory",
+  "pk": "ee37e05b-5eb1-40e7-a8f4-7e467604813c",
+  "fields": {
+   "category": "9d045e00-e2a1-4ac1-a3ea-9eb40c717b22",
+   "slug": "couple",
+   "title": "Для пары",
+   "title_ru": "Для пары",
+   "title_en": "Couple",
+   "title_ka": "წყვილი",
+   "description": "",
+   "description_ru": "",
+   "description_en": "",
+   "description_ka": "",
+   "icon": "💑",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.945Z",
+   "updated_at": "2026-11-29T16:26:49.069Z"
+  }
+ },
+ {
+  "model": "catalog.subcategory",
+  "pk": "ef1f2223-c206-4122-a215-786272a53d57",
+  "fields": {
+   "category": "84221142-f6eb-44b7-935e-509c98673100",
+   "slug": "wine",
+   "title": "Вино",
+   "title_ru": "Вино",
+   "title_en": "Wine",
+   "title_ka": "ღვინო",
+   "description": "",
+   "description_ru": "",
+   "description_en": "",
+   "description_ka": "",
+   "icon": "🍷",
+   "is_active": true,
+   "created_at": "2026-11-29T16:26:48.953Z",
+   "updated_at": "2026-11-29T16:26:49.080Z"
+  }
+ },
+ {
+  "model": "catalog.partner",
+  "pk": "1a6edf33-0c06-4423-8b7f-c0d5769e354f",
+  "fields": {
+   "name": "Aragvi Rafting Base",
+   "legal_name": "",
+   "tax_id": "",
+   "legal_address": "",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "email": "aragvirafting@example.com",
+   "phone": "+995 000 000 012",
+   "contact_info": "Сплавы с мая по октябрь",
+   "contact_info_ru": "Сплавы с мая по октябрь",
+   "contact_info_en": "Rafting from May to October",
+   "contact_info_ka": "რაფტინგი მაისიდან ოქტომბრამდე",
+   "is_active": true,
+   "account_number": "",
+   "commission_rate": "15",
+   "agreement_date": null,
+   "agreement_file": "",
+   "internal_comment": "",
+   "created_at": "2026-12-06T11:06:08.515Z",
+   "updated_at": "2026-12-06T11:06:28.866Z"
+  }
+ },
+ {
+  "model": "catalog.partner",
+  "pk": "1c5753f5-de4b-46d2-9fce-eed3cd2ba865",
+  "fields": {
+   "name": "Batumi Light Studio",
+   "legal_name": "",
+   "tax_id": "",
+   "legal_address": "",
+   "city": "0799230f-ef8e-4944-b365-83e368c7edbd",
+   "email": "batumilight@example.com",
+   "phone": "+995 000 000 014",
+   "contact_info": "Фотостудия и выездные съёмки",
+   "contact_info_ru": "Фотостудия и выездные съёмки",
+   "contact_info_en": "Photo studio and on-location shoots",
+   "contact_info_ka": "ფოტოსტუდია და გასვლითი გადაღებები",
+   "is_active": true,
+   "account_number": "",
+   "commission_rate": "15",
+   "agreement_date": null,
+   "agreement_file": "",
+   "internal_comment": "",
+   "created_at": "2026-12-06T11:06:08.525Z",
+   "updated_at": "2026-12-06T11:06:28.870Z"
+  }
+ },
+ {
+  "model": "catalog.partner",
+  "pk": "20aa40ce-1e2b-42f2-ab2d-9575303c4f65",
+  "fields": {
+   "name": "Active Georgia Club",
+   "legal_name": "",
+   "tax_id": "",
+   "legal_address": "",
+   "city": null,
+   "email": "activegeorgia@example.com",
+   "phone": "+995 000 000 004",
+   "contact_info": "Туры и активный отдых круглый год",
+   "contact_info_ru": "Туры и активный отдых круглый год",
+   "contact_info_en": "Tours and outdoor activities all year round",
+   "contact_info_ka": "ტურები და აქტიური დასვენება მთელი წლის განმავლობაში",
+   "is_active": true,
+   "account_number": "",
+   "commission_rate": "15",
+   "agreement_date": null,
+   "agreement_file": "",
+   "internal_comment": "",
+   "created_at": "2026-11-29T16:26:49.018Z",
+   "updated_at": "2026-12-06T11:06:28.862Z"
+  }
+ },
+ {
+  "model": "catalog.partner",
+  "pk": "2876df7b-ef5f-42e0-9f59-5e5b21da49bd",
+  "fields": {
+   "name": "Supra Kitchen Studio",
+   "legal_name": "",
+   "tax_id": "",
+   "legal_address": "",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "email": "suprakitchen@example.com",
+   "phone": "+995 000 000 010",
+   "contact_info": "Кулинарные мастер-классы в старом городе",
+   "contact_info_ru": "Кулинарные мастер-классы в старом городе",
+   "contact_info_en": "Cooking classes in the old town",
+   "contact_info_ka": "კულინარიული მასტერკლასები ძველ ქალაქში",
+   "is_active": true,
+   "account_number": "",
+   "commission_rate": "15",
+   "agreement_date": null,
+   "agreement_file": "",
+   "internal_comment": "",
+   "created_at": "2026-12-06T11:06:08.505Z",
+   "updated_at": "2026-12-06T11:06:28.909Z"
+  }
+ },
+ {
+  "model": "catalog.partner",
+  "pk": "5ffa535f-b7a8-4f97-a4d7-d14e736ba938",
+  "fields": {
+   "name": "City Photo Stories",
+   "legal_name": "",
+   "tax_id": "",
+   "legal_address": "",
+   "city": null,
+   "email": "cityphoto@example.com",
+   "phone": "+995 000 000 007",
+   "contact_info": "Фотосессии в Тбилиси и Батуми",
+   "contact_info_ru": "Фотосессии в Тбилиси и Батуми",
+   "contact_info_en": "Photo sessions in Tbilisi and Batumi",
+   "contact_info_ka": "ფოტოსესიები თბილისსა და ბათუმში",
+   "is_active": true,
+   "account_number": "",
+   "commission_rate": "15",
+   "agreement_date": null,
+   "agreement_file": "",
+   "internal_comment": "",
+   "created_at": "2026-11-29T16:26:49.027Z",
+   "updated_at": "2026-12-06T11:06:28.876Z"
+  }
+ },
+ {
+  "model": "catalog.partner",
+  "pk": "695adcc1-4527-4e52-92b4-e5dd4d7908e4",
+  "fields": {
+   "name": "Kazbegi Off-Road Tours",
+   "legal_name": "",
+   "tax_id": "",
+   "legal_address": "",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "email": "kazbegioffroad@example.com",
+   "phone": "+995 000 000 013",
+   "contact_info": "Джип-туры в горы из Тбилиси",
+   "contact_info_ru": "Джип-туры в горы из Тбилиси",
+   "contact_info_en": "Jeep tours to the mountains from Tbilisi",
+   "contact_info_ka": "ჯიპ-ტურები მთებში თბილისიდან",
+   "is_active": true,
+   "account_number": "",
+   "commission_rate": "15",
+   "agreement_date": null,
+   "agreement_file": "",
+   "internal_comment": "",
+   "created_at": "2026-12-06T11:06:08.520Z",
+   "updated_at": "2026-12-06T11:06:28.897Z"
+  }
+ },
+ {
+  "model": "catalog.partner",
+  "pk": "6b6e5846-4978-4910-925c-8ca40c14931a",
+  "fields": {
+   "name": "Tbilisi Spa Retreat",
+   "legal_name": "",
+   "tax_id": "",
+   "legal_address": "Georgia, Tbilisi, Demo street 1",
+   "city": null,
+   "email": "sparetreat@example.com",
+   "phone": "+995 000 000 002",
+   "contact_info": "SPA-программы и хаммам 09:00–23:00",
+   "contact_info_ru": "SPA-программы и хаммам 09:00–23:00",
+   "contact_info_en": "Spa programs and hammam 09:00–23:00",
+   "contact_info_ka": "SPA-პროგრამები და ჰამამი 09:00–23:00",
+   "is_active": true,
+   "account_number": "",
+   "commission_rate": "15",
+   "agreement_date": null,
+   "agreement_file": "",
+   "internal_comment": "",
+   "created_at": "2026-11-29T16:26:49.011Z",
+   "updated_at": "2026-12-06T11:06:28.915Z"
+  }
+ },
+ {
+  "model": "catalog.partner",
+  "pk": "87634d94-efd1-40e1-bcf4-3bac77753f77",
+  "fields": {
+   "name": "Rope Park Adventures",
+   "legal_name": "",
+   "tax_id": "",
+   "legal_address": "",
+   "city": null,
+   "email": "ropepark@example.com",
+   "phone": "+995 000 000 005",
+   "contact_info": "Верёвочный парк и зиплайн в пригороде",
+   "contact_info_ru": "Верёвочный парк и зиплайн в пригороде",
+   "contact_info_en": "Rope park and zipline outside the city",
+   "contact_info_ka": "თოკების პარკი და ზიპლაინი ქალაქგარეთ",
+   "is_active": true,
+   "account_number": "",
+   "commission_rate": "15",
+   "agreement_date": null,
+   "agreement_file": "",
+   "internal_comment": "",
+   "created_at": "2026-11-29T16:26:49.021Z",
+   "updated_at": "2026-12-06T11:06:28.902Z"
+  }
+ },
+ {
+  "model": "catalog.partner",
+  "pk": "be867f3e-7bb3-485d-acd3-a7517ee736ac",
+  "fields": {
+   "name": "Spa Center Tbilisi",
+   "legal_name": "",
+   "tax_id": "",
+   "legal_address": "",
+   "city": null,
+   "email": "spacenter@example.com",
+   "phone": "+995 000 000 001",
+   "contact_info": "Работаем ежедневно 10:00–22:00",
+   "contact_info_ru": "Работаем ежедневно 10:00–22:00",
+   "contact_info_en": "Open daily 10:00–22:00",
+   "contact_info_ka": "ვმუშაობთ ყოველდღე 10:00–22:00",
+   "is_active": true,
+   "account_number": "",
+   "commission_rate": "15",
+   "agreement_date": null,
+   "agreement_file": "",
+   "internal_comment": "",
+   "created_at": "2026-11-29T16:26:49.007Z",
+   "updated_at": "2026-12-06T11:06:28.906Z"
+  }
+ },
+ {
+  "model": "catalog.partner",
+  "pk": "d1365a2e-8bcd-4b99-8efa-5505e51b04c7",
+  "fields": {
+   "name": "Kakheti Wine Cellar",
+   "legal_name": "",
+   "tax_id": "",
+   "legal_address": "",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "email": "kakhetiwine@example.com",
+   "phone": "+995 000 000 009",
+   "contact_info": "Семейная винодельня, дегустации ежедневно",
+   "contact_info_ru": "Семейная винодельня, дегустации ежедневно",
+   "contact_info_en": "Family winery, tastings daily",
+   "contact_info_ka": "საოჯახო მარანი, დეგუსტაციები ყოველდღე",
+   "is_active": true,
+   "account_number": "",
+   "commission_rate": "15",
+   "agreement_date": null,
+   "agreement_file": "",
+   "internal_comment": "",
+   "created_at": "2026-12-06T11:06:08.495Z",
+   "updated_at": "2026-12-06T11:06:28.892Z"
+  }
+ },
+ {
+  "model": "catalog.partner",
+  "pk": "d7c82df0-e97b-41e9-b36e-3f081c64f17e",
+  "fields": {
+   "name": "Horse Adventures Georgia",
+   "legal_name": "",
+   "tax_id": "",
+   "legal_address": "",
+   "city": null,
+   "email": "horseadventures@example.com",
+   "phone": "+995 000 000 003",
+   "contact_info": "Конные прогулки с 1995 года",
+   "contact_info_ru": "Конные прогулки с 1995 года",
+   "contact_info_en": "Horse riding since 1995",
+   "contact_info_ka": "საცხენოსნო გასეირნებები 1995 წლიდან",
+   "is_active": true,
+   "account_number": "",
+   "commission_rate": "15",
+   "agreement_date": null,
+   "agreement_file": "",
+   "internal_comment": "",
+   "created_at": "2026-11-29T16:26:49.015Z",
+   "updated_at": "2026-12-06T11:06:28.888Z"
+  }
+ },
+ {
+  "model": "catalog.partner",
+  "pk": "dce722c8-20c9-4286-a914-fb4262bbddad",
+  "fields": {
+   "name": "Batumi Sea Tours",
+   "legal_name": "",
+   "tax_id": "",
+   "legal_address": "",
+   "city": null,
+   "email": "batumiseatours@example.com",
+   "phone": "+995 000 000 006",
+   "contact_info": "Морские прогулки круглый год",
+   "contact_info_ru": "Морские прогулки круглый год",
+   "contact_info_en": "Sea trips all year round",
+   "contact_info_ka": "საზღვაო გასეირნებები მთელი წლის განმავლობაში",
+   "is_active": true,
+   "account_number": "",
+   "commission_rate": "15",
+   "agreement_date": null,
+   "agreement_file": "",
+   "internal_comment": "",
+   "created_at": "2026-11-29T16:26:49.024Z",
+   "updated_at": "2026-12-06T11:06:28.873Z"
+  }
+ },
+ {
+  "model": "catalog.partner",
+  "pk": "ea644503-23f4-4f3e-8871-55fd5b893d16",
+  "fields": {
+   "name": "Gudauri Sky Club",
+   "legal_name": "",
+   "tax_id": "",
+   "legal_address": "",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "email": "gudaurisky@example.com",
+   "phone": "+995 000 000 011",
+   "contact_info": "Полёты на параплане, сезон круглый год",
+   "contact_info_ru": "Полёты на параплане, сезон круглый год",
+   "contact_info_en": "Paragliding flights all year round",
+   "contact_info_ka": "პარაპლანით ფრენები მთელი წლის განმავლობაში",
+   "is_active": true,
+   "account_number": "",
+   "commission_rate": "15",
+   "agreement_date": null,
+   "agreement_file": "",
+   "internal_comment": "",
+   "created_at": "2026-12-06T11:06:08.510Z",
+   "updated_at": "2026-12-06T11:06:28.884Z"
+  }
+ },
+ {
+  "model": "catalog.partner",
+  "pk": "ea6e9f5e-3412-4df7-b9f2-38e2f87dd8aa",
+  "fields": {
+   "name": "Georgia Tours Co",
+   "legal_name": "",
+   "tax_id": "",
+   "legal_address": "",
+   "city": null,
+   "email": "georgia@example.com",
+   "phone": "+995 000 000 008",
+   "contact_info": "Экскурсии по Тбилиси и окрестностям",
+   "contact_info_ru": "Экскурсии по Тбилиси и окрестностям",
+   "contact_info_en": "Tours of Tbilisi and its surroundings",
+   "contact_info_ka": "ექსკურსიები თბილისსა და მის შემოგარენში",
+   "is_active": true,
+   "account_number": "",
+   "commission_rate": "15",
+   "agreement_date": null,
+   "agreement_file": "",
+   "internal_comment": "",
+   "created_at": "2026-11-29T16:26:49.030Z",
+   "updated_at": "2026-12-06T11:06:28.880Z"
+  }
+ },
+ {
+  "model": "catalog.tag",
+  "pk": "38b4dff5-177d-4a10-96d1-1ced75906cc3",
+  "fields": {
+   "slug": "for_two",
+   "title_ru": "Для двоих",
+   "title_en": "For Two",
+   "title_ka": "ორისთვის",
+   "icon": "👩‍❤️‍👨",
+   "is_active": true,
+   "sort_order": 20,
+   "created_at": "2026-11-29T16:26:48.959Z",
+   "updated_at": "2026-11-29T16:26:49.088Z"
+  }
+ },
+ {
+  "model": "catalog.tag",
+  "pk": "654aa842-2da0-498b-bf0d-801413aaa2bf",
+  "fields": {
+   "slug": "for_company",
+   "title_ru": "Для компании",
+   "title_en": "For Company",
+   "title_ka": "კომპანიისთვის",
+   "icon": "👥",
+   "is_active": true,
+   "sort_order": 30,
+   "created_at": "2026-11-29T16:26:48.962Z",
+   "updated_at": "2026-11-29T16:26:49.092Z"
+  }
+ },
+ {
+  "model": "catalog.tag",
+  "pk": "9796243d-b683-4f4a-a8bf-edbd30fcd510",
+  "fields": {
+   "slug": "gift_for_her",
+   "title_ru": "Подарок ей",
+   "title_en": "Gift for Her",
+   "title_ka": "საჩუქარი მისთვის",
+   "icon": "🎀",
+   "is_active": true,
+   "sort_order": 90,
+   "created_at": "2026-11-29T16:26:48.977Z",
+   "updated_at": "2026-11-29T16:26:49.116Z"
+  }
+ },
+ {
+  "model": "catalog.tag",
+  "pk": "9add1faa-c69a-4105-8038-211ee4e6391b",
+  "fields": {
+   "slug": "kids",
+   "title_ru": "Детям",
+   "title_en": "For Kids",
+   "title_ka": "ბავშვებისთვის",
+   "icon": "🧒",
+   "is_active": true,
+   "sort_order": 70,
+   "created_at": "2026-11-29T16:26:48.973Z",
+   "updated_at": "2026-11-29T16:26:49.108Z"
+  }
+ },
+ {
+  "model": "catalog.tag",
+  "pk": "bcc5bfbb-846f-4981-b7d0-a8b6b361870e",
+  "fields": {
+   "slug": "family",
+   "title_ru": "Семейное",
+   "title_en": "Family",
+   "title_ka": "ოჯახური",
+   "icon": "👨‍👩‍👧",
+   "is_active": true,
+   "sort_order": 60,
+   "created_at": "2026-11-29T16:26:48.970Z",
+   "updated_at": "2026-11-29T16:26:49.105Z"
+  }
+ },
+ {
+  "model": "catalog.tag",
+  "pk": "c3dc47f6-28ab-437b-a93c-a06f4dea4c92",
+  "fields": {
+   "slug": "extreme",
+   "title_ru": "Экстрим",
+   "title_en": "Extreme",
+   "title_ka": "ექსტრიმი",
+   "icon": "🔥",
+   "is_active": true,
+   "sort_order": 50,
+   "created_at": "2026-11-29T16:26:48.967Z",
+   "updated_at": "2026-11-29T16:26:49.101Z"
+  }
+ },
+ {
+  "model": "catalog.tag",
+  "pk": "f1beabf4-1db5-447a-8100-f311542e7bdf",
+  "fields": {
+   "slug": "romantic",
+   "title_ru": "Романтика",
+   "title_en": "Romantic",
+   "title_ka": "რომანტიკა",
+   "icon": "💕",
+   "is_active": true,
+   "sort_order": 10,
+   "created_at": "2026-11-29T16:26:48.956Z",
+   "updated_at": "2026-11-29T16:26:49.084Z"
+  }
+ },
+ {
+  "model": "catalog.tag",
+  "pk": "f50117e3-f4ec-4deb-9081-daf39f3bc4d7",
+  "fields": {
+   "slug": "gift_for_him",
+   "title_ru": "Подарок ему",
+   "title_en": "Gift for Him",
+   "title_ka": "საჩუქარი მისთვის",
+   "icon": "🎁",
+   "is_active": true,
+   "sort_order": 80,
+   "created_at": "2026-11-29T16:26:48.975Z",
+   "updated_at": "2026-11-29T16:26:49.112Z"
+  }
+ },
+ {
+  "model": "catalog.tag",
+  "pk": "f82ec201-b99e-4294-b128-3576205b964d",
+  "fields": {
+   "slug": "premium",
+   "title_ru": "Премиум",
+   "title_en": "Premium",
+   "title_ka": "პრემიუმ",
+   "icon": "✨",
+   "is_active": true,
+   "sort_order": 40,
+   "created_at": "2026-11-29T16:26:48.965Z",
+   "updated_at": "2026-11-29T16:26:49.097Z"
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+  "fields": {
+   "slug": "old-town-photo",
+   "title": "Фотосессия в старом городе",
+   "title_ru": "Фотосессия в старом городе",
+   "title_en": "Old town photo session",
+   "title_ka": "ფოტოსესია ძველ ქალაქში",
+   "short_description": "Прогулка и съёмка в лучших локациях Тбилиси.",
+   "short_description_ru": "Прогулка и съёмка в лучших локациях Тбилиси.",
+   "short_description_en": "Walk and shoot in the best Tbilisi spots.",
+   "short_description_ka": "სეირნობა და გადაღება საუკეთესო ლოკაციებზე.",
+   "detailed_description": "Фотограф сопровождает в течение часа, помогает с позированием.",
+   "detailed_description_ru": "Фотограф сопровождает в течение часа, помогает с позированием.",
+   "detailed_description_en": "Photographer guides for one hour and helps with posing.",
+   "detailed_description_ka": "ფოტოგრაფი ერთ საათს გაგყვებათ და პოზირებაში დაგეხმარებათ.",
+   "location_description": "Старый город и серные бани.",
+   "location_description_ru": "Старый город и серные бани.",
+   "location_description_en": "Old town and sulfur baths area.",
+   "location_description_ka": "ძველი ქალაქი და გოგირდის აბანოები.",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "9d045e00-e2a1-4ac1-a3ea-9eb40c717b22",
+   "partner": "5ffa535f-b7a8-4f97-a4d7-d14e736ba938",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "meeting_point_address": "Мост Мира, Тбилиси (вход со стороны ул. Эрекле II)",
+   "meeting_point_address_ru": "Мост Мира, Тбилиси (вход со стороны ул. Эрекле II)",
+   "meeting_point_address_en": "Bridge of Peace, Tbilisi (entrance from Erekle II St)",
+   "meeting_point_address_ka": "მშვიდობის ხიდი, თბილისი (შესასვლელი ერეკლე II-ის ქ.-დან)",
+   "meeting_point": "Фотограф встретит у входа на мост",
+   "meeting_point_ru": "Фотограф встретит у входа на мост",
+   "meeting_point_en": "Photographer will meet you at the bridge entrance",
+   "meeting_point_ka": "ფოტოგრაფი შეგხვდებათ ხიდის შესასვლელთან",
+   "activity_area": "Старый город Тбилиси",
+   "activity_area_ru": "Старый город Тбилиси",
+   "activity_area_en": "Tbilisi Old Town",
+   "activity_area_ka": "თბილისის ძველი ქალაქი",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": "41.693400",
+   "meeting_point_lng": "44.802700",
+   "languages": [
+    "ru",
+    "en"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Photographer",
+     "20 edited photos"
+    ],
+    "ka": [
+     "ფოტოგრაფი",
+     "20 დამუშავებული ფოტო"
+    ],
+    "ru": [
+     "Фотограф",
+     "20 обработанных фото"
+    ]
+   },
+   "price_gel": "160.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-11-29T16:26:49.474Z",
+   "updated_at": "2026-11-29T16:26:49.474Z",
+   "subcategories": [
+    "d6a729c0-38d3-4561-bea0-a5e9d1a514d8"
+   ]
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "1af00c4b-cd00-405c-a805-c982d8927c32",
+  "fields": {
+   "slug": "boat-trip-batumi",
+   "title": "Прогулка на катере",
+   "title_ru": "Прогулка на катере",
+   "title_en": "Boat trip",
+   "title_ka": "ნავით გასეირნება",
+   "short_description": "Закат над морем и панорама Батуми.",
+   "short_description_ru": "Закат над морем и панорама Батуми.",
+   "short_description_en": "Sunset over the sea and a Batumi skyline view.",
+   "short_description_ka": "ზღვის მზის ჩასვლა და ბათუმის პანორამა.",
+   "detailed_description": "Романтическая прогулка на катере с видом на город и горы. Напитки включены.",
+   "detailed_description_ru": "Романтическая прогулка на катере с видом на город и горы. Напитки включены.",
+   "detailed_description_en": "Romantic boat ride with city and mountain views. Drinks included.",
+   "detailed_description_ka": "რომანტიული ნავით გასეირნება ქალაქისა და მთების ხედებით. სასმელები შედის ფასში.",
+   "location_description": "Причал в центре Батуми, набережная.",
+   "location_description_ru": "Причал в центре Батуми, набережная.",
+   "location_description_en": "Pier in Batumi center, promenade.",
+   "location_description_ka": "ბრჯენი ბათუმის ცენტრში, ბულვარი.",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "c3a15424-4ccd-40f3-b0c1-eafadf630446",
+   "partner": "dce722c8-20c9-4286-a914-fb4262bbddad",
+   "city": "0799230f-ef8e-4944-b365-83e368c7edbd",
+   "meeting_point_address": "Морской порт Батуми, причал прогулочных катеров",
+   "meeting_point_address_ru": "Морской порт Батуми, причал прогулочных катеров",
+   "meeting_point_address_en": "Batumi Sea Port, pleasure boat pier",
+   "meeting_point_address_ka": "ბათუმის საზღვაო პორტი, სასეირნო კატარღების პირსი",
+   "meeting_point": "Причал у входа в порт, синие ворота",
+   "meeting_point_ru": "Причал у входа в порт, синие ворота",
+   "meeting_point_en": "Pier at the port entrance, blue gates",
+   "meeting_point_ka": "პირსი პორტის შესასვლელთან, ლურჯი კარიბჭე",
+   "activity_area": "Черноморское побережье, Батуми",
+   "activity_area_ru": "Черноморское побережье, Батуми",
+   "activity_area_en": "Black Sea coast, Batumi",
+   "activity_area_ka": "შავი ზღვის სანაპირო, ბათუმი",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": "41.638400",
+   "meeting_point_lng": "41.640400",
+   "languages": [
+    "ru",
+    "en",
+    "ka"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Drinks",
+     "Life jackets",
+     "Photographer"
+    ],
+    "ka": [
+     "სასმელები",
+     "სიცოცხლის ჟილეტები",
+     "ფოტოგრაფი"
+    ],
+    "ru": [
+     "Напитки",
+     "Спасательные жилеты",
+     "Фотограф"
+    ]
+   },
+   "price_gel": "250.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-11-29T16:26:49.546Z",
+   "updated_at": "2026-11-29T16:26:49.546Z",
+   "subcategories": [
+    "76f0b92d-b7e5-4a05-91b9-e15259d110fb"
+   ]
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+  "fields": {
+   "slug": "horse-ride-tbilisi",
+   "title": "Конная прогулка",
+   "title_ru": "Конная прогулка",
+   "title_en": "Horse ride",
+   "title_ka": "ცხენით გასეირნება",
+   "short_description": "Маршрут с красивыми видами и инструктажем.",
+   "short_description_ru": "Маршрут с красивыми видами и инструктажем.",
+   "short_description_en": "A scenic route with briefing and guidance.",
+   "short_description_ka": "მშვენიერი ხედები და ინსტრუქტაჟი.",
+   "detailed_description": "Живописный маршрут по окрестностям Тбилиси. Подходит для начинающих. Инструктор сопровождает всю прогулку.",
+   "detailed_description_ru": "Живописный маршрут по окрестностям Тбилиси. Подходит для начинающих. Инструктор сопровождает всю прогулку.",
+   "detailed_description_en": "Scenic route around Tbilisi. Suitable for beginners. Instructor accompanies the whole ride.",
+   "detailed_description_ka": "მშვენიერი მარშრუტი თბილისის შემოგარენში. შესაფერისია დამწყებთათვის. ინსტრუქტორი თან ახლავს მთელ გასეირნებას.",
+   "location_description": "Конная база в пригороде Тбилиси, 20 минут от центра.",
+   "location_description_ru": "Конная база в пригороде Тбилиси, 20 минут от центра.",
+   "location_description_en": "Horse stable in Tbilisi suburbs, 20 minutes from the center.",
+   "location_description_ka": "ცხენების ბაზა თბილისის გარეუბანში, 20 წუთის მანძილზე ცენტრიდან.",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "af8a0c53-a8e4-40c4-bbbe-c69a74d58155",
+   "partner": "d7c82df0-e97b-41e9-b36e-3f081c64f17e",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "meeting_point_address": "Конная база «Иверия», пос. Шиндиси, Тбилиси",
+   "meeting_point_address_ru": "Конная база «Иверия», пос. Шиндиси, Тбилиси",
+   "meeting_point_address_en": "Iveria Horse Ranch, Shindisi village, Tbilisi",
+   "meeting_point_address_ka": "ცხენის ბაზა «იბერია», სოფ. შინდისი, თბილისი",
+   "meeting_point": "Встреча у ворот базы, позвоните за 15 мин до приезда",
+   "meeting_point_ru": "Встреча у ворот базы, позвоните за 15 мин до приезда",
+   "meeting_point_en": "Meet at the ranch gates, call 15 min before arrival",
+   "meeting_point_ka": "შეხვედრა ბაზის კარიბჭესთან, დარეკეთ 15 წუთით ადრე",
+   "activity_area": "Пригород Тбилиси, 20 мин от центра",
+   "activity_area_ru": "Пригород Тбилиси, 20 мин от центра",
+   "activity_area_en": "Tbilisi suburbs, 20 min from center",
+   "activity_area_ka": "თბილისის გარეუბანი, ცენტრიდან 20 წუთი",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": null,
+   "meeting_point_lng": null,
+   "languages": [
+    "ru",
+    "en"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Equipment",
+     "Instructor",
+     "Photo session"
+    ],
+    "ka": [
+     "აღჭურვილობა",
+     "ინსტრუქტორი",
+     "ფოტოსესია"
+    ],
+    "ru": [
+     "Экипировка",
+     "Инструктор",
+     "Фотосессия"
+    ]
+   },
+   "price_gel": "220.00",
+   "discount_percent": 10,
+   "promo_price_gel": null,
+   "promo_valid_until": "2026-12-29T16:26:49.119Z",
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-11-29T16:26:49.326Z",
+   "updated_at": "2026-11-29T16:26:49.341Z",
+   "subcategories": [
+    "11be1fc1-2bf5-4582-a0cc-d87c3136ea00"
+   ]
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "213ecd2d-db6e-477e-80b6-8c50e07c4dae",
+  "fields": {
+   "slug": "hammam-ritual-tbilisi",
+   "title": "Хаммам-ритуал",
+   "title_ru": "Хаммам-ритуал",
+   "title_en": "Hammam ritual",
+   "title_ka": "ჰამამი-რიტუალი",
+   "short_description": "Паровой ритуал с уходом за кожей и массажем.",
+   "short_description_ru": "Паровой ритуал с уходом за кожей и массажем.",
+   "short_description_en": "Steam ritual with skin care and massage.",
+   "short_description_ka": "ორთქლის რიტუალი კანის მოვლით და მასაჟით.",
+   "detailed_description": "Комбинация пара, скраба и расслабляющего массажа. Идеально для восстановления после путешествий.",
+   "detailed_description_ru": "Комбинация пара, скраба и расслабляющего массажа. Идеально для восстановления после путешествий.",
+   "detailed_description_en": "Steam, scrub and relaxing massage combination. Perfect for travel recovery.",
+   "detailed_description_ka": "ორთქლის, სკრაბისა და დამამშვიდებელი მასაჟის კომბინაცია.",
+   "location_description": "Исторический центр Тбилиси, уютный хаммам.",
+   "location_description_ru": "Исторический центр Тбилиси, уютный хаммам.",
+   "location_description_en": "Historic center of Tbilisi, cozy hammam.",
+   "location_description_ka": "თბილისის ისტორიული ცენტრი, მყუდრო ჰამამი.",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "aa2f018d-2675-4aaf-8c7f-57841fc0a72e",
+   "partner": "6b6e5846-4978-4910-925c-8ca40c14931a",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "meeting_point_address": "ул. Абанотубани 5, Тбилиси",
+   "meeting_point_address_ru": "ул. Абанотубани 5, Тбилиси",
+   "meeting_point_address_en": "5 Abanotubani St, Tbilisi",
+   "meeting_point_address_ka": "აბანოთუბანი 5, თბილისი",
+   "meeting_point": "",
+   "meeting_point_ru": "",
+   "meeting_point_en": "",
+   "meeting_point_ka": "",
+   "activity_area": "Район серных бань",
+   "activity_area_ru": "Район серных бань",
+   "activity_area_en": "Sulfur baths district",
+   "activity_area_ka": "გოგირდის აბანოების რაიონი",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": "41.687500",
+   "meeting_point_lng": "44.811900",
+   "languages": [
+    "ru",
+    "en"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Hammam",
+     "Scrub",
+     "Massage"
+    ],
+    "ka": [
+     "ჰამამი",
+     "სკრაბი",
+     "მასაჟი"
+    ],
+    "ru": [
+     "Хаммам",
+     "Скраб",
+     "Массаж"
+    ]
+   },
+   "price_gel": "220.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-11-29T16:26:49.291Z",
+   "updated_at": "2026-11-29T16:26:49.805Z",
+   "subcategories": [
+    "22e3f593-3b3a-4b3a-98b3-97e56e917db1"
+   ]
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+  "fields": {
+   "slug": "wine-tasting-kakheti",
+   "title": "Дегустация вин в Кахетии из Тбилиси",
+   "title_ru": "Дегустация вин в Кахетии из Тбилиси",
+   "title_en": "Wine tasting in Kakheti from Tbilisi",
+   "title_ka": "ღვინის დეგუსტაცია კახეთში თბილისიდან",
+   "short_description": "Выезд в семейный винный погреб с дегустацией вин из квеври.",
+   "short_description_ru": "Выезд в семейный винный погреб с дегустацией вин из квеври.",
+   "short_description_en": "A trip to a family cellar with a tasting of qvevri wines.",
+   "short_description_ka": "გასვლა საოჯახო მარანში ქვევრის ღვინოების დეგუსტაციით.",
+   "detailed_description": "Трансфер из Тбилиси, экскурсия по винограднику и погребу, дегустация вин из квеври с традиционными закусками.",
+   "detailed_description_ru": "Трансфер из Тбилиси, экскурсия по винограднику и погребу, дегустация вин из квеври с традиционными закусками.",
+   "detailed_description_en": "Transfer from Tbilisi, a walk through the vineyard and the cellar, a tasting of qvevri wines with traditional snacks.",
+   "detailed_description_ka": "ტრანსფერი თბილისიდან, ვენახისა და მარნის დათვალიერება, ქვევრის ღვინოების დეგუსტაცია ტრადიციული წასახემსებლით.",
+   "location_description": "Винодельня в 15 минутах от Телави.",
+   "location_description_ru": "Винодельня в 15 минутах от Телави.",
+   "location_description_en": "A winery 15 minutes from Telavi.",
+   "location_description_ka": "მარანი თელავიდან 15 წუთის სავალზე.",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "84221142-f6eb-44b7-935e-509c98673100",
+   "partner": "d1365a2e-8bcd-4b99-8efa-5505e51b04c7",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "meeting_point_address": "пл. Свободы, Тбилиси",
+   "meeting_point_address_ru": "пл. Свободы, Тбилиси",
+   "meeting_point_address_en": "Freedom Square, Tbilisi",
+   "meeting_point_address_ka": "თავისუფლების მოედანი, თბილისი",
+   "meeting_point": "У выхода из метро «Площадь Свободы»",
+   "meeting_point_ru": "У выхода из метро «Площадь Свободы»",
+   "meeting_point_en": "At the Freedom Square metro exit",
+   "meeting_point_ka": "მეტრო „თავისუფლების მოედნის“ გასასვლელთან",
+   "activity_area": "Кахетия, Телави",
+   "activity_area_ru": "Кахетия, Телави",
+   "activity_area_en": "Kakheti, Telavi",
+   "activity_area_ka": "კახეთი, თელავი",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": "41.693400",
+   "meeting_point_lng": "44.801500",
+   "languages": [
+    "ru",
+    "en",
+    "ka"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Transfer",
+     "Tasting",
+     "Snacks"
+    ],
+    "ka": [
+     "ტრანსფერი",
+     "დეგუსტაცია",
+     "წასახემსებელი"
+    ],
+    "ru": [
+     "Трансфер",
+     "Дегустация",
+     "Закуски"
+    ]
+   },
+   "price_gel": "190.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:08.573Z",
+   "updated_at": "2026-12-06T11:17:50.912Z",
+   "subcategories": [
+    "ef1f2223-c206-4122-a215-786272a53d57"
+   ]
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "2d28ce22-ec53-44cf-94f7-70575b07d00c",
+  "fields": {
+   "slug": "tbilisi-city-tour",
+   "title": "Городская экскурсия по Тбилиси",
+   "title_ru": "Городская экскурсия по Тбилиси",
+   "title_en": "Tbilisi city tour",
+   "title_ka": "თბილისის ქალაქის ტური",
+   "short_description": "История, архитектура и лучшие виды города.",
+   "short_description_ru": "История, архитектура и лучшие виды города.",
+   "short_description_en": "History, architecture and best viewpoints.",
+   "short_description_ka": "ისტორია, არქიტექტურა და საუკეთესო ხედები.",
+   "detailed_description": "Маршрут включает старый город, крепость и панорамные площадки.",
+   "detailed_description_ru": "Маршрут включает старый город, крепость и панорамные площадки.",
+   "detailed_description_en": "Route includes old town, fortress and panoramic spots.",
+   "detailed_description_ka": "მარშრუტი მოიცავს ძველ ქალაქს, ციხეს და პანორამებს.",
+   "location_description": "Старт у площади Свободы. Маршрут: Метехи — Нарикала — серные бани.",
+   "location_description_ru": "Старт у площади Свободы. Маршрут: Метехи — Нарикала — серные бани.",
+   "location_description_en": "Start at Freedom Square. Route: Metekhi — Narikala — sulfur baths.",
+   "location_description_ka": "დასაწყისი თავისუფლების მოედანზე. მარშრუტი: მეტეხი — ნარიყალა — გოგირდის აბანოები.",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "8759c769-825b-4dd8-bfff-055bc45c04ed",
+   "partner": "ea6e9f5e-3412-4df7-b9f2-38e2f87dd8aa",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "meeting_point_address": "Площадь Свободы, у памятника Святому Георгию, Тбилиси",
+   "meeting_point_address_ru": "Площадь Свободы, у памятника Святому Георгию, Тбилиси",
+   "meeting_point_address_en": "Freedom Square, near Saint George monument, Tbilisi",
+   "meeting_point_address_ka": "თავისუფლების მოედანი, წმინდა გიორგის ძეგლთან, თბილისი",
+   "meeting_point": "",
+   "meeting_point_ru": "",
+   "meeting_point_en": "",
+   "meeting_point_ka": "",
+   "activity_area": "Исторический центр Тбилиси",
+   "activity_area_ru": "Исторический центр Тбилиси",
+   "activity_area_en": "Historic center of Tbilisi",
+   "activity_area_ka": "თბილისის ისტორიული ცენტრი",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": "41.693300",
+   "meeting_point_lng": "44.801500",
+   "languages": [
+    "ru",
+    "en",
+    "ka"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Guide",
+     "Entrance tickets"
+    ],
+    "ka": [
+     "გიდი",
+     "ბილეთები"
+    ],
+    "ru": [
+     "Гид",
+     "Входные билеты"
+    ]
+   },
+   "price_gel": "200.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-11-29T16:26:49.598Z",
+   "updated_at": "2026-11-29T16:26:49.598Z",
+   "subcategories": [
+    "758a4989-2906-4e25-afd4-bbcffd462cd5"
+   ]
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "2ef8a578-ec7d-4a92-86c4-cfd2df4cbaeb",
+  "fields": {
+   "slug": "zipline-park",
+   "title": "Зиплайн и верёвочный парк",
+   "title_ru": "Зиплайн и верёвочный парк",
+   "title_en": "Zipline & rope park",
+   "title_ka": "ზიპლაინი და ველური პარკი",
+   "short_description": "Адреналин и активность для всей компании.",
+   "short_description_ru": "Адреналин и активность для всей компании.",
+   "short_description_en": "Adrenaline and fun for the whole group.",
+   "short_description_ka": "ადრენალინი და გართობა ყველასთვის.",
+   "detailed_description": "Маршруты разной сложности, инструктаж и страховка включены.",
+   "detailed_description_ru": "Маршруты разной сложности, инструктаж и страховка включены.",
+   "detailed_description_en": "Routes of different difficulty, briefing and safety gear included.",
+   "detailed_description_ka": "სხვადასხვა სირთულის მარშრუტები, ინსტრუქტაჟი და უსაფრთხოება.",
+   "location_description": "Зона отдыха в 30 минутах от Тбилиси.",
+   "location_description_ru": "Зона отдыха в 30 минутах от Тбилиси.",
+   "location_description_en": "Recreation area 30 minutes from Tbilisi.",
+   "location_description_ka": "დასასვენებელი ზონა თბილისიდან 30 წუთში.",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "af8a0c53-a8e4-40c4-bbbe-c69a74d58155",
+   "partner": "87634d94-efd1-40e1-bcf4-3bac77753f77",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "meeting_point_address": "ул. Митрополита Гамрекели 2, Тбилиси (трансфер к парку включён)",
+   "meeting_point_address_ru": "ул. Митрополита Гамрекели 2, Тбилиси (трансфер к парку включён)",
+   "meeting_point_address_en": "2 Metropoliten Gamrekeli St, Tbilisi (transfer to park included)",
+   "meeting_point_address_ka": "მიტროპოლიტ გამრეკელის ქ. 2, თბილისი (ტრანსფერი ჩართულია)",
+   "meeting_point": "",
+   "meeting_point_ru": "",
+   "meeting_point_en": "",
+   "meeting_point_ka": "",
+   "activity_area": "Лесной парк, 30 мин от Тбилиси",
+   "activity_area_ru": "Лесной парк, 30 мин от Тбилиси",
+   "activity_area_en": "Forest park, 30 min from Tbilisi",
+   "activity_area_ka": "ტყის პარკი, თბილისიდან 30 წუთი",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": null,
+   "meeting_point_lng": null,
+   "languages": [
+    "ru",
+    "en"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Instructor",
+     "Safety gear"
+    ],
+    "ka": [
+     "ინსტრუქტორი",
+     "უსაფრთხოება"
+    ],
+    "ru": [
+     "Инструктор",
+     "Страховка"
+    ]
+   },
+   "price_gel": "190.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-11-29T16:26:49.434Z",
+   "updated_at": "2026-11-29T16:26:49.434Z",
+   "subcategories": [
+    "9b2c72c8-e7f6-441f-aa11-12d3522056be"
+   ]
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "32c13a46-17c9-4d1c-aa4f-e874c5be363d",
+  "fields": {
+   "slug": "paragliding-gudauri",
+   "title": "Параплан в Гудаури из Тбилиси",
+   "title_ru": "Параплан в Гудаури из Тбилиси",
+   "title_en": "Paragliding in Gudauri from Tbilisi",
+   "title_ka": "პარაპლანი გუდაურში თბილისიდან",
+   "short_description": "Тандем-полёт с инструктором над Кавказским хребтом.",
+   "short_description_ru": "Тандем-полёт с инструктором над Кавказским хребтом.",
+   "short_description_en": "A tandem flight with an instructor over the Caucasus range.",
+   "short_description_ka": "ტანდემ-ფრენა ინსტრუქტორთან ერთად კავკასიონის ქედზე.",
+   "detailed_description": "Инструктаж, тандем-полёт с сертифицированным пилотом и посадка у смотровой площадки. Полёт зависит от погоды: дату подтверждает партнёр.",
+   "detailed_description_ru": "Инструктаж, тандем-полёт с сертифицированным пилотом и посадка у смотровой площадки. Полёт зависит от погоды: дату подтверждает партнёр.",
+   "detailed_description_en": "A briefing, a tandem flight with a certified pilot and a landing near the viewpoint. Flights depend on the weather: the partner confirms the date.",
+   "detailed_description_ka": "ინსტრუქტაჟი, ტანდემ-ფრენა სერტიფიცირებულ პილოტთან ერთად და დაშვება სადამკვირვებლო მოედანთან. ფრენა ამინდზეა დამოკიდებული: თარიღს პარტნიორი ადასტურებს.",
+   "location_description": "Горнолыжный курорт в 120 км от Тбилиси.",
+   "location_description_ru": "Горнолыжный курорт в 120 км от Тбилиси.",
+   "location_description_en": "A ski resort 120 km from Tbilisi.",
+   "location_description_ka": "სათხილამურო კურორტი თბილისიდან 120 კმ-ში.",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "af8a0c53-a8e4-40c4-bbbe-c69a74d58155",
+   "partner": "ea644503-23f4-4f3e-8871-55fd5b893d16",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "meeting_point_address": "пл. Свободы, Тбилиси",
+   "meeting_point_address_ru": "пл. Свободы, Тбилиси",
+   "meeting_point_address_en": "Freedom Square, Tbilisi",
+   "meeting_point_address_ka": "თავისუფლების მოედანი, თბილისი",
+   "meeting_point": "У памятника Святому Георгию",
+   "meeting_point_ru": "У памятника Святому Георгию",
+   "meeting_point_en": "At the St. George monument",
+   "meeting_point_ka": "წმინდა გიორგის ძეგლთან",
+   "activity_area": "Гудаури",
+   "activity_area_ru": "Гудаури",
+   "activity_area_en": "Gudauri",
+   "activity_area_ka": "გუდაური",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": "41.693400",
+   "meeting_point_lng": "44.801500",
+   "languages": [
+    "ru",
+    "en"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Transfer from Tbilisi",
+     "Briefing",
+     "Gear",
+     "Insurance"
+    ],
+    "ka": [
+     "ტრანსფერი თბილისიდან",
+     "ინსტრუქტაჟი",
+     "აღჭურვილობა",
+     "დაზღვევა"
+    ],
+    "ru": [
+     "Трансфер из Тбилиси",
+     "Инструктаж",
+     "Снаряжение",
+     "Страховка"
+    ]
+   },
+   "price_gel": "250.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:08.849Z",
+   "updated_at": "2026-12-06T11:17:51.072Z",
+   "subcategories": [
+    "9b2c72c8-e7f6-441f-aa11-12d3522056be"
+   ]
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+  "fields": {
+   "slug": "spa-massage-tbilisi",
+   "title": "SPA-массаж",
+   "title_ru": "SPA-массаж",
+   "title_en": "SPA massage",
+   "title_ka": "SPA მასაჟი",
+   "short_description": "Расслабляющий массаж в центре города.",
+   "short_description_ru": "Расслабляющий массаж в центре города.",
+   "short_description_en": "A relaxing massage in the city center.",
+   "short_description_ka": "დამამშვიდებელი მასაჟი ქალაქის ცენტრში.",
+   "detailed_description": "Профессиональный массаж с использованием ароматических масел. Наши мастера имеют многолетний опыт работы.",
+   "detailed_description_ru": "Профессиональный массаж с использованием ароматических масел. Наши мастера имеют многолетний опыт работы.",
+   "detailed_description_en": "Professional massage using aromatic oils. Our masters have years of experience.",
+   "detailed_description_ka": "პროფესიონალური მასაჟი არომატული ზეთების გამოყენებით. ჩვენს ოსტატებს აქვთ მრავალწლიანი გამოცდილება.",
+   "location_description": "Центр Тбилиси, рядом с метро Руставели. Удобная парковка.",
+   "location_description_ru": "Центр Тбилиси, рядом с метро Руставели. Удобная парковка.",
+   "location_description_en": "Tbilisi city center, near Rustaveli metro. Convenient parking.",
+   "location_description_ka": "თბილისის ცენტრი, რუსთაველის მეტროს მახლობლად. მოსახერხებელი პარკინგი.",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "aa2f018d-2675-4aaf-8c7f-57841fc0a72e",
+   "partner": "be867f3e-7bb3-485d-acd3-a7517ee736ac",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "meeting_point_address": "ул. Руставели 14, Тбилиси",
+   "meeting_point_address_ru": "ул. Руставели 14, Тбилиси",
+   "meeting_point_address_en": "14 Rustaveli Ave, Tbilisi",
+   "meeting_point_address_ka": "რუსთაველის გამზ. 14, თბილისი",
+   "meeting_point": "Вход со двора, вывеска «SPA Center»",
+   "meeting_point_ru": "Вход со двора, вывеска «SPA Center»",
+   "meeting_point_en": "Entrance from the yard, «SPA Center» sign",
+   "meeting_point_ka": "შესასვლელი ეზოდან, «SPA Center»-ის ნიშანი",
+   "activity_area": "Центр Тбилиси",
+   "activity_area_ru": "Центр Тбилиси",
+   "activity_area_en": "Tbilisi city center",
+   "activity_area_ka": "თბილისის ცენტრი",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": "41.694500",
+   "meeting_point_lng": "44.800800",
+   "languages": [
+    "ru",
+    "en",
+    "ka"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Aromatic oils",
+     "Towel",
+     "Bathrobe"
+    ],
+    "ka": [
+     "არომატული ზეთები",
+     "პირსახოცი",
+     "ხალათი"
+    ],
+    "ru": [
+     "Ароматические масла",
+     "Полотенце",
+     "Халат"
+    ]
+   },
+   "price_gel": "180.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-11-29T16:26:49.125Z",
+   "updated_at": "2026-11-29T16:26:49.125Z",
+   "subcategories": [
+    "df240ea2-367d-4763-abb0-3f366f92a9bc"
+   ]
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "67aa04c8-b107-4812-87d9-f0228a29cc47",
+  "fields": {
+   "slug": "jeep-tour-kazbegi",
+   "title": "Джип-тур в Казбеги из Тбилиси",
+   "title_ru": "Джип-тур в Казбеги из Тбилиси",
+   "title_en": "Jeep tour to Kazbegi from Tbilisi",
+   "title_ka": "ჯიპ-ტური ყაზბეგში თბილისიდან",
+   "short_description": "Дорога через Крестовый перевал к церкви Гергети у подножия Казбека.",
+   "short_description_ru": "Дорога через Крестовый перевал к церкви Гергети у подножия Казбека.",
+   "short_description_en": "The road over the Jvari Pass to Gergeti church at the foot of Kazbek.",
+   "short_description_ka": "გზა ჯვრის უღელტეხილზე გერგეტის ეკლესიამდე ყაზბეგის ძირას.",
+   "detailed_description": "Выезд из Тбилиси утром: Жинвали, Ананури, Гудаури, Крестовый перевал и подъём на джипе к церкви Гергети. Возвращение вечером.",
+   "detailed_description_ru": "Выезд из Тбилиси утром: Жинвали, Ананури, Гудаури, Крестовый перевал и подъём на джипе к церкви Гергети. Возвращение вечером.",
+   "detailed_description_en": "Morning departure from Tbilisi: Zhinvali, Ananuri, Gudauri, the Jvari Pass and a jeep ride up to Gergeti church. Back in the evening.",
+   "detailed_description_ka": "გამგზავრება თბილისიდან დილით: ჟინვალი, ანანური, გუდაური, ჯვრის უღელტეხილი და ჯიპით ასვლა გერგეტის ეკლესიამდე. დაბრუნება საღამოს.",
+   "location_description": "Степанцминда, 150 км от Тбилиси.",
+   "location_description_ru": "Степанцминда, 150 км от Тбилиси.",
+   "location_description_en": "Stepantsminda, 150 km from Tbilisi.",
+   "location_description_ka": "სტეფანწმინდა, თბილისიდან 150 კმ-ში.",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "8759c769-825b-4dd8-bfff-055bc45c04ed",
+   "partner": "695adcc1-4527-4e52-92b4-e5dd4d7908e4",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "meeting_point_address": "пл. Свободы, Тбилиси",
+   "meeting_point_address_ru": "пл. Свободы, Тбилиси",
+   "meeting_point_address_en": "Freedom Square, Tbilisi",
+   "meeting_point_address_ka": "თავისუფლების მოედანი, თბილისი",
+   "meeting_point": "У памятника Святому Георгию",
+   "meeting_point_ru": "У памятника Святому Георгию",
+   "meeting_point_en": "At the St. George monument",
+   "meeting_point_ka": "წმინდა გიორგის ძეგლთან",
+   "activity_area": "Казбеги",
+   "activity_area_ru": "Казбеги",
+   "activity_area_en": "Kazbegi",
+   "activity_area_ka": "ყაზბეგი",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": "41.693400",
+   "meeting_point_lng": "44.801500",
+   "languages": [
+    "ru",
+    "en",
+    "ka"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Transport",
+     "Guide",
+     "Lunch"
+    ],
+    "ka": [
+     "ტრანსპორტი",
+     "გიდი",
+     "სადილი"
+    ],
+    "ru": [
+     "Транспорт",
+     "Гид",
+     "Обед"
+    ]
+   },
+   "price_gel": "160.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:08.903Z",
+   "updated_at": "2026-12-06T11:17:51.103Z",
+   "subcategories": []
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "73e38847-f155-499a-b19a-249387c8dd88",
+  "fields": {
+   "slug": "sunset-ride-tbilisi",
+   "title": "Конная прогулка на закате",
+   "title_ru": "Конная прогулка на закате",
+   "title_en": "Sunset horse ride",
+   "title_ka": "ცხენით გასეირნება მზის ჩასვლისას",
+   "short_description": "Мягкий маршрут и красивые виды на закат.",
+   "short_description_ru": "Мягкий маршрут и красивые виды на закат.",
+   "short_description_en": "Easy route with sunset views.",
+   "short_description_ka": "მშვიდი მარშრუტი და მზის ჩასვლის ხედები.",
+   "detailed_description": "Идеально для первого знакомства с верховой ездой и красивых фото.",
+   "detailed_description_ru": "Идеально для первого знакомства с верховой ездой и красивых фото.",
+   "detailed_description_en": "Perfect for first ride experience and photos.",
+   "detailed_description_ka": "შესანიშნავია პირველადი გამოცდილებისთვის და ფოტოებისთვის.",
+   "location_description": "",
+   "location_description_ru": "",
+   "location_description_en": "",
+   "location_description_ka": "",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "af8a0c53-a8e4-40c4-bbbe-c69a74d58155",
+   "partner": "d7c82df0-e97b-41e9-b36e-3f081c64f17e",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "meeting_point_address": "Конная база «Иверия», пос. Шиндиси, Тбилиси",
+   "meeting_point_address_ru": "Конная база «Иверия», пос. Шиндиси, Тбилиси",
+   "meeting_point_address_en": "Iveria Horse Ranch, Shindisi village, Tbilisi",
+   "meeting_point_address_ka": "ცხენის ბაზა «იბერია», სოფ. შინდისი, თბილისი",
+   "meeting_point": "",
+   "meeting_point_ru": "",
+   "meeting_point_en": "",
+   "meeting_point_ka": "",
+   "activity_area": "Пригород Тбилиси, панорамный маршрут",
+   "activity_area_ru": "Пригород Тбилиси, панорамный маршрут",
+   "activity_area_en": "Tbilisi suburbs, panoramic route",
+   "activity_area_ka": "თბილისის გარეუბანი, პანორამული მარშრუტი",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": null,
+   "meeting_point_lng": null,
+   "languages": [
+    "ru",
+    "en"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Helmet",
+     "Instructor"
+    ],
+    "ka": [
+     "ჩაფხუტი",
+     "ინსტრუქტორი"
+    ],
+    "ru": [
+     "Шлем",
+     "Инструктор"
+    ]
+   },
+   "price_gel": "180.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-11-29T16:26:49.372Z",
+   "updated_at": "2026-11-29T16:26:49.372Z",
+   "subcategories": [
+    "06df8793-4154-4152-b605-b3120dbc5d5d"
+   ]
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+  "fields": {
+   "slug": "couple-photo-batumi",
+   "title": "Пара у моря",
+   "title_ru": "Пара у моря",
+   "title_en": "Couple by the sea",
+   "title_ka": "წყვილი ზღვის პირას",
+   "short_description": "Романтичная фотосессия на побережье Батуми.",
+   "short_description_ru": "Романтичная фотосессия на побережье Батуми.",
+   "short_description_en": "Romantic photo session on Batumi coast.",
+   "short_description_ka": "რომანტიკული ფოტოსესია ბათუმის სანაპიროზე.",
+   "detailed_description": "Выбор 2-3 локаций, помощь со стилем и позированием.",
+   "detailed_description_ru": "Выбор 2-3 локаций, помощь со стилем и позированием.",
+   "detailed_description_en": "2-3 locations, styling and posing guidance.",
+   "detailed_description_ka": "2-3 ლოკაცია, სტილის და პოზირების რჩევები.",
+   "location_description": "Набережная Батуми и прилегающие улицы.",
+   "location_description_ru": "Набережная Батуми и прилегающие улицы.",
+   "location_description_en": "Batumi promenade and nearby streets.",
+   "location_description_ka": "ბათუმის ბულვარი და მიმდებარე ქუჩები.",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "9d045e00-e2a1-4ac1-a3ea-9eb40c717b22",
+   "partner": "5ffa535f-b7a8-4f97-a4d7-d14e736ba938",
+   "city": "0799230f-ef8e-4944-b365-83e368c7edbd",
+   "meeting_point_address": "Батумский бульвар, у Музыкального фонтана, Батуми",
+   "meeting_point_address_ru": "Батумский бульвар, у Музыкального фонтана, Батуми",
+   "meeting_point_address_en": "Batumi Boulevard, near the Musical Fountain, Batumi",
+   "meeting_point_address_ka": "ბათუმის ბულვარი, მუსიკალური შადრევნის მახლობლად, ბათუმი",
+   "meeting_point": "",
+   "meeting_point_ru": "",
+   "meeting_point_en": "",
+   "meeting_point_ka": "",
+   "activity_area": "Батумская набережная",
+   "activity_area_ru": "Батумская набережная",
+   "activity_area_en": "Batumi promenade",
+   "activity_area_ka": "ბათუმის ბულვარი",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": "41.645000",
+   "meeting_point_lng": "41.636100",
+   "languages": [
+    "ru",
+    "en",
+    "ka"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Photographer",
+     "30 edited photos"
+    ],
+    "ka": [
+     "ფოტოგრაფი",
+     "30 დამუშავებული ფოტო"
+    ],
+    "ru": [
+     "Фотограф",
+     "30 обработанных фото"
+    ]
+   },
+   "price_gel": "210.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-11-29T16:26:49.513Z",
+   "updated_at": "2026-11-29T16:26:49.513Z",
+   "subcategories": [
+    "ee37e05b-5eb1-40e7-a8f4-7e467604813c"
+   ]
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+  "fields": {
+   "slug": "family-photo-batumi",
+   "title": "Семейная фотосессия в Батуми",
+   "title_ru": "Семейная фотосессия в Батуми",
+   "title_en": "Family photo session in Batumi",
+   "title_ka": "საოჯახო ფოტოსესია ბათუმში",
+   "short_description": "Съёмка на бульваре или в студии, обработанные фото через неделю.",
+   "short_description_ru": "Съёмка на бульваре или в студии, обработанные фото через неделю.",
+   "short_description_en": "A shoot on the boulevard or in the studio, edited photos within a week.",
+   "short_description_ka": "გადაღება ბულვარზე ან სტუდიაში, დამუშავებული ფოტოები ერთ კვირაში.",
+   "detailed_description": "Фотограф помогает с позами и выбором места. Подходит для семьи с детьми и для пары.",
+   "detailed_description_ru": "Фотограф помогает с позами и выбором места. Подходит для семьи с детьми и для пары.",
+   "detailed_description_en": "The photographer helps with posing and choosing the spot. Suits families with children and couples.",
+   "detailed_description_ka": "ფოტოგრაფი დაგეხმარებათ პოზებსა და ადგილის შერჩევაში. შესაფერისია ოჯახისთვის ბავშვებით და წყვილისთვის.",
+   "location_description": "Набережная и старый город.",
+   "location_description_ru": "Набережная и старый город.",
+   "location_description_en": "The waterfront and the old town.",
+   "location_description_ka": "სანაპირო და ძველი ქალაქი.",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "9d045e00-e2a1-4ac1-a3ea-9eb40c717b22",
+   "partner": "1c5753f5-de4b-46d2-9fce-eed3cd2ba865",
+   "city": "0799230f-ef8e-4944-b365-83e368c7edbd",
+   "meeting_point_address": "Приморский бульвар, Батуми",
+   "meeting_point_address_ru": "Приморский бульвар, Батуми",
+   "meeting_point_address_en": "Batumi Boulevard",
+   "meeting_point_address_ka": "ბათუმის ბულვარი",
+   "meeting_point": "У Алфавитной башни",
+   "meeting_point_ru": "У Алфавитной башни",
+   "meeting_point_en": "At the Alphabet Tower",
+   "meeting_point_ka": "ანბანის კოშკთან",
+   "activity_area": "Батуми",
+   "activity_area_ru": "Батуми",
+   "activity_area_en": "Batumi",
+   "activity_area_ka": "ბათუმი",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": "41.656000",
+   "meeting_point_lng": "41.639000",
+   "languages": [
+    "ru",
+    "en",
+    "ka"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Photographer",
+     "Editing",
+     "Online gallery"
+    ],
+    "ka": [
+     "ფოტოგრაფი",
+     "დამუშავება",
+     "ონლაინ-გალერეა"
+    ],
+    "ru": [
+     "Фотограф",
+     "Обработка",
+     "Онлайн-галерея"
+    ]
+   },
+   "price_gel": "150.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:08.926Z",
+   "updated_at": "2026-12-06T11:06:29.341Z",
+   "subcategories": []
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+  "fields": {
+   "slug": "rafting-aragvi",
+   "title": "Рафтинг на Арагви из Тбилиси",
+   "title_ru": "Рафтинг на Арагви из Тбилиси",
+   "title_en": "Rafting on the Aragvi from Tbilisi",
+   "title_ka": "რაფტინგი არაგვზე თბილისიდან",
+   "short_description": "Сплав на рафте с гидом по Арагви.",
+   "short_description_ru": "Сплав на рафте с гидом по Арагви.",
+   "short_description_en": "A guided raft trip down the Aragvi.",
+   "short_description_ka": "რაფტით დაშვება არაგვზე გიდთან ერთად.",
+   "detailed_description": "Инструктаж на берегу, сплав в команде с гидом, горячий чай после финиша. Возраст — от 12 лет.",
+   "detailed_description_ru": "Инструктаж на берегу, сплав в команде с гидом, горячий чай после финиша. Возраст — от 12 лет.",
+   "detailed_description_en": "A briefing on the bank, a team raft trip with a guide, hot tea after the finish. Age 12+.",
+   "detailed_description_ka": "ინსტრუქტაჟი ნაპირზე, გუნდური დაშვება გიდთან ერთად, ცხელი ჩაი ფინიშის შემდეგ. ასაკი — 12 წლიდან.",
+   "location_description": "Ущелье Арагви, 90 км от Тбилиси.",
+   "location_description_ru": "Ущелье Арагви, 90 км от Тбилиси.",
+   "location_description_en": "The Aragvi gorge, 90 km from Tbilisi.",
+   "location_description_ka": "არაგვის ხეობა, თბილისიდან 90 კმ-ში.",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "af8a0c53-a8e4-40c4-bbbe-c69a74d58155",
+   "partner": "1a6edf33-0c06-4423-8b7f-c0d5769e354f",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "meeting_point_address": "пл. Свободы, Тбилиси",
+   "meeting_point_address_ru": "пл. Свободы, Тбилиси",
+   "meeting_point_address_en": "Freedom Square, Tbilisi",
+   "meeting_point_address_ka": "თავისუფლების მოედანი, თბილისი",
+   "meeting_point": "У памятника Святому Георгию",
+   "meeting_point_ru": "У памятника Святому Георгию",
+   "meeting_point_en": "At the St. George monument",
+   "meeting_point_ka": "წმინდა გიორგის ძეგლთან",
+   "activity_area": "Пасанаури",
+   "activity_area_ru": "Пасанаури",
+   "activity_area_en": "Pasanauri",
+   "activity_area_ka": "ფასანაური",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": "41.693400",
+   "meeting_point_lng": "44.801500",
+   "languages": [
+    "ru",
+    "en",
+    "ka"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Transfer from Tbilisi",
+     "Wetsuit",
+     "Helmet and vest",
+     "Guide"
+    ],
+    "ka": [
+     "ტრანსფერი თბილისიდან",
+     "ჰიდროკოსტიუმი",
+     "ჩაფხუტი და ჟილეტი",
+     "გიდი"
+    ],
+    "ru": [
+     "Трансфер из Тбилиси",
+     "Гидрокостюм",
+     "Шлем и жилет",
+     "Гид"
+    ]
+   },
+   "price_gel": "140.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:08.877Z",
+   "updated_at": "2026-12-06T11:17:51.090Z",
+   "subcategories": [
+    "9b2c72c8-e7f6-441f-aa11-12d3522056be"
+   ]
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "f6473c04-449f-4b56-85ef-2b40eacf052a",
+  "fields": {
+   "slug": "city-hike-tbilisi",
+   "title": "Городской хайкинг",
+   "title_ru": "Городской хайкинг",
+   "title_en": "City hike",
+   "title_ka": "ქალაქური ჰაიკინგი",
+   "short_description": "Пеший маршрут по видовым точкам Тбилиси.",
+   "short_description_ru": "Пеший маршрут по видовым точкам Тбилиси.",
+   "short_description_en": "Walking route across scenic points of Tbilisi.",
+   "short_description_ka": "სასეირნო მარშრუტი თბილისის ხედებით.",
+   "detailed_description": "Подходит для всех уровней. Увидим старый город и панорамные точки.",
+   "detailed_description_ru": "Подходит для всех уровней. Увидим старый город и панорамные точки.",
+   "detailed_description_en": "Suitable for all levels. Old town and panoramic spots.",
+   "detailed_description_ka": "ყველა დონისთვის. ძველი ქალაქი და პანორამები.",
+   "location_description": "",
+   "location_description_ru": "",
+   "location_description_en": "",
+   "location_description_ka": "",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "af8a0c53-a8e4-40c4-bbbe-c69a74d58155",
+   "partner": "20aa40ce-1e2b-42f2-ab2d-9575303c4f65",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "meeting_point_address": "Площадь Свободы, у фонтана, Тбилиси",
+   "meeting_point_address_ru": "Площадь Свободы, у фонтана, Тбилиси",
+   "meeting_point_address_en": "Freedom Square, near the fountain, Tbilisi",
+   "meeting_point_address_ka": "თავისუფლების მოედანი, ფონტანთან, თბილისი",
+   "meeting_point": "Гид будет держать табличку с названием тура",
+   "meeting_point_ru": "Гид будет держать табличку с названием тура",
+   "meeting_point_en": "Guide will hold a sign with the tour name",
+   "meeting_point_ka": "გიდი დაიჭერს დაფას ტურის სახელით",
+   "activity_area": "Исторический центр Тбилиси",
+   "activity_area_ru": "Исторический центр Тбилиси",
+   "activity_area_en": "Historic center of Tbilisi",
+   "activity_area_ka": "თბილისის ისტორიული ცენტრი",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": "41.693300",
+   "meeting_point_lng": "44.801500",
+   "languages": [
+    "ru",
+    "en",
+    "ka"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Guide",
+     "Bottle of water"
+    ],
+    "ka": [
+     "გიდი",
+     "წყალი"
+    ],
+    "ru": [
+     "Гид",
+     "Бутылка воды"
+    ]
+   },
+   "price_gel": "150.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-11-29T16:26:49.401Z",
+   "updated_at": "2026-11-29T16:26:49.401Z",
+   "subcategories": [
+    "3016e5c6-4732-45d9-90a1-0c04dda52f25"
+   ]
+  }
+ },
+ {
+  "model": "catalog.experience",
+  "pk": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+  "fields": {
+   "slug": "khinkali-masterclass-tbilisi",
+   "title": "Мастер-класс по хинкали",
+   "title_ru": "Мастер-класс по хинкали",
+   "title_en": "Khinkali cooking class",
+   "title_ka": "ხინკლის მასტერკლასი",
+   "short_description": "Готовим хинкали и хачапури с шефом и ужинаем приготовленным.",
+   "short_description_ru": "Готовим хинкали и хачапури с шефом и ужинаем приготовленным.",
+   "short_description_en": "Cook khinkali and khachapuri with a chef and have dinner with what you made.",
+   "short_description_ka": "ვამზადებთ ხინკალს და ხაჭაპურს შეფთან ერთად და ვვახშმობთ მომზადებულით.",
+   "detailed_description": "Шеф показывает, как замесить тесто, собрать хинкали и испечь аджарский хачапури. После занятия — ужин с вином.",
+   "detailed_description_ru": "Шеф показывает, как замесить тесто, собрать хинкали и испечь аджарский хачапури. После занятия — ужин с вином.",
+   "detailed_description_en": "The chef shows how to knead the dough, fold khinkali and bake Adjarian khachapuri. Dinner with wine follows the class.",
+   "detailed_description_ka": "შეფი გაჩვენებთ, როგორ მოზილოთ ცომი, გამოძერწოთ ხინკალი და გამოაცხოთ აჭარული ხაჭაპური. მასტერკლასის შემდეგ — ვახშამი ღვინით.",
+   "location_description": "Кулинарная студия в старом городе.",
+   "location_description_ru": "Кулинарная студия в старом городе.",
+   "location_description_en": "A cooking studio in the old town.",
+   "location_description_ka": "კულინარიული სტუდია ძველ ქალაქში.",
+   "location_note": "",
+   "location_note_ru": null,
+   "location_note_en": null,
+   "location_note_ka": null,
+   "primary_category": "84221142-f6eb-44b7-935e-509c98673100",
+   "partner": "2876df7b-ef5f-42e0-9f59-5e5b21da49bd",
+   "city": "14cd5f9d-c9c8-4b4d-9a9e-2570bcdc7c8b",
+   "meeting_point_address": "ул. Котэ Абхази 28, Тбилиси",
+   "meeting_point_address_ru": "ул. Котэ Абхази 28, Тбилиси",
+   "meeting_point_address_en": "28 Kote Abkhazi St, Tbilisi",
+   "meeting_point_address_ka": "კოტე აფხაზის ქ. 28, თბილისი",
+   "meeting_point": "Вход со двора",
+   "meeting_point_ru": "Вход со двора",
+   "meeting_point_en": "Entrance from the courtyard",
+   "meeting_point_ka": "შესასვლელი ეზოდან",
+   "activity_area": "Старый Тбилиси",
+   "activity_area_ru": "Старый Тбилиси",
+   "activity_area_en": "Old Tbilisi",
+   "activity_area_ka": "ძველი თბილისი",
+   "meeting_place_is_venue": false,
+   "exact_address": "",
+   "exact_address_ru": null,
+   "exact_address_en": null,
+   "exact_address_ka": null,
+   "meeting_point_lat": "41.692500",
+   "meeting_point_lng": "44.807500",
+   "languages": [
+    "ru",
+    "en",
+    "ka"
+   ],
+   "available_months": [],
+   "includes_i18n": {
+    "en": [
+     "Ingredients",
+     "Apron",
+     "Dinner with wine"
+    ],
+    "ka": [
+     "ინგრედიენტები",
+     "წინსაფარი",
+     "ვახშამი ღვინით"
+    ],
+    "ru": [
+     "Продукты",
+     "Фартук",
+     "Ужин с вином"
+    ]
+   },
+   "price_gel": "120.00",
+   "discount_percent": null,
+   "promo_price_gel": null,
+   "promo_valid_until": null,
+   "cover_image": "",
+   "cover_image_url": "",
+   "cover_in_gallery": true,
+   "cover_image_position_y": 50,
+   "is_active": true,
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:08.824Z",
+   "updated_at": "2026-12-06T11:06:29.231Z",
+   "subcategories": []
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 1,
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "tag": "f82ec201-b99e-4294-b128-3576205b964d"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 2,
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "tag": "9796243d-b683-4f4a-a8bf-edbd30fcd510"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 3,
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "tag": "38b4dff5-177d-4a10-96d1-1ced75906cc3"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 4,
+  "fields": {
+   "experience": "213ecd2d-db6e-477e-80b6-8c50e07c4dae",
+   "tag": "f82ec201-b99e-4294-b128-3576205b964d"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 5,
+  "fields": {
+   "experience": "213ecd2d-db6e-477e-80b6-8c50e07c4dae",
+   "tag": "38b4dff5-177d-4a10-96d1-1ced75906cc3"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 6,
+  "fields": {
+   "experience": "213ecd2d-db6e-477e-80b6-8c50e07c4dae",
+   "tag": "f1beabf4-1db5-447a-8100-f311542e7bdf"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 7,
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "tag": "c3dc47f6-28ab-437b-a93c-a06f4dea4c92"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 8,
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "tag": "f50117e3-f4ec-4deb-9081-daf39f3bc4d7"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 9,
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "tag": "654aa842-2da0-498b-bf0d-801413aaa2bf"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 10,
+  "fields": {
+   "experience": "73e38847-f155-499a-b19a-249387c8dd88",
+   "tag": "f82ec201-b99e-4294-b128-3576205b964d"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 11,
+  "fields": {
+   "experience": "73e38847-f155-499a-b19a-249387c8dd88",
+   "tag": "38b4dff5-177d-4a10-96d1-1ced75906cc3"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 12,
+  "fields": {
+   "experience": "73e38847-f155-499a-b19a-249387c8dd88",
+   "tag": "f1beabf4-1db5-447a-8100-f311542e7bdf"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 13,
+  "fields": {
+   "experience": "f6473c04-449f-4b56-85ef-2b40eacf052a",
+   "tag": "bcc5bfbb-846f-4981-b7d0-a8b6b361870e"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 14,
+  "fields": {
+   "experience": "f6473c04-449f-4b56-85ef-2b40eacf052a",
+   "tag": "654aa842-2da0-498b-bf0d-801413aaa2bf"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 15,
+  "fields": {
+   "experience": "2ef8a578-ec7d-4a92-86c4-cfd2df4cbaeb",
+   "tag": "c3dc47f6-28ab-437b-a93c-a06f4dea4c92"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 16,
+  "fields": {
+   "experience": "2ef8a578-ec7d-4a92-86c4-cfd2df4cbaeb",
+   "tag": "9add1faa-c69a-4105-8038-211ee4e6391b"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 17,
+  "fields": {
+   "experience": "2ef8a578-ec7d-4a92-86c4-cfd2df4cbaeb",
+   "tag": "654aa842-2da0-498b-bf0d-801413aaa2bf"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 18,
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "tag": "f82ec201-b99e-4294-b128-3576205b964d"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 19,
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "tag": "9796243d-b683-4f4a-a8bf-edbd30fcd510"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 20,
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "tag": "9796243d-b683-4f4a-a8bf-edbd30fcd510"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 21,
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "tag": "38b4dff5-177d-4a10-96d1-1ced75906cc3"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 22,
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "tag": "f1beabf4-1db5-447a-8100-f311542e7bdf"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 23,
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "tag": "f82ec201-b99e-4294-b128-3576205b964d"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 24,
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "tag": "654aa842-2da0-498b-bf0d-801413aaa2bf"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 25,
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "tag": "f1beabf4-1db5-447a-8100-f311542e7bdf"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 26,
+  "fields": {
+   "experience": "2d28ce22-ec53-44cf-94f7-70575b07d00c",
+   "tag": "bcc5bfbb-846f-4981-b7d0-a8b6b361870e"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 27,
+  "fields": {
+   "experience": "2d28ce22-ec53-44cf-94f7-70575b07d00c",
+   "tag": "654aa842-2da0-498b-bf0d-801413aaa2bf"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 28,
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "tag": "f50117e3-f4ec-4deb-9081-daf39f3bc4d7"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 29,
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "tag": "38b4dff5-177d-4a10-96d1-1ced75906cc3"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 30,
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "tag": "654aa842-2da0-498b-bf0d-801413aaa2bf"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 31,
+  "fields": {
+   "experience": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+   "tag": "bcc5bfbb-846f-4981-b7d0-a8b6b361870e"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 32,
+  "fields": {
+   "experience": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+   "tag": "38b4dff5-177d-4a10-96d1-1ced75906cc3"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 33,
+  "fields": {
+   "experience": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+   "tag": "654aa842-2da0-498b-bf0d-801413aaa2bf"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 34,
+  "fields": {
+   "experience": "32c13a46-17c9-4d1c-aa4f-e874c5be363d",
+   "tag": "c3dc47f6-28ab-437b-a93c-a06f4dea4c92"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 35,
+  "fields": {
+   "experience": "32c13a46-17c9-4d1c-aa4f-e874c5be363d",
+   "tag": "f50117e3-f4ec-4deb-9081-daf39f3bc4d7"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 36,
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "tag": "c3dc47f6-28ab-437b-a93c-a06f4dea4c92"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 37,
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "tag": "654aa842-2da0-498b-bf0d-801413aaa2bf"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 38,
+  "fields": {
+   "experience": "67aa04c8-b107-4812-87d9-f0228a29cc47",
+   "tag": "bcc5bfbb-846f-4981-b7d0-a8b6b361870e"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 39,
+  "fields": {
+   "experience": "67aa04c8-b107-4812-87d9-f0228a29cc47",
+   "tag": "654aa842-2da0-498b-bf0d-801413aaa2bf"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 40,
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "tag": "bcc5bfbb-846f-4981-b7d0-a8b6b361870e"
+  }
+ },
+ {
+  "model": "catalog.experiencetag",
+  "pk": 41,
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "tag": "9add1faa-c69a-4105-8038-211ee4e6391b"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroup",
+  "pk": "14aa4382-2947-4ab7-8d8e-28651515d9a8",
+  "fields": {
+   "experience": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+   "kind": "format",
+   "slug": "format",
+   "title": "",
+   "title_ru": "",
+   "title_en": "",
+   "title_ka": "",
+   "unit": "",
+   "unit_ru": null,
+   "unit_en": null,
+   "unit_ka": null,
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:30.506Z",
+   "updated_at": "2026-12-06T11:06:30.506Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroup",
+  "pk": "1a3e1085-2c2b-4be3-b9ad-bd23f7cfa228",
+  "fields": {
+   "experience": "67aa04c8-b107-4812-87d9-f0228a29cc47",
+   "kind": "format",
+   "slug": "format",
+   "title": "",
+   "title_ru": "",
+   "title_en": "",
+   "title_ka": "",
+   "unit": "",
+   "unit_ru": null,
+   "unit_en": null,
+   "unit_ka": null,
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:30.757Z",
+   "updated_at": "2026-12-06T11:06:30.757Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroup",
+  "pk": "2832aef2-35c6-4622-a0bf-908203e85de3",
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "kind": "custom",
+   "slug": "level",
+   "title": "Уровень",
+   "title_ru": "Уровень",
+   "title_en": "Level",
+   "title_ka": "დონე",
+   "unit": "",
+   "unit_ru": null,
+   "unit_en": null,
+   "unit_ka": null,
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:09.307Z",
+   "updated_at": "2026-12-06T11:06:30.245Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroup",
+  "pk": "30b90b38-3918-4a21-80ad-3a36c2eeb882",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "kind": "custom",
+   "slug": "package",
+   "title": "Пакет",
+   "title_ru": "Пакет",
+   "title_en": "Package",
+   "title_ka": "პაკეტი",
+   "unit": "",
+   "unit_ru": null,
+   "unit_en": null,
+   "unit_ka": null,
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:08.951Z",
+   "updated_at": "2026-12-06T11:06:29.366Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroup",
+  "pk": "8b325cd3-aa74-4feb-9202-575b34469d51",
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "kind": "custom",
+   "slug": "route",
+   "title": "Маршрут",
+   "title_ru": "Маршрут",
+   "title_en": "Route",
+   "title_ka": "მარშრუტი",
+   "unit": "",
+   "unit_ru": null,
+   "unit_en": null,
+   "unit_ka": null,
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:30.653Z",
+   "updated_at": "2026-12-06T11:06:30.653Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroup",
+  "pk": "94bd8463-05c6-4001-b23c-4000d34a9ce9",
+  "fields": {
+   "experience": "213ecd2d-db6e-477e-80b6-8c50e07c4dae",
+   "kind": "format",
+   "slug": "format",
+   "title": "",
+   "title_ru": "",
+   "title_en": "",
+   "title_ka": "",
+   "unit": "",
+   "unit_ru": null,
+   "unit_en": null,
+   "unit_ka": null,
+   "sort_order": 0,
+   "created_at": "2026-11-29T16:26:49.773Z",
+   "updated_at": "2026-11-29T16:26:49.773Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroup",
+  "pk": "97da6f82-b245-4071-8f64-9c33d7a103e2",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "kind": "custom",
+   "slug": "package",
+   "title": "Пакет",
+   "title_ru": "Пакет",
+   "title_en": "Package",
+   "title_ka": "პაკეტი",
+   "unit": "",
+   "unit_ru": null,
+   "unit_en": null,
+   "unit_ka": null,
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:09.142Z",
+   "updated_at": "2026-12-06T11:06:29.638Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroup",
+  "pk": "c953e82b-10ba-4ab2-a619-2e79e4a92490",
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "kind": "custom",
+   "slug": "wine-set",
+   "title": "Дегустационный сет",
+   "title_ru": "Дегустационный сет",
+   "title_en": "Tasting set",
+   "title_ka": "სადეგუსტაციო ნაკრები",
+   "unit": "",
+   "unit_ru": null,
+   "unit_en": null,
+   "unit_ka": null,
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:30.387Z",
+   "updated_at": "2026-12-06T11:06:30.387Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroup",
+  "pk": "e5e18bd6-d0d4-42e5-89e4-f065725ad307",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "kind": "format",
+   "slug": "format",
+   "title": "",
+   "title_ru": "",
+   "title_en": "",
+   "title_ka": "",
+   "unit": "",
+   "unit_ru": null,
+   "unit_en": null,
+   "unit_ka": null,
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:09.229Z",
+   "updated_at": "2026-12-06T11:06:30.048Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroup",
+  "pk": "f62930fa-1eef-402f-bf92-0f28846b8509",
+  "fields": {
+   "experience": "32c13a46-17c9-4d1c-aa4f-e874c5be363d",
+   "kind": "custom",
+   "slug": "flight",
+   "title": "Программа",
+   "title_ru": "Программа",
+   "title_en": "Program",
+   "title_ka": "პროგრამა",
+   "unit": "",
+   "unit_ru": null,
+   "unit_en": null,
+   "unit_ka": null,
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:30.577Z",
+   "updated_at": "2026-12-06T11:06:30.577Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroup",
+  "pk": "fcd15059-6c6a-4c62-8794-6450d3249df7",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "kind": "custom",
+   "slug": "massage-kind",
+   "title": "Вид массажа",
+   "title_ru": "Вид массажа",
+   "title_en": "Massage type",
+   "title_ka": "მასაჟის სახე",
+   "unit": "",
+   "unit_ru": null,
+   "unit_en": null,
+   "unit_ka": null,
+   "sort_order": 0,
+   "created_at": "2026-11-29T16:26:49.648Z",
+   "updated_at": "2026-11-29T16:26:49.648Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroup",
+  "pk": "fff59f22-4c2c-4d48-98c1-b5fcf475bd03",
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "kind": "custom",
+   "slug": "package",
+   "title": "Пакет",
+   "title_ru": "Пакет",
+   "title_en": "Package",
+   "title_ka": "პაკეტი",
+   "unit": "",
+   "unit_ru": null,
+   "unit_en": null,
+   "unit_ka": null,
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:09.064Z",
+   "updated_at": "2026-12-06T11:06:29.518Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "029b70ab-b14a-45e3-8dce-9d77419f753a",
+  "fields": {
+   "group": "8b325cd3-aa74-4feb-9202-575b34469d51",
+   "slug": "rapids",
+   "title": "С порогами",
+   "title_ru": "С порогами",
+   "title_en": "With rapids",
+   "title_ka": "ზღურბლებით",
+   "sort_order": 1,
+   "created_at": "2026-12-06T11:06:30.671Z",
+   "updated_at": "2026-12-06T11:06:30.671Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "04cd7f91-f509-4ef8-8867-2a4bf9088394",
+  "fields": {
+   "group": "94bd8463-05c6-4001-b23c-4000d34a9ce9",
+   "slug": "private",
+   "title": "Приватный зал",
+   "title_ru": "Приватный зал",
+   "title_en": "Private hall",
+   "title_ka": "კერძო დარბაზი",
+   "sort_order": 1,
+   "created_at": "2026-11-29T16:26:49.783Z",
+   "updated_at": "2026-11-29T16:26:49.783Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "08861201-e765-4644-bbb6-5b635cd41852",
+  "fields": {
+   "group": "fff59f22-4c2c-4d48-98c1-b5fcf475bd03",
+   "slug": "mini",
+   "title": "15 фото",
+   "title_ru": "15 фото",
+   "title_en": "15 photos",
+   "title_ka": "15 ფოტო",
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:09.073Z",
+   "updated_at": "2026-12-06T11:06:29.524Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "106fc8b3-f0aa-422e-97bf-5e76ceeb3452",
+  "fields": {
+   "group": "f62930fa-1eef-402f-bf92-0f28846b8509",
+   "slug": "video",
+   "title": "Длинный полёт с видео",
+   "title_ru": "Длинный полёт с видео",
+   "title_en": "Long flight with video",
+   "title_ka": "გრძელი ფრენა ვიდეოთი",
+   "sort_order": 2,
+   "created_at": "2026-12-06T11:06:30.605Z",
+   "updated_at": "2026-12-06T11:06:30.605Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "19638a23-4d20-4490-9d3f-b0fe7c6ff3fe",
+  "fields": {
+   "group": "97da6f82-b245-4071-8f64-9c33d7a103e2",
+   "slug": "video",
+   "title": "40 фото и видео",
+   "title_ru": "40 фото и видео",
+   "title_en": "40 photos and a video",
+   "title_ka": "40 ფოტო და ვიდეო",
+   "sort_order": 2,
+   "created_at": "2026-12-06T11:06:09.162Z",
+   "updated_at": "2026-12-06T11:06:29.678Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "1f253fa3-0263-4676-8232-51c99f8a9f08",
+  "fields": {
+   "group": "2832aef2-35c6-4622-a0bf-908203e85de3",
+   "slug": "beginner",
+   "title": "Для новичков",
+   "title_ru": "Для новичков",
+   "title_en": "Beginners",
+   "title_ka": "დამწყებთათვის",
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:09.312Z",
+   "updated_at": "2026-12-06T11:06:30.254Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "339ca6ba-648f-4cc5-930e-9e7585157d75",
+  "fields": {
+   "group": "8b325cd3-aa74-4feb-9202-575b34469d51",
+   "slug": "calm",
+   "title": "Спокойный",
+   "title_ru": "Спокойный",
+   "title_en": "Calm",
+   "title_ka": "მშვიდი",
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:30.663Z",
+   "updated_at": "2026-12-06T11:06:30.663Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "3657a050-1d2c-4872-894a-5ae3108593c8",
+  "fields": {
+   "group": "f62930fa-1eef-402f-bf92-0f28846b8509",
+   "slug": "classic",
+   "title": "Классический полёт",
+   "title_ru": "Классический полёт",
+   "title_en": "Classic flight",
+   "title_ka": "კლასიკური ფრენა",
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:30.587Z",
+   "updated_at": "2026-12-06T11:06:30.587Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "3753f38c-759f-4cf2-8dd3-b8bfa3d36565",
+  "fields": {
+   "group": "14aa4382-2947-4ab7-8d8e-28651515d9a8",
+   "slug": "group",
+   "title": "Общий стол",
+   "title_ru": "Общий стол",
+   "title_en": "Shared table",
+   "title_ka": "საერთო მაგიდა",
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:30.516Z",
+   "updated_at": "2026-12-06T11:06:30.516Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "390c71d8-358f-4282-b6c6-af59e03f5494",
+  "fields": {
+   "group": "97da6f82-b245-4071-8f64-9c33d7a103e2",
+   "slug": "standard",
+   "title": "40 фото",
+   "title_ru": "40 фото",
+   "title_en": "40 photos",
+   "title_ka": "40 ფოტო",
+   "sort_order": 1,
+   "created_at": "2026-12-06T11:06:09.154Z",
+   "updated_at": "2026-12-06T11:06:29.664Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "39ad9fc3-5438-4030-939f-eb321a6c5759",
+  "fields": {
+   "group": "c953e82b-10ba-4ab2-a619-2e79e4a92490",
+   "slug": "six",
+   "title": "6 вин",
+   "title_ru": "6 вин",
+   "title_en": "6 wines",
+   "title_ka": "6 ღვინო",
+   "sort_order": 1,
+   "created_at": "2026-12-06T11:06:30.408Z",
+   "updated_at": "2026-12-06T11:06:30.408Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "4527c023-5e6d-492c-86dd-60dd02771a37",
+  "fields": {
+   "group": "30b90b38-3918-4a21-80ad-3a36c2eeb882",
+   "slug": "mini",
+   "title": "15 фото",
+   "title_ru": "15 фото",
+   "title_en": "15 photos",
+   "title_ka": "15 ფოტო",
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:08.959Z",
+   "updated_at": "2026-12-06T11:06:29.374Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "4bae9f16-d5ab-49c8-8f37-c2fee1da3b05",
+  "fields": {
+   "group": "c953e82b-10ba-4ab2-a619-2e79e4a92490",
+   "slug": "four",
+   "title": "4 вина",
+   "title_ru": "4 вина",
+   "title_en": "4 wines",
+   "title_ka": "4 ღვინო",
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:30.399Z",
+   "updated_at": "2026-12-06T11:06:30.399Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "564bb778-96ff-4708-8c59-a503b27c3b5d",
+  "fields": {
+   "group": "30b90b38-3918-4a21-80ad-3a36c2eeb882",
+   "slug": "standard",
+   "title": "40 фото",
+   "title_ru": "40 фото",
+   "title_en": "40 photos",
+   "title_ka": "40 ფოტო",
+   "sort_order": 1,
+   "created_at": "2026-12-06T11:06:08.967Z",
+   "updated_at": "2026-12-06T11:06:29.381Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "658dc6cc-2aba-4dc8-b71f-7fd8ca3e4678",
+  "fields": {
+   "group": "1a3e1085-2c2b-4be3-b9ad-bd23f7cfa228",
+   "slug": "group",
+   "title": "Групповой тур",
+   "title_ru": "Групповой тур",
+   "title_en": "Group tour",
+   "title_ka": "ჯგუფური ტური",
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:30.764Z",
+   "updated_at": "2026-12-06T11:06:30.764Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "6bc31d40-6d89-4ce6-90e4-87f6126e5472",
+  "fields": {
+   "group": "fcd15059-6c6a-4c62-8794-6450d3249df7",
+   "slug": "classic",
+   "title": "Классический",
+   "title_ru": "Классический",
+   "title_en": "Classic",
+   "title_ka": "კლასიკური",
+   "sort_order": 0,
+   "created_at": "2026-11-29T16:26:49.653Z",
+   "updated_at": "2026-11-29T16:26:49.653Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "6d17ca1c-c223-4bdc-9cef-2f285b7ce664",
+  "fields": {
+   "group": "fcd15059-6c6a-4c62-8794-6450d3249df7",
+   "slug": "sport",
+   "title": "Спортивный",
+   "title_ru": "Спортивный",
+   "title_en": "Sports",
+   "title_ka": "სპორტული",
+   "sort_order": 1,
+   "created_at": "2026-11-29T16:26:49.658Z",
+   "updated_at": "2026-11-29T16:26:49.658Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "85893069-fbf8-4083-b10b-a678123adaf4",
+  "fields": {
+   "group": "30b90b38-3918-4a21-80ad-3a36c2eeb882",
+   "slug": "video",
+   "title": "40 фото и видео",
+   "title_ru": "40 фото и видео",
+   "title_en": "40 photos and a video",
+   "title_ka": "40 ფოტო და ვიდეო",
+   "sort_order": 2,
+   "created_at": "2026-12-06T11:06:08.972Z",
+   "updated_at": "2026-12-06T11:06:29.388Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "93d55eed-1dde-4903-b518-1c1b17e28ad6",
+  "fields": {
+   "group": "14aa4382-2947-4ab7-8d8e-28651515d9a8",
+   "slug": "private",
+   "title": "Индивидуальный урок",
+   "title_ru": "Индивидуальный урок",
+   "title_en": "Private class",
+   "title_ka": "ინდივიდუალური გაკვეთილი",
+   "sort_order": 1,
+   "created_at": "2026-12-06T11:06:30.525Z",
+   "updated_at": "2026-12-06T11:06:30.525Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "9ecbd81a-e4b6-44e9-9061-8cc8c8cacf03",
+  "fields": {
+   "group": "fff59f22-4c2c-4d48-98c1-b5fcf475bd03",
+   "slug": "standard",
+   "title": "40 фото",
+   "title_ru": "40 фото",
+   "title_en": "40 photos",
+   "title_ka": "40 ფოტო",
+   "sort_order": 1,
+   "created_at": "2026-12-06T11:06:09.081Z",
+   "updated_at": "2026-12-06T11:06:29.532Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "a0a571f6-e4d6-4dc9-9fb6-b37ab247b0f3",
+  "fields": {
+   "group": "c953e82b-10ba-4ab2-a619-2e79e4a92490",
+   "slug": "six-cheese",
+   "title": "6 вин и сырная тарелка",
+   "title_ru": "6 вин и сырная тарелка",
+   "title_en": "6 wines and a cheese plate",
+   "title_ka": "6 ღვინო და ყველის თეფში",
+   "sort_order": 2,
+   "created_at": "2026-12-06T11:06:30.420Z",
+   "updated_at": "2026-12-06T11:06:30.420Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "b29c4dbb-546a-4d91-b600-314589e1485d",
+  "fields": {
+   "group": "e5e18bd6-d0d4-42e5-89e4-f065725ad307",
+   "slug": "group",
+   "title": "Общая прогулка",
+   "title_ru": "Общая прогулка",
+   "title_en": "Shared trip",
+   "title_ka": "საერთო გასეირნება",
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:09.236Z",
+   "updated_at": "2026-12-06T11:06:30.075Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "b8815f0c-1f68-4edc-8fb3-0b4ab592c549",
+  "fields": {
+   "group": "e5e18bd6-d0d4-42e5-89e4-f065725ad307",
+   "slug": "private",
+   "title": "Катер только для вас",
+   "title_ru": "Катер только для вас",
+   "title_en": "Private boat",
+   "title_ka": "კერძო კატარღა",
+   "sort_order": 1,
+   "created_at": "2026-12-06T11:06:09.243Z",
+   "updated_at": "2026-12-06T11:06:30.090Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "b8d90c08-b922-49c5-9193-e85dd08ae1bd",
+  "fields": {
+   "group": "97da6f82-b245-4071-8f64-9c33d7a103e2",
+   "slug": "mini",
+   "title": "15 фото",
+   "title_ru": "15 фото",
+   "title_en": "15 photos",
+   "title_ka": "15 ფოტო",
+   "sort_order": 0,
+   "created_at": "2026-12-06T11:06:09.149Z",
+   "updated_at": "2026-12-06T11:06:29.650Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "bb921db8-4894-422b-a7ef-64af0f12bc67",
+  "fields": {
+   "group": "f62930fa-1eef-402f-bf92-0f28846b8509",
+   "slug": "long",
+   "title": "Длинный полёт",
+   "title_ru": "Длинный полёт",
+   "title_en": "Long flight",
+   "title_ka": "გრძელი ფრენა",
+   "sort_order": 1,
+   "created_at": "2026-12-06T11:06:30.596Z",
+   "updated_at": "2026-12-06T11:06:30.596Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "c29a0ff1-3c47-4e0e-845b-1ec428e6f76c",
+  "fields": {
+   "group": "fff59f22-4c2c-4d48-98c1-b5fcf475bd03",
+   "slug": "video",
+   "title": "40 фото и видео",
+   "title_ru": "40 фото и видео",
+   "title_en": "40 photos and a video",
+   "title_ka": "40 ფოტო და ვიდეო",
+   "sort_order": 2,
+   "created_at": "2026-12-06T11:06:09.088Z",
+   "updated_at": "2026-12-06T11:06:29.539Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "d2183db7-b0e8-4151-a556-b0c6a172ac60",
+  "fields": {
+   "group": "fcd15059-6c6a-4c62-8794-6450d3249df7",
+   "slug": "aroma",
+   "title": "Ароматерапия",
+   "title_ru": "Ароматерапия",
+   "title_en": "Aromatherapy",
+   "title_ka": "არომათერაპია",
+   "sort_order": 2,
+   "created_at": "2026-11-29T16:26:49.662Z",
+   "updated_at": "2026-11-29T16:26:49.662Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "d88c8d4a-d19c-4a99-8341-39b6cf94335d",
+  "fields": {
+   "group": "94bd8463-05c6-4001-b23c-4000d34a9ce9",
+   "slug": "group",
+   "title": "Общий зал",
+   "title_ru": "Общий зал",
+   "title_en": "Shared hall",
+   "title_ka": "საერთო დარბაზი",
+   "sort_order": 0,
+   "created_at": "2026-11-29T16:26:49.777Z",
+   "updated_at": "2026-11-29T16:26:49.778Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "dcb6ac1c-76f7-45cd-9ee2-686e8a22cb80",
+  "fields": {
+   "group": "1a3e1085-2c2b-4be3-b9ad-bd23f7cfa228",
+   "slug": "private",
+   "title": "Индивидуальный тур",
+   "title_ru": "Индивидуальный тур",
+   "title_en": "Private tour",
+   "title_ka": "ინდივიდუალური ტური",
+   "sort_order": 1,
+   "created_at": "2026-12-06T11:06:30.772Z",
+   "updated_at": "2026-12-06T11:06:30.772Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoptiongroupvalue",
+  "pk": "ed5917bb-6eca-4f58-b6e1-3f202f2d4b56",
+  "fields": {
+   "group": "2832aef2-35c6-4622-a0bf-908203e85de3",
+   "slug": "experienced",
+   "title": "Для опытных всадников",
+   "title_ru": "Для опытных всадников",
+   "title_en": "Experienced riders",
+   "title_ka": "გამოცდილი მხედრებისთვის",
+   "sort_order": 1,
+   "created_at": "2026-12-06T11:06:09.317Z",
+   "updated_at": "2026-12-06T11:06:30.264Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "053ba161-81a9-4fb6-8b29-da0fc4991774",
+  "fields": {
+   "experience": "f6473c04-449f-4b56-85ef-2b40eacf052a",
+   "person_count": 4,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": null,
+   "price_gel": "520.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.421Z",
+   "updated_at": "2026-11-29T16:26:49.421Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "087a6c13-bc2b-488a-a7a0-12f753af8d2a",
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "c29a0ff1-3c47-4e0e-845b-1ec428e6f76c",
+   "price_gel": "390.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.593Z",
+   "updated_at": "2026-12-06T11:06:29.593Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "09762f51-451b-4b63-9a95-03345044c4b7",
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "9ecbd81a-e4b6-44e9-9061-8cc8c8cacf03",
+   "price_gel": "380.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.609Z",
+   "updated_at": "2026-12-06T11:06:29.609Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "0a3660e3-c603-4766-9389-461c0b0a4160",
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "ed5917bb-6eca-4f58-b6e1-3f202f2d4b56",
+   "price_gel": "250.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.312Z",
+   "updated_at": "2026-12-06T11:06:30.312Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "0aa78dcc-1730-4dde-be2a-d7809df13c11",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "6d17ca1c-c223-4bdc-9cef-2f285b7ce664",
+   "price_gel": "200.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.683Z",
+   "updated_at": "2026-11-29T16:26:49.683Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "0e35dd45-b46f-42f9-b799-e846734196ee",
+  "fields": {
+   "experience": "2d28ce22-ec53-44cf-94f7-70575b07d00c",
+   "person_count": 4,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 180,
+   "group_value": null,
+   "price_gel": "650.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.623Z",
+   "updated_at": "2026-11-29T16:26:49.623Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "0e8b9137-e250-4992-b60b-ae7e31749035",
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 180,
+   "group_value": "339ca6ba-648f-4cc5-930e-9e7585157d75",
+   "price_gel": "380.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.740Z",
+   "updated_at": "2026-12-06T11:06:30.740Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "10c1ece2-524a-497b-82ae-931047d3afac",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "person_count": 3,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "19638a23-4d20-4490-9d3f-b0fe7c6ff3fe",
+   "price_gel": "420.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.908Z",
+   "updated_at": "2026-12-06T11:06:29.908Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "1184bc9d-6d02-4d01-bbb6-c91ac9f86412",
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "08861201-e765-4644-bbb6-5b635cd41852",
+   "price_gel": "300.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.600Z",
+   "updated_at": "2026-12-06T11:06:29.600Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "157bcf4e-f22b-442d-ac76-5f44b086d78d",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "6bc31d40-6d89-4ce6-90e4-87f6126e5472",
+   "price_gel": "180.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.677Z",
+   "updated_at": "2026-11-29T16:26:49.677Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "16bf8f5a-040e-4f38-92be-bf4cc88431b4",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "person_count": 3,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "b8d90c08-b922-49c5-9193-e85dd08ae1bd",
+   "price_gel": "240.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.891Z",
+   "updated_at": "2026-12-06T11:06:29.891Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "17e2b216-1a95-428c-a62f-543fc7c66d8c",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "85893069-fbf8-4083-b10b-a678123adaf4",
+   "price_gel": "408.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.490Z",
+   "updated_at": "2026-12-06T11:06:29.490Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "1aa1dc75-71bb-46d5-932f-e33c61f90952",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "4527c023-5e6d-492c-86dd-60dd02771a37",
+   "price_gel": "192.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.479Z",
+   "updated_at": "2026-12-06T11:06:29.479Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "1befb6e4-8f13-4e51-977d-d5fe5570f69c",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "564bb778-96ff-4708-8c59-a503b27c3b5d",
+   "price_gel": "330.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.467Z",
+   "updated_at": "2026-12-06T11:06:29.467Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "1f157f1f-78fb-4308-bcb1-f54067de0789",
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 480,
+   "group_value": "4bae9f16-d5ab-49c8-8f37-c2fee1da3b05",
+   "price_gel": "342.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.472Z",
+   "updated_at": "2026-12-06T11:06:30.472Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "20a98463-45de-495c-8e1f-52ecf25bb0d9",
+  "fields": {
+   "experience": "67aa04c8-b107-4812-87d9-f0228a29cc47",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 600,
+   "group_value": "658dc6cc-2aba-4dc8-b71f-7fd8ca3e4678",
+   "price_gel": "160.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.788Z",
+   "updated_at": "2026-12-06T11:06:30.788Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "21b160f0-8d0b-4d89-970d-1f8cec0bdb32",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "person_count": 3,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "19638a23-4d20-4490-9d3f-b0fe7c6ff3fe",
+   "price_gel": "330.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.881Z",
+   "updated_at": "2026-12-06T11:06:29.881Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "2206ec0e-8703-413a-a87d-ef16ec4d5cbd",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "564bb778-96ff-4708-8c59-a503b27c3b5d",
+   "price_gel": "288.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.485Z",
+   "updated_at": "2026-12-06T11:06:29.485Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "23985655-3eeb-4eac-addb-a3d14c393510",
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 480,
+   "group_value": "39ad9fc3-5438-4030-939f-eb321a6c5759",
+   "price_gel": "387.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.480Z",
+   "updated_at": "2026-12-06T11:06:30.480Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "260cfed2-f54a-497a-ba98-1cbdae8f934a",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 90,
+   "group_value": "d2183db7-b0e8-4151-a556-b0c6a172ac60",
+   "price_gel": "270.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.703Z",
+   "updated_at": "2026-11-29T16:26:49.704Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "27ceed18-8b15-49b2-81e1-b7e2bc08d534",
+  "fields": {
+   "experience": "f6473c04-449f-4b56-85ef-2b40eacf052a",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": null,
+   "price_gel": "270.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.417Z",
+   "updated_at": "2026-11-29T16:26:49.417Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "2acb2bce-b676-4848-bff3-34997c84dc38",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "d2183db7-b0e8-4151-a556-b0c6a172ac60",
+   "price_gel": "378.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.731Z",
+   "updated_at": "2026-11-29T16:26:49.731Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "2e42862b-8972-48b9-95d2-61373dc99b38",
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 180,
+   "group_value": "029b70ab-b14a-45e3-8dce-9d77419f753a",
+   "price_gel": "456.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.745Z",
+   "updated_at": "2026-12-06T11:06:30.745Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "325d4b50-9ef3-466d-9583-8f65bcc8104d",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "b8815f0c-1f68-4edc-8fb3-0b4ab592c549",
+   "price_gel": "530.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.191Z",
+   "updated_at": "2026-12-06T11:06:30.191Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "3462a226-dcaf-43d0-84aa-a0666e7c0387",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "4527c023-5e6d-492c-86dd-60dd02771a37",
+   "price_gel": "250.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.461Z",
+   "updated_at": "2026-12-06T11:06:29.461Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "35c6f372-6678-49f0-9f26-3f8276bd4f29",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "person_count": 5,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "b8d90c08-b922-49c5-9193-e85dd08ae1bd",
+   "price_gel": "312.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.983Z",
+   "updated_at": "2026-12-06T11:06:29.983Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "4104b5c8-d02e-4c96-b4bf-17076636a3ea",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "person_count": 3,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "390c71d8-358f-4282-b6c6-af59e03f5494",
+   "price_gel": "230.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.820Z",
+   "updated_at": "2026-12-06T11:06:29.820Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "42876b91-ad1a-40ac-b6ed-eecd2eda8764",
+  "fields": {
+   "experience": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 150,
+   "group_value": "3753f38c-759f-4cf2-8dd3-b8bfa3d36565",
+   "price_gel": "120.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.545Z",
+   "updated_at": "2026-12-06T11:06:30.545Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "45f0a0c0-84b5-4642-a15c-255e015ed3da",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "b29c4dbb-546a-4d91-b600-314589e1485d",
+   "price_gel": "330.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.184Z",
+   "updated_at": "2026-12-06T11:06:30.184Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "462edded-f777-4229-8d59-4f5d8fe04aa8",
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "1f253fa3-0263-4676-8232-51c99f8a9f08",
+   "price_gel": "551.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.349Z",
+   "updated_at": "2026-12-06T11:06:30.349Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "4659cfe8-a599-4679-b549-a7bdfa8d3fe7",
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 480,
+   "group_value": "a0a571f6-e4d6-4dc9-9fb6-b37ab247b0f3",
+   "price_gel": "235.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.465Z",
+   "updated_at": "2026-12-06T11:06:30.465Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "467857ed-3276-43e1-837d-5d6e88057bc7",
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "ed5917bb-6eca-4f58-b6e1-3f202f2d4b56",
+   "price_gel": "475.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.341Z",
+   "updated_at": "2026-12-06T11:06:30.341Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "46e348ad-858a-4870-8da8-252cc46cd1f6",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 90,
+   "group_value": "6d17ca1c-c223-4bdc-9cef-2f285b7ce664",
+   "price_gel": "468.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.753Z",
+   "updated_at": "2026-11-29T16:26:49.753Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "47068ea7-2dec-4bf5-94b2-554d3d1201a4",
+  "fields": {
+   "experience": "32c13a46-17c9-4d1c-aa4f-e874c5be363d",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "106fc8b3-f0aa-422e-97bf-5e76ceeb3452",
+   "price_gel": "400.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.636Z",
+   "updated_at": "2026-12-06T11:06:30.636Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "485737e8-e7fe-4a03-a388-18061b96a83c",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 90,
+   "group_value": "d2183db7-b0e8-4151-a556-b0c6a172ac60",
+   "price_gel": "486.00",
+   "is_available": false,
+   "created_at": "2026-11-29T16:26:49.760Z",
+   "updated_at": "2026-11-29T16:26:49.760Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "50f0ff28-a920-4f85-82f0-20e88aa26f19",
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "1f253fa3-0263-4676-8232-51c99f8a9f08",
+   "price_gel": "220.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.303Z",
+   "updated_at": "2026-12-06T11:06:30.303Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "566bc0d1-5709-4f90-b7de-fab386d1bd6b",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "person_count": 5,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "390c71d8-358f-4282-b6c6-af59e03f5494",
+   "price_gel": "416.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.998Z",
+   "updated_at": "2026-12-06T11:06:29.998Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "567fd0c5-7dc2-4d5f-9600-1aed0325a5bd",
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 180,
+   "group_value": "029b70ab-b14a-45e3-8dce-9d77419f753a",
+   "price_gel": "240.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.721Z",
+   "updated_at": "2026-12-06T11:06:30.721Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "5f031dfe-7cd2-4a3d-bcb1-7df66007be13",
+  "fields": {
+   "experience": "2d28ce22-ec53-44cf-94f7-70575b07d00c",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 180,
+   "group_value": null,
+   "price_gel": "200.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.611Z",
+   "updated_at": "2026-11-29T16:26:49.611Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "600a8c2e-fbf6-4bc2-815e-5eedd1bb7b1b",
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "ed5917bb-6eca-4f58-b6e1-3f202f2d4b56",
+   "price_gel": "608.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.357Z",
+   "updated_at": "2026-12-06T11:06:30.357Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "608fb2ec-2028-429a-817d-b200cfb18b48",
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "08861201-e765-4644-bbb6-5b635cd41852",
+   "price_gel": "210.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.574Z",
+   "updated_at": "2026-12-06T11:06:29.574Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "612dc496-0602-469c-a62b-f6f0f3cdf756",
+  "fields": {
+   "experience": "32c13a46-17c9-4d1c-aa4f-e874c5be363d",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "bb921db8-4894-422b-a7ef-64af0f12bc67",
+   "price_gel": "340.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.630Z",
+   "updated_at": "2026-12-06T11:06:30.630Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "62192ab3-18ed-4a3e-b195-68c4f04c2ea1",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "d2183db7-b0e8-4151-a556-b0c6a172ac60",
+   "price_gel": "210.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.689Z",
+   "updated_at": "2026-11-29T16:26:49.689Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "66d7660e-7425-4486-a210-54bb664fe231",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "564bb778-96ff-4708-8c59-a503b27c3b5d",
+   "price_gel": "396.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.501Z",
+   "updated_at": "2026-12-06T11:06:29.501Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "6af11e95-ba9f-403f-b290-f1856d3bff4a",
+  "fields": {
+   "experience": "2ef8a578-ec7d-4a92-86c4-cfd2df4cbaeb",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 90,
+   "group_value": null,
+   "price_gel": "360.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.453Z",
+   "updated_at": "2026-11-29T16:26:49.453Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "6efa7665-972c-40e9-86ae-12336849e3b1",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "person_count": 5,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "19638a23-4d20-4490-9d3f-b0fe7c6ff3fe",
+   "price_gel": "429.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.970Z",
+   "updated_at": "2026-12-06T11:06:29.970Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "6ffd6dce-a2c9-4a94-8b7a-f5c195e13879",
+  "fields": {
+   "experience": "67aa04c8-b107-4812-87d9-f0228a29cc47",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 600,
+   "group_value": "dcb6ac1c-76f7-45cd-9ee2-686e8a22cb80",
+   "price_gel": "310.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.794Z",
+   "updated_at": "2026-12-06T11:06:30.794Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "71f1a958-94d5-4f55-86bc-410e8ca5834e",
+  "fields": {
+   "experience": "213ecd2d-db6e-477e-80b6-8c50e07c4dae",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 90,
+   "group_value": "d88c8d4a-d19c-4a99-8341-39b6cf94335d",
+   "price_gel": "220.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.801Z",
+   "updated_at": "2026-11-29T16:26:49.801Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "7682b992-0887-40f8-beb8-56acd6857cf2",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "85893069-fbf8-4083-b10b-a678123adaf4",
+   "price_gel": "430.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.473Z",
+   "updated_at": "2026-12-06T11:06:29.473Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "7923ac89-c99d-4068-92a0-371340edd5a8",
+  "fields": {
+   "experience": "67aa04c8-b107-4812-87d9-f0228a29cc47",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 600,
+   "group_value": "658dc6cc-2aba-4dc8-b71f-7fd8ca3e4678",
+   "price_gel": "304.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.800Z",
+   "updated_at": "2026-12-06T11:06:30.800Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "7ebbf9cc-3a5e-4285-83b7-443efccebd4d",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "b8815f0c-1f68-4edc-8fb3-0b4ab592c549",
+   "price_gel": "810.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.210Z",
+   "updated_at": "2026-12-06T11:06:30.210Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "84fdc8f0-d670-49e3-8076-d47bb272063f",
+  "fields": {
+   "experience": "213ecd2d-db6e-477e-80b6-8c50e07c4dae",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 90,
+   "group_value": "04cd7f91-f509-4ef8-8867-2a4bf9088394",
+   "price_gel": "265.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.813Z",
+   "updated_at": "2026-11-29T16:26:49.813Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "853f213a-ab0e-4de4-be4f-22cb326f3bf2",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "b8815f0c-1f68-4edc-8fb3-0b4ab592c549",
+   "price_gel": "954.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.231Z",
+   "updated_at": "2026-12-06T11:06:30.231Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "89611a25-b1fc-4123-8c8c-4291b5e18bac",
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "c29a0ff1-3c47-4e0e-845b-1ec428e6f76c",
+   "price_gel": "480.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.618Z",
+   "updated_at": "2026-12-06T11:06:29.618Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "897c3e66-bf54-48d9-b74d-0dee679bd8f6",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "person_count": 5,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "b8d90c08-b922-49c5-9193-e85dd08ae1bd",
+   "price_gel": "195.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.932Z",
+   "updated_at": "2026-12-06T11:06:29.932Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "89b994de-d8c1-400a-a854-23b32959a23a",
+  "fields": {
+   "experience": "2d28ce22-ec53-44cf-94f7-70575b07d00c",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 180,
+   "group_value": null,
+   "price_gel": "360.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.617Z",
+   "updated_at": "2026-11-29T16:26:49.617Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "8b55d168-b728-44e1-9f9d-61d2df5b78b9",
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 480,
+   "group_value": "39ad9fc3-5438-4030-939f-eb321a6c5759",
+   "price_gel": "215.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.458Z",
+   "updated_at": "2026-12-06T11:06:30.458Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "8b9e7694-5676-49a3-9db5-cdb200120917",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "4527c023-5e6d-492c-86dd-60dd02771a37",
+   "price_gel": "160.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.442Z",
+   "updated_at": "2026-12-06T11:06:29.442Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "8cbeb322-0c74-44af-8937-7a55fff02292",
+  "fields": {
+   "experience": "f6473c04-449f-4b56-85ef-2b40eacf052a",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": null,
+   "price_gel": "150.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.413Z",
+   "updated_at": "2026-11-29T16:26:49.413Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "90bcf0a3-f144-4613-80ad-0c9f2ae7433c",
+  "fields": {
+   "experience": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 150,
+   "group_value": "93d55eed-1dde-4903-b518-1c1b17e28ad6",
+   "price_gel": "180.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.550Z",
+   "updated_at": "2026-12-06T11:06:30.550Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "925fed84-4be8-48bc-8281-5998d6c3110b",
+  "fields": {
+   "experience": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 150,
+   "group_value": "3753f38c-759f-4cf2-8dd3-b8bfa3d36565",
+   "price_gel": "216.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.556Z",
+   "updated_at": "2026-12-06T11:06:30.556Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "9508e2f0-4185-4c91-8976-86a291dfa4ff",
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 480,
+   "group_value": "4bae9f16-d5ab-49c8-8f37-c2fee1da3b05",
+   "price_gel": "190.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.451Z",
+   "updated_at": "2026-12-06T11:06:30.451Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "956bff6d-bb32-4840-bf98-18b579c00652",
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "ed5917bb-6eca-4f58-b6e1-3f202f2d4b56",
+   "price_gel": "320.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.327Z",
+   "updated_at": "2026-12-06T11:06:30.327Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "96ee154d-83b0-4a53-9ca0-bff412f03894",
+  "fields": {
+   "experience": "67aa04c8-b107-4812-87d9-f0228a29cc47",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 600,
+   "group_value": "dcb6ac1c-76f7-45cd-9ee2-686e8a22cb80",
+   "price_gel": "589.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.806Z",
+   "updated_at": "2026-12-06T11:06:30.806Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "97e2d687-f839-4b63-ad52-b9ad8878e097",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "85893069-fbf8-4083-b10b-a678123adaf4",
+   "price_gel": "340.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.456Z",
+   "updated_at": "2026-12-06T11:06:29.456Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "9ac2556d-e87e-4f3f-b5e2-0a9277dc808d",
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "339ca6ba-648f-4cc5-930e-9e7585157d75",
+   "price_gel": "266.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.727Z",
+   "updated_at": "2026-12-06T11:06:30.727Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "9ffc72ca-8359-4650-bd14-20416be5823e",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "person_count": 3,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "b8d90c08-b922-49c5-9193-e85dd08ae1bd",
+   "price_gel": "150.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.801Z",
+   "updated_at": "2026-12-06T11:06:29.801Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "a0d1df52-3921-4958-add1-6f9c438df737",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "6d17ca1c-c223-4bdc-9cef-2f285b7ce664",
+   "price_gel": "360.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.720Z",
+   "updated_at": "2026-11-29T16:26:49.720Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "a949a0c5-96b9-4080-80fe-8b52de0f99c3",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "person_count": 5,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "390c71d8-358f-4282-b6c6-af59e03f5494",
+   "price_gel": "299.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.951Z",
+   "updated_at": "2026-12-06T11:06:29.951Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "aae44a83-5450-4745-8978-499138b36a6a",
+  "fields": {
+   "experience": "32c13a46-17c9-4d1c-aa4f-e874c5be363d",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "3657a050-1d2c-4872-894a-5ae3108593c8",
+   "price_gel": "250.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.624Z",
+   "updated_at": "2026-12-06T11:06:30.624Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "acb5f939-af90-49b6-a101-1809f555dc08",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "b29c4dbb-546a-4d91-b600-314589e1485d",
+   "price_gel": "450.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.202Z",
+   "updated_at": "2026-12-06T11:06:30.202Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "ad5bcd21-b277-450e-8dae-56b54dc9cb0f",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "person_count": 5,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "19638a23-4d20-4490-9d3f-b0fe7c6ff3fe",
+   "price_gel": "546.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.011Z",
+   "updated_at": "2026-12-06T11:06:30.011Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "b1cb55f1-3a7a-42df-baa4-670dafcc89b3",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 90,
+   "group_value": "6d17ca1c-c223-4bdc-9cef-2f285b7ce664",
+   "price_gel": "260.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.698Z",
+   "updated_at": "2026-11-29T16:26:49.698Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "b4c643c5-2459-4d95-9f26-e3d1522138c8",
+  "fields": {
+   "experience": "73e38847-f155-499a-b19a-249387c8dd88",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": null,
+   "price_gel": "180.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.384Z",
+   "updated_at": "2026-11-29T16:26:49.384Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "b8577fe8-5a9c-400d-a74c-907197c25e3e",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "b8815f0c-1f68-4edc-8fb3-0b4ab592c549",
+   "price_gel": "450.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.176Z",
+   "updated_at": "2026-12-06T11:06:30.176Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "bf7e2ce3-3844-4672-87cf-41cffc268367",
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "9ecbd81a-e4b6-44e9-9061-8cc8c8cacf03",
+   "price_gel": "290.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.583Z",
+   "updated_at": "2026-12-06T11:06:29.583Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "c50906e0-f0c6-4cef-a13c-ef4ed9009d4d",
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 480,
+   "group_value": "a0a571f6-e4d6-4dc9-9fb6-b37ab247b0f3",
+   "price_gel": "423.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.488Z",
+   "updated_at": "2026-12-06T11:06:30.488Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "c77db82a-c5ec-46a5-be47-7eefcf50b88a",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "b29c4dbb-546a-4d91-b600-314589e1485d",
+   "price_gel": "250.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.167Z",
+   "updated_at": "2026-12-06T11:06:30.167Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "cbfe0d81-c4a1-432f-9d65-73df1fad632a",
+  "fields": {
+   "experience": "213ecd2d-db6e-477e-80b6-8c50e07c4dae",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 90,
+   "group_value": "04cd7f91-f509-4ef8-8867-2a4bf9088394",
+   "price_gel": "450.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.823Z",
+   "updated_at": "2026-11-29T16:26:49.823Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "cdc89216-940e-4256-80bb-8bc26b88f471",
+  "fields": {
+   "experience": "2ef8a578-ec7d-4a92-86c4-cfd2df4cbaeb",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 90,
+   "group_value": null,
+   "price_gel": "190.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.445Z",
+   "updated_at": "2026-11-29T16:26:49.445Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "d0456985-2c48-4358-8ae0-9262a026a8b3",
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "1f253fa3-0263-4676-8232-51c99f8a9f08",
+   "price_gel": "418.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.334Z",
+   "updated_at": "2026-12-06T11:06:30.334Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "da341d1a-538f-4548-9d87-2b1b596f71c0",
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 180,
+   "group_value": "339ca6ba-648f-4cc5-930e-9e7585157d75",
+   "price_gel": "200.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.713Z",
+   "updated_at": "2026-12-06T11:06:30.713Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "db54e13a-eaf6-4f33-9dfb-aa102a151e29",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "person_count": 3,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "390c71d8-358f-4282-b6c6-af59e03f5494",
+   "price_gel": "320.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.900Z",
+   "updated_at": "2026-12-06T11:06:29.900Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "df576e7c-d4ef-497c-b4b3-7586a70ed5b4",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "564bb778-96ff-4708-8c59-a503b27c3b5d",
+   "price_gel": "240.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.450Z",
+   "updated_at": "2026-12-06T11:06:29.450Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "e0bda532-699a-4374-a953-b59914800366",
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "1f253fa3-0263-4676-8232-51c99f8a9f08",
+   "price_gel": "290.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.319Z",
+   "updated_at": "2026-12-06T11:06:30.319Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "e1f31164-4ec7-471f-80b9-557b44c4abc5",
+  "fields": {
+   "experience": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 150,
+   "group_value": "93d55eed-1dde-4903-b518-1c1b17e28ad6",
+   "price_gel": "324.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.562Z",
+   "updated_at": "2026-12-06T11:06:30.562Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "e28b195a-657d-434a-8380-85fc9f805342",
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "029b70ab-b14a-45e3-8dce-9d77419f753a",
+   "price_gel": "342.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.733Z",
+   "updated_at": "2026-12-06T11:06:30.733Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "e2f4c9d4-a8c8-4ced-b375-254ae35b66f3",
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "339ca6ba-648f-4cc5-930e-9e7585157d75",
+   "price_gel": "140.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.696Z",
+   "updated_at": "2026-12-06T11:06:30.697Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "e339017a-0067-46a9-bb67-f36c2245beba",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "85893069-fbf8-4083-b10b-a678123adaf4",
+   "price_gel": "516.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.507Z",
+   "updated_at": "2026-12-06T11:06:29.507Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "e50a7116-8535-4115-ac48-3872c6da3553",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 90,
+   "group_value": "6bc31d40-6d89-4ce6-90e4-87f6126e5472",
+   "price_gel": "432.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.745Z",
+   "updated_at": "2026-11-29T16:26:49.745Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "e84106c6-2070-4e0d-b61d-4a268f81d072",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "b29c4dbb-546a-4d91-b600-314589e1485d",
+   "price_gel": "594.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.223Z",
+   "updated_at": "2026-12-06T11:06:30.223Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "ed6a2172-0619-484b-85c1-af39d3c8ace7",
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "029b70ab-b14a-45e3-8dce-9d77419f753a",
+   "price_gel": "180.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:30.706Z",
+   "updated_at": "2026-12-06T11:06:30.706Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "f1a23f08-cd8d-4ea5-b604-770d2b22ca86",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": "6bc31d40-6d89-4ce6-90e4-87f6126e5472",
+   "price_gel": "324.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.709Z",
+   "updated_at": "2026-11-29T16:26:49.709Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "f30d2125-ebbb-49d7-b1a5-2352ff796d13",
+  "fields": {
+   "experience": "2ef8a578-ec7d-4a92-86c4-cfd2df4cbaeb",
+   "person_count": 3,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 90,
+   "group_value": null,
+   "price_gel": "520.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.458Z",
+   "updated_at": "2026-11-29T16:26:49.458Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "f50e37c5-9b32-4ba8-bfb4-fb873b18cda7",
+  "fields": {
+   "experience": "73e38847-f155-499a-b19a-249387c8dd88",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 60,
+   "group_value": null,
+   "price_gel": "340.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.389Z",
+   "updated_at": "2026-11-29T16:26:49.389Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "f8ebb340-6689-4c62-ac0c-d202178ee0db",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "person_count": 1,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 90,
+   "group_value": "6bc31d40-6d89-4ce6-90e4-87f6126e5472",
+   "price_gel": "240.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.694Z",
+   "updated_at": "2026-11-29T16:26:49.694Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "feb6a134-c9d6-4eb1-920e-5ac63ae792d6",
+  "fields": {
+   "experience": "213ecd2d-db6e-477e-80b6-8c50e07c4dae",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 90,
+   "group_value": "d88c8d4a-d19c-4a99-8341-39b6cf94335d",
+   "price_gel": "374.00",
+   "is_available": true,
+   "created_at": "2026-11-29T16:26:49.818Z",
+   "updated_at": "2026-11-29T16:26:49.818Z"
+  }
+ },
+ {
+  "model": "catalog.experienceoption",
+  "pk": "ff1f08f3-f4c6-4c93-a567-abb8cd0f4933",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "person_count": 2,
+   "person_count_is_upper_bound": false,
+   "duration_minutes": 120,
+   "group_value": "4527c023-5e6d-492c-86dd-60dd02771a37",
+   "price_gel": "300.00",
+   "is_available": true,
+   "created_at": "2026-12-06T11:06:29.495Z",
+   "updated_at": "2026-12-06T11:06:29.495Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "069524fe-4fe8-44c2-b0ac-1ea64f24a0ae",
+  "fields": {
+   "experience": "f6473c04-449f-4b56-85ef-2b40eacf052a",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/city-hike-tbilisi_da7dc3a1_bgpu1t",
+   "order": 3,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:02.524Z",
+   "updated_at": "2026-12-06T11:16:02.524Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "099c80e4-4591-4d0c-9df9-ccb5ff973bdc",
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/horse-ride-tbilisi_f41276f2_pwxduk",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:09.239Z",
+   "updated_at": "2026-12-06T11:16:09.239Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "0c8c017f-7464-4810-aab7-a18ba1460f6b",
+  "fields": {
+   "experience": "73e38847-f155-499a-b19a-249387c8dd88",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/sunset-ride-tbilisi_69d1aef3_tjtdkd",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:28.978Z",
+   "updated_at": "2026-12-06T11:16:28.978Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "117a54cc-8277-489e-b72c-b2dfcfe1bc76",
+  "fields": {
+   "experience": "32c13a46-17c9-4d1c-aa4f-e874c5be363d",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/paragliding-gudauri_8c260501_oyingu",
+   "order": 3,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:22.557Z",
+   "updated_at": "2026-12-06T11:16:22.557Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "134002dc-2437-4adb-a57d-8b2feaedcdcb",
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/wine-tasting-kakheti_c9c7dd3b_wnkd1k",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:33.758Z",
+   "updated_at": "2026-12-06T11:16:33.758Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "140b4915-a37b-4edb-b4ab-761f9ea424df",
+  "fields": {
+   "experience": "67aa04c8-b107-4812-87d9-f0228a29cc47",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/jeep-tour-kazbegi_d2c0238c_yjlffp",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:13.091Z",
+   "updated_at": "2026-12-06T11:16:13.091Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "144c7313-2227-49ef-b4b7-27cf84c8c365",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/old-town-photo_9864322b_fkvpgb",
+   "order": 3,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:19.081Z",
+   "updated_at": "2026-12-06T11:16:19.081Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "1562b556-fd08-46d4-8442-6065f531f3f3",
+  "fields": {
+   "experience": "67aa04c8-b107-4812-87d9-f0228a29cc47",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/jeep-tour-kazbegi_05a2768e_eg1n1o",
+   "order": 4,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:14.719Z",
+   "updated_at": "2026-12-06T11:16:14.719Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "18341904-f826-4347-898d-4fca81b24b2c",
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/horse-ride-tbilisi_03699087_exlfb4",
+   "order": 3,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:09.723Z",
+   "updated_at": "2026-12-06T11:16:09.723Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "1c80f63d-692a-4d51-a614-52e9ec5000af",
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/couple-photo-batumi_99ba2b79_alfchr",
+   "order": 3,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:04.682Z",
+   "updated_at": "2026-12-06T11:16:04.683Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "224e6b19-9c4d-4640-a90d-db74dfba33b8",
+  "fields": {
+   "experience": "2ef8a578-ec7d-4a92-86c4-cfd2df4cbaeb",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/zipline-park_1136ed03_xk7siz",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:35.978Z",
+   "updated_at": "2026-12-06T11:16:35.978Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "260c2c16-c374-4ab9-b7b9-bf6739d52108",
+  "fields": {
+   "experience": "213ecd2d-db6e-477e-80b6-8c50e07c4dae",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/hammam-ritual-tbilisi_810bb5b0_auuim3",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:07.719Z",
+   "updated_at": "2026-12-06T11:16:07.719Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "27213f11-e6f5-46f2-9678-b536659f6efc",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/old-town-photo_7f92e170_vefc6s",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:18.586Z",
+   "updated_at": "2026-12-06T11:16:18.586Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "2a5f5431-110d-469b-9eeb-326a6f4bbc91",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/boat-trip-batumi_39d18d71_lrywuj",
+   "order": 4,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:00.677Z",
+   "updated_at": "2026-12-06T11:16:00.677Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "30b8e689-ec0b-4226-86d5-825166f26bdd",
+  "fields": {
+   "experience": "213ecd2d-db6e-477e-80b6-8c50e07c4dae",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/hammam-ritual-tbilisi_5087328c_bp3wnm",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:08.207Z",
+   "updated_at": "2026-12-06T11:16:08.207Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "32087807-4454-4310-9b9e-f791591d32ff",
+  "fields": {
+   "experience": "32c13a46-17c9-4d1c-aa4f-e874c5be363d",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/paragliding-gudauri_6a1eae5b_y5b11t",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:21.570Z",
+   "updated_at": "2026-12-06T11:16:21.570Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "3b07b896-0066-41ed-9211-ec8fdb586efe",
+  "fields": {
+   "experience": "2d28ce22-ec53-44cf-94f7-70575b07d00c",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/tbilisi-city-tour_681493de_idiipo",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:30.741Z",
+   "updated_at": "2026-12-06T11:16:30.741Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "3b9687f0-9979-4bad-bbcc-ff305f7dcd91",
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/wine-tasting-kakheti_db7ff970_w3azmu",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:34.295Z",
+   "updated_at": "2026-12-06T11:16:34.295Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "402b5dd6-e37c-4ac3-ad5e-67259a877bfd",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/family-photo-batumi_a4e9c5e9_cqzmzw",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:06.468Z",
+   "updated_at": "2026-12-06T11:16:06.468Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "4d4c4a7a-6ad7-4aee-9192-ebc9bfbb05f0",
+  "fields": {
+   "experience": "32c13a46-17c9-4d1c-aa4f-e874c5be363d",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/paragliding-gudauri_76105748_zvcvw8",
+   "order": 4,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:23.094Z",
+   "updated_at": "2026-12-06T11:16:23.094Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "521882c6-fe5d-44c1-bc99-c0c73670476c",
+  "fields": {
+   "experience": "f6473c04-449f-4b56-85ef-2b40eacf052a",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/city-hike-tbilisi_6199b9b8_spoyrh",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:01.967Z",
+   "updated_at": "2026-12-06T11:16:01.967Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "525ab997-c0ef-463f-951f-b07a77ef6094",
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/horse-ride-tbilisi_00dee00e_ztu61b",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:08.715Z",
+   "updated_at": "2026-12-06T11:16:08.715Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "5f3a93c8-67df-4f4d-8adc-78cdc218dd5c",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/boat-trip-batumi_62da1c8e_nujoqs",
+   "order": 3,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:00.150Z",
+   "updated_at": "2026-12-06T11:16:00.150Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "658b1256-3320-42fc-92e0-0269951ffe4b",
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/couple-photo-batumi_abf82556_ewb38w",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:04.152Z",
+   "updated_at": "2026-12-06T11:16:04.152Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "69a7bc86-8a76-49a6-bb5c-35700bdd88b7",
+  "fields": {
+   "experience": "73e38847-f155-499a-b19a-249387c8dd88",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/sunset-ride-tbilisi_5195c7e6_wfvdh7",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:29.478Z",
+   "updated_at": "2026-12-06T11:16:29.478Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "6d259251-ae05-4b9e-9dfd-364ab7f7b1bd",
+  "fields": {
+   "experience": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/khinkali-masterclass-tbilisi_ba61bcf5_gc0lgo",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:16.614Z",
+   "updated_at": "2026-12-06T11:16:16.614Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "6e8d3103-9b90-4ebd-ac6d-d98654831f70",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/family-photo-batumi_8eb0f20d_cvmddr",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:05.208Z",
+   "updated_at": "2026-12-06T11:16:05.208Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "7a3b8b3c-3692-485b-9aaa-c75a72d3ca91",
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/wine-tasting-kakheti_cb6aed3b_harivp",
+   "order": 3,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:34.831Z",
+   "updated_at": "2026-12-06T11:16:34.831Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "7bd5fb01-30bc-4bd7-9f07-bdd1f68043e8",
+  "fields": {
+   "experience": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/khinkali-masterclass-tbilisi_d8ad3214_dmaihb",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:16.138Z",
+   "updated_at": "2026-12-06T11:16:16.138Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "7e01fb8c-d35e-4833-9221-eb1a3c99ad8a",
+  "fields": {
+   "experience": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/khinkali-masterclass-tbilisi_b0bbd955_rcu4gg",
+   "order": 3,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:17.122Z",
+   "updated_at": "2026-12-06T11:16:17.122Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "80e01e44-eda6-4d35-bb67-e36edcb14243",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/spa-massage-tbilisi_4db11c3f_re3jed",
+   "order": 4,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:28.424Z",
+   "updated_at": "2026-12-06T11:16:28.424Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "8e6ce500-c549-4b4c-884d-8ec832f469b3",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/spa-massage-tbilisi_fd5b30b5_clasep",
+   "order": 3,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:27.910Z",
+   "updated_at": "2026-12-06T11:16:27.910Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "9068c39d-d334-4531-abc4-971581f3a636",
+  "fields": {
+   "experience": "2ef8a578-ec7d-4a92-86c4-cfd2df4cbaeb",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/zipline-park_785da53e_x2sfgf",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:36.493Z",
+   "updated_at": "2026-12-06T11:16:36.493Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "a23b1a75-bb49-47c9-9ec0-a39834d705a9",
+  "fields": {
+   "experience": "67aa04c8-b107-4812-87d9-f0228a29cc47",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/jeep-tour-kazbegi_f8a88b76_alazkj",
+   "order": 3,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:14.144Z",
+   "updated_at": "2026-12-06T11:16:14.144Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "a9e04b91-da52-4a06-8922-b3ada63e2f47",
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/couple-photo-batumi_6458f218_rh3mly",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:03.600Z",
+   "updated_at": "2026-12-06T11:16:03.600Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "ac4049ba-2ab1-49a4-a34e-e4d7952025fc",
+  "fields": {
+   "experience": "32c13a46-17c9-4d1c-aa4f-e874c5be363d",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/paragliding-gudauri_caec7141_ue57eh",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:22.032Z",
+   "updated_at": "2026-12-06T11:16:22.032Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "af9722a5-06f6-406a-9a8f-73d51944ffce",
+  "fields": {
+   "experience": "67aa04c8-b107-4812-87d9-f0228a29cc47",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/jeep-tour-kazbegi_128e0c9d_i6t347",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:13.588Z",
+   "updated_at": "2026-12-06T11:16:13.588Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "b0a56979-9120-4259-a938-4f6211347dd4",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/boat-trip-batumi_1c8642c1_msgkas",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:15:59.053Z",
+   "updated_at": "2026-12-06T11:15:59.053Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "b17d94f3-b885-43c1-a62e-17156c07914d",
+  "fields": {
+   "experience": "f6473c04-449f-4b56-85ef-2b40eacf052a",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/city-hike-tbilisi_7c81fbe0_chmkhm",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:01.404Z",
+   "updated_at": "2026-12-06T11:16:01.404Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "b4a430eb-53bc-4bb4-b207-878b69ef11fa",
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/rafting-aragvi_5dab64a8_bxi1f4",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:24.175Z",
+   "updated_at": "2026-12-06T11:16:24.175Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "bcd5dca8-6232-4874-b245-9d479cc5be83",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/old-town-photo_67bb35b6_uyzyyz",
+   "order": 4,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:20.946Z",
+   "updated_at": "2026-12-06T11:16:20.946Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "bda1c09f-786e-4ecc-b772-a3e4cfbef1a6",
+  "fields": {
+   "experience": "2d28ce22-ec53-44cf-94f7-70575b07d00c",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/tbilisi-city-tour_a37f306b_rvluye",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:31.255Z",
+   "updated_at": "2026-12-06T11:16:31.255Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "c7bf38a1-54b1-4e7e-8fbf-cf62fb30329e",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/spa-massage-tbilisi_0edc6f82_c74qbo",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:27.016Z",
+   "updated_at": "2026-12-06T11:16:27.016Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "cd2e4afc-c776-4f60-93ab-9afa682be7fc",
+  "fields": {
+   "experience": "f6473c04-449f-4b56-85ef-2b40eacf052a",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/city-hike-tbilisi_824410a9_vmsdtj",
+   "order": 4,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:03.128Z",
+   "updated_at": "2026-12-06T11:16:03.128Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "cfd31ad7-fa5b-4f55-ba2e-c6a169a42821",
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/rafting-aragvi_0a9dc998_a3vdpq",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:24.699Z",
+   "updated_at": "2026-12-06T11:16:24.699Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "d3c78641-413b-49d9-8516-abd1b31cfc7f",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/old-town-photo_af30ea5c_sl8ieg",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:18.132Z",
+   "updated_at": "2026-12-06T11:16:18.132Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "d5752315-8687-4ea7-8183-4000579b926a",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/boat-trip-batumi_103bca8e_wbxniu",
+   "order": 2,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:15:59.665Z",
+   "updated_at": "2026-12-06T11:15:59.665Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "d6e9875b-41f0-4648-989a-5d6ea6675d7f",
+  "fields": {
+   "experience": "32c13a46-17c9-4d1c-aa4f-e874c5be363d",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/paragliding-gudauri_85195946_i1e7no",
+   "order": 5,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:23.579Z",
+   "updated_at": "2026-12-06T11:16:23.579Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "e00afba9-16a5-4530-a201-4910b18625c2",
+  "fields": {
+   "experience": "2d28ce22-ec53-44cf-94f7-70575b07d00c",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/tbilisi-city-tour_fdace779_bsu9s2",
+   "order": 4,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:32.372Z",
+   "updated_at": "2026-12-06T11:16:32.372Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "e011f2ce-8a21-49a5-9387-d3a7d74baf28",
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/rafting-aragvi_91447708_aotrxe",
+   "order": 3,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:25.926Z",
+   "updated_at": "2026-12-06T11:16:25.926Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "e200d192-2dd2-4367-8061-ee7147549ea7",
+  "fields": {
+   "experience": "2d28ce22-ec53-44cf-94f7-70575b07d00c",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/tbilisi-city-tour_9e786855_smpuah",
+   "order": 3,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:31.886Z",
+   "updated_at": "2026-12-06T11:16:31.886Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "f20bc7a1-e51d-4e96-beea-7be717b766f0",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/spa-massage-tbilisi_ae8e6f33_cykig9",
+   "order": 1,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:26.523Z",
+   "updated_at": "2026-12-06T11:16:26.523Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "f20fced1-0a42-4502-aa50-d7ba053561be",
+  "fields": {
+   "experience": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/khinkali-masterclass-tbilisi_0480ff7f_czqyee",
+   "order": 4,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:17.665Z",
+   "updated_at": "2026-12-06T11:16:17.665Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "f676eee0-638f-4479-8fdd-2cee646a29ef",
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/wine-tasting-kakheti_6bec3c1a_r4iuer",
+   "order": 4,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:35.519Z",
+   "updated_at": "2026-12-06T11:16:35.519Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "fb8e3bb2-f23c-49a3-81c6-31168cac67ab",
+  "fields": {
+   "experience": "73e38847-f155-499a-b19a-249387c8dd88",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/sunset-ride-tbilisi_3e679038_mt1bvh",
+   "order": 3,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:30.170Z",
+   "updated_at": "2026-12-06T11:16:30.170Z"
+  }
+ },
+ {
+  "model": "catalog.experiencemedia",
+  "pk": "fdb12a9d-6203-41a1-a393-430f4feeda77",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "media_type": "photo",
+   "file": "expera-demo/experiences/media/family-photo-batumi_375ec220_mbdhao",
+   "order": 3,
+   "alt_text_i18n": {},
+   "image_position_y": 50,
+   "created_at": "2026-12-06T11:16:07.226Z",
+   "updated_at": "2026-12-06T11:16:07.226Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "0743112a-e5c7-47db-8acd-f8086ba76db3",
+  "fields": {
+   "experience": "32c13a46-17c9-4d1c-aa4f-e874c5be363d",
+   "activation": null,
+   "author_name": "Артём",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Взлёт страшный секунды три, потом только восторг.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:31.036Z",
+   "updated_at": "2026-12-06T11:06:31.036Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "0de8f538-0ba9-4b4f-9c0f-5c4fdda30d67",
+  "fields": {
+   "experience": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+   "activation": null,
+   "author_name": "Mark",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Fun class, great chef, and we ate everything we made.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:31.021Z",
+   "updated_at": "2026-12-06T11:06:31.021Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "12a79e2c-929d-4d03-b52c-a9222cf73cf4",
+  "fields": {
+   "experience": "2d28ce22-ec53-44cf-94f7-70575b07d00c",
+   "activation": null,
+   "author_name": "Tom",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Best way to see Tbilisi on the first day.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.982Z",
+   "updated_at": "2026-12-06T11:06:30.982Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "12e78c7d-a350-4a13-8d86-1937f1e6651d",
+  "fields": {
+   "experience": "32c13a46-17c9-4d1c-aa4f-e874c5be363d",
+   "activation": null,
+   "author_name": "Levan",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "The video package is worth it.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:31.048Z",
+   "updated_at": "2026-12-06T11:06:31.048Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "18f5dc34-29b5-4971-976f-1fc86ea39363",
+  "fields": {
+   "experience": "f64a1e8e-4f87-45b4-ae29-d77c75ebe41b",
+   "activation": null,
+   "author_name": "Наталья",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Научились собирать хинкали с 19 складками! Ужин — выше похвал.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:31.014Z",
+   "updated_at": "2026-12-06T11:06:31.014Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "19734b1a-ee5d-4cf2-836f-8395772a0f91",
+  "fields": {
+   "experience": "73e38847-f155-499a-b19a-249387c8dd88",
+   "activation": null,
+   "author_name": "Ирина",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Закат над холмами — лучшие фото за всю поездку.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.876Z",
+   "updated_at": "2026-12-06T11:06:30.876Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "1a720c21-6628-4e3a-97d8-c8c17cab494a",
+  "fields": {
+   "experience": "f6473c04-449f-4b56-85ef-2b40eacf052a",
+   "activation": null,
+   "author_name": "Пётр",
+   "reviewer_email": "",
+   "rating": 4,
+   "comment": "Хороший маршрут, но берите воду — подъёмы есть.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.888Z",
+   "updated_at": "2026-12-06T11:06:30.888Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "2082a748-8e93-4460-b2b8-936ced1fcb07",
+  "fields": {
+   "experience": "73e38847-f155-499a-b19a-249387c8dd88",
+   "activation": null,
+   "author_name": "Lasha",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Romantic and calm, perfect for two.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.881Z",
+   "updated_at": "2026-12-06T11:06:30.881Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "2fba9c3d-01e7-4658-9808-d30429fa9b29",
+  "fields": {
+   "experience": "f6473c04-449f-4b56-85ef-2b40eacf052a",
+   "activation": null,
+   "author_name": "Elene",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "We saw parts of the city I never knew about.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.892Z",
+   "updated_at": "2026-12-06T11:06:30.892Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "328e1395-213f-428d-baae-9d976f616808",
+  "fields": {
+   "experience": "2ef8a578-ec7d-4a92-86c4-cfd2df4cbaeb",
+   "activation": null,
+   "author_name": "Михаил",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Сын в восторге, мы тоже. Инструкторы следят за каждым.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.901Z",
+   "updated_at": "2026-12-06T11:06:30.901Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "37aaf7a7-a3e4-4fa7-9925-6a070dc7faa2",
+  "fields": {
+   "experience": "67aa04c8-b107-4812-87d9-f0228a29cc47",
+   "activation": null,
+   "author_name": "Светлана",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Гергети в облаках — незабываемо.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:31.087Z",
+   "updated_at": "2026-12-06T11:06:31.087Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "38fabd66-dc9b-419a-b943-c754e4a262fc",
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "activation": null,
+   "author_name": "Юлия",
+   "reviewer_email": "",
+   "rating": 4,
+   "comment": "Дорога длинная, но оно того стоит.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:31.003Z",
+   "updated_at": "2026-12-06T11:06:31.003Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "4ca4a998-4c53-4686-ac56-fbc18251e2ae",
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "activation": null,
+   "author_name": "Денис",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Порогов хватило, гиды профессионалы.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:31.065Z",
+   "updated_at": "2026-12-06T11:06:31.065Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "525973bc-1c22-4b5c-a498-1b43681c06dc",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "activation": null,
+   "author_name": "Sophie",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Got 40 edited photos in five days, all of them good.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.923Z",
+   "updated_at": "2026-12-06T11:06:30.923Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "56a2db86-f89a-4717-a42a-25fa05dcfcd1",
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "activation": null,
+   "author_name": "Сергей",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Сел на лошадь впервые — инструктор всё объяснил, было спокойно.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.862Z",
+   "updated_at": "2026-12-06T11:06:30.862Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "6cfb69ce-1755-402d-a3fd-7bf6cd7179e2",
+  "fields": {
+   "experience": "2ef8a578-ec7d-4a92-86c4-cfd2df4cbaeb",
+   "activation": null,
+   "author_name": "Giorgi",
+   "reviewer_email": "",
+   "rating": 4,
+   "comment": "Fun for the whole family, a bit of a queue at noon.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.905Z",
+   "updated_at": "2026-12-06T11:06:30.905Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "7a4960be-4348-4f40-ae18-d2e14b6d51c2",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "activation": null,
+   "author_name": "Ana",
+   "reviewer_email": "",
+   "rating": 4,
+   "comment": "Nice trip, the shared boat was quite full.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.964Z",
+   "updated_at": "2026-12-06T11:06:30.964Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "7c81c5be-e311-46cd-8d88-2608cf580b15",
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "activation": null,
+   "author_name": "Mariam",
+   "reviewer_email": "",
+   "rating": 4,
+   "comment": "Lovely photos, a little windy that evening.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.943Z",
+   "updated_at": "2026-12-06T11:06:30.943Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "7e495ad8-d07a-4038-9249-74e1fdb94cb0",
+  "fields": {
+   "experience": "213ecd2d-db6e-477e-80b6-8c50e07c4dae",
+   "activation": null,
+   "author_name": "Марина",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Пар, скраб и массаж — идеальный подарок после перелёта.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.848Z",
+   "updated_at": "2026-12-06T11:06:30.848Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "84622b4b-c1f6-404d-924b-611db4d2efce",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "activation": null,
+   "author_name": "Salome",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Quick, friendly and the photos came in a week.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:31.118Z",
+   "updated_at": "2026-12-06T11:06:31.118Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "90a5703e-e2dd-4de1-a402-1a0741954e7f",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "activation": null,
+   "author_name": "Nika",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Great aromatherapy massage, calm room and friendly staff.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.832Z",
+   "updated_at": "2026-12-06T11:06:30.832Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "9168a420-b7b7-49b5-885b-f94233935ce1",
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "activation": null,
+   "author_name": "Андрей",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Вина из квеври и домашний сыр — отличный подарок отцу.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.992Z",
+   "updated_at": "2026-12-06T11:06:30.992Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "92132817-95e2-4739-84a7-39bf11a5a49b",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "activation": null,
+   "author_name": "Анна",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Мастер внимательно спросил, где болит, и всё учёл. Вышла как новая.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.825Z",
+   "updated_at": "2026-12-06T11:06:30.825Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "9571890d-f631-481f-a850-b2afeef0f90f",
+  "fields": {
+   "experience": "e39c18f6-9a83-47d8-bdc5-4f18b7293d78",
+   "activation": null,
+   "author_name": "Nino",
+   "reviewer_email": "",
+   "rating": 4,
+   "comment": "Cold water but a lot of fun with friends.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:31.071Z",
+   "updated_at": "2026-12-06T11:06:31.071Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "9d2cd22f-f100-4cce-a6d7-9667f8fb80db",
+  "fields": {
+   "experience": "224aba2c-03e9-43d0-83c2-fe567582e1b5",
+   "activation": null,
+   "author_name": "Keti",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "The family cellar felt very welcoming.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.998Z",
+   "updated_at": "2026-12-06T11:06:30.998Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "9d604d15-b56e-40a1-9984-51f6769767ce",
+  "fields": {
+   "experience": "2d28ce22-ec53-44cf-94f7-70575b07d00c",
+   "activation": null,
+   "author_name": "Елена",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Гид рассказывал так, что не хотелось уходить.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.976Z",
+   "updated_at": "2026-12-06T11:06:30.976Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "a0052b32-4d1b-4331-8005-c4bee62a6e4b",
+  "fields": {
+   "experience": "1bddde1d-9e7b-4e4b-9983-299e7c03db75",
+   "activation": null,
+   "author_name": "Tamar",
+   "reviewer_email": "",
+   "rating": 4,
+   "comment": "Nice route, the horses are well cared for.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.868Z",
+   "updated_at": "2026-12-06T11:06:30.868Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "a05963f6-cefa-40cf-8b95-e094e2d5a7e7",
+  "fields": {
+   "experience": "213ecd2d-db6e-477e-80b6-8c50e07c4dae",
+   "activation": null,
+   "author_name": "David",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "The private hall was worth it. Very relaxing.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.854Z",
+   "updated_at": "2026-12-06T11:06:30.854Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "abff858d-1f48-47ef-9205-51ed37d0d8ff",
+  "fields": {
+   "experience": "160e7919-eeac-4efc-89b1-29d39ca029c4",
+   "activation": null,
+   "author_name": "Алина",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Фотограф знает все красивые дворики старого города.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.916Z",
+   "updated_at": "2026-12-06T11:06:30.916Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "b967c1c3-4f9c-454f-82c5-05f71c11ae95",
+  "fields": {
+   "experience": "c728ea18-2593-4f74-bd16-5bd4a4d6838c",
+   "activation": null,
+   "author_name": "Кристина",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Фотограф нашёл подход к детям, фото получились живыми.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:31.111Z",
+   "updated_at": "2026-12-06T11:06:31.111Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "c073a202-8bd3-4955-95da-f5c211670307",
+  "fields": {
+   "experience": "1af00c4b-cd00-405c-a805-c982d8927c32",
+   "activation": null,
+   "author_name": "Виктор",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Взяли катер только для себя — тихо, красиво, с видом на город.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.957Z",
+   "updated_at": "2026-12-06T11:06:30.957Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "d884622b-8466-43cd-9f2f-2c2c1100ebba",
+  "fields": {
+   "experience": "5c0ed2fc-2261-462a-beca-0aa92db941d2",
+   "activation": null,
+   "author_name": "Ольга",
+   "reviewer_email": "",
+   "rating": 4,
+   "comment": "Хороший массаж, но пришлось подождать минут десять.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.838Z",
+   "updated_at": "2026-12-06T11:06:30.838Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "e2259dba-7ef2-4ab4-a19a-02798b8c74d3",
+  "fields": {
+   "experience": "67aa04c8-b107-4812-87d9-f0228a29cc47",
+   "activation": null,
+   "author_name": "James",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Long day but the views are incredible.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:31.094Z",
+   "updated_at": "2026-12-06T11:06:31.094Z"
+  }
+ },
+ {
+  "model": "catalog.review",
+  "pk": "f91ac20a-aeca-46b4-8dce-4d8230e95333",
+  "fields": {
+   "experience": "a93576a7-1947-4a9e-b1d2-778dfe4bc1df",
+   "activation": null,
+   "author_name": "Дарья",
+   "reviewer_email": "",
+   "rating": 5,
+   "comment": "Снимали на закате на бульваре — фото как из журнала.",
+   "photo": "",
+   "is_approved": true,
+   "created_at": "2026-12-06T11:06:30.936Z",
+   "updated_at": "2026-12-06T11:06:30.936Z"
+  }
+ }
+]

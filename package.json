@@ -1,0 +1,28 @@
+{
+  "name": "gifts-monorepo",
+  "private": true,
+  "packageManager": "pnpm@10.22.0",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "pnpm web:build",
+    "api:openapi": "docker compose run --rm --entrypoint python api manage.py spectacular --file openapi/schema.json",
+    "api:migrate": "docker compose run --rm --entrypoint python api manage.py migrate",
+    "api:createsuperuser": "docker compose run --rm --entrypoint python api manage.py createsuperuser",
+    "api:seed:catalog": "docker compose run --rm --entrypoint python api manage.py seed_catalog",
+    "api:pytest": "docker compose run --rm --entrypoint pytest api -q",
+    "types:generate": "pnpm api:openapi && pnpm -C packages/types generate",
+    "web:dev": "pnpm -C apps/web dev",
+    "web:build": "pnpm -C apps/web build",
+    "web:lint": "pnpm -C apps/web lint",
+    "web:lint:fix": "pnpm -C apps/web lint:fix",
+    "web:typecheck": "pnpm -C apps/web typecheck",
+    "web:e2e": "pnpm -C apps/web e2e",
+    "web:analyze": "pnpm -C apps/web analyze",
+    "hooks:install": "git config core.hooksPath .githooks"
+  },
+  "devDependencies": {
+    "eslint-plugin-import": "^2.32.0"
+  }
+}

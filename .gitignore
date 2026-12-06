@@ -1,0 +1,66 @@
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Local temp
+.tmp/
+*.deb
+*.rpm
+
+# Playwright MCP artefacts (snapshots, console logs, etc.)
+.playwright-mcp/
+
+# Playwright e2e output
+apps/web/test-results/
+apps/web/playwright-report/
+
+# Node
+node_modules/
+.pnpm-store/
+.next/
+out/
+dist/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+.env.local
+.env.*.local
+apps/**/.env
+apps/**/.env.*
+!apps/**/.env.example
+
+# Django
+*.sqlite3
+staticfiles/
+media/
+
+# OpenAPI generated
+apps/api/openapi/schema.*
+
+# Docker
+*.pid
+
+# Backups and debug
+.backups
+.debug
+
+# Celery
+celerybeat-schedule*
+
+# Локальные заметки: содержимое вне репозитория, пояснение — в git.
+# Назначение и правила — docs/local/README.md
+docs/local/*
+!docs/local/README.md
+

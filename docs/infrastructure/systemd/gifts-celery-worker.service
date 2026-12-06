@@ -1,0 +1,23 @@
+[Unit]
+Description=Gifts Celery Worker
+After=network.target
+
+# Если Redis на этом же сервере и есть redis-server.service,
+# можно добавить зависимость:
+# After=redis-server.service
+
+[Service]
+Type=simple
+
+# TODO: подставь реальные пути
+WorkingDirectory=PROJECT_DIR/apps/api
+Environment=DJANGO_SETTINGS_MODULE=gifts_api.settings
+
+# TODO: подставь реальные пути до venv
+ExecStart=VENV_DIR/bin/celery -A gifts_api worker -l INFO --concurrency=2
+
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

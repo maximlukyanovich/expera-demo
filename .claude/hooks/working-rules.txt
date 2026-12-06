@@ -1,0 +1,6 @@
+Working rules (details live in the named skills; formats/i18n are enforced by hooks):
+- Reuse primitives; don't duplicate implementations (skill reusable-components).
+- Write tests; verify visible UI in the browser via Playwright MCP (skill testing-and-verification).
+- Unsure about a library's API/behaviour — check context7 instead of guessing.
+- Ambiguous or contentious points — agree with the developer before coding, don't assume.
+- When a design/reference exists — reproduce it exactly, element by element (skill design-fidelity).

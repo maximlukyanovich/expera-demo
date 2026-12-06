@@ -1,0 +1,22 @@
+# Контекст сборки образов — корень монорепо (api и web). Без этого списка в
+# Docker уезжали бы node_modules, сборки Next и локальные файлы.
+**/node_modules
+**/.next
+**/__pycache__
+**/*.pyc
+.git
+.venv
+.playwright-mcp
+apps/web/test-results
+apps/web/playwright-report
+apps/api/media
+apps/api/staticfiles
+apps/api/celerybeat-schedule
+docs/local
+
+# Секреты не попадают в образ. Исключение — публичные NEXT_PUBLIC_* веба,
+# которые Next вшивает в бандл при сборке.
+**/.env
+**/.env.*
+!apps/web/.env.production.local
+!**/.env.example

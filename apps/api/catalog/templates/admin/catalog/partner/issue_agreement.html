@@ -1,0 +1,57 @@
+{% extends "admin/base_site.html" %}
+{% load i18n admin_urls %}
+
+{% block breadcrumbs %}
+  <div class="breadcrumbs">
+    <a href="{% url 'admin:index' %}">{% trans 'Home' %}</a>
+    &rsaquo; <a href="{% url 'admin:app_list' app_label='catalog' %}">{% trans 'Catalog' %}</a>
+    &rsaquo; <a href="{% url 'admin:catalog_partner_changelist' %}">{% trans 'Partners' %}</a>
+    &rsaquo; <a href="{% url 'admin:catalog_partner_change' partner.pk %}">{{ partner.name }}</a>
+    &rsaquo; Создать ссылку
+  </div>
+{% endblock %}
+
+{% block content %}
+  <h1>{{ title }}</h1>
+
+  <p style="max-width: 720px; color: #555;">
+    Выберите набор шаблонов договора для нового соглашения. Набор
+    <code>default</code> используется по умолчанию; отдельные наборы
+    можно завести в разделе «Шаблоны договоров» для партнёров с особыми
+    условиями.
+  </p>
+
+  <form method="post" style="max-width: 720px;">
+    {% csrf_token %}
+
+    <fieldset class="module aligned" style="padding: 12px 16px;">
+      <div class="form-row">
+        <label for="id_template_name" style="display: block; font-weight: 600; margin-bottom: 6px;">
+          Набор шаблонов
+        </label>
+
+        {% if available_template_names %}
+          <select id="id_template_name" name="template_name" required>
+            {% for name in available_template_names %}
+              <option value="{{ name }}" {% if name == default_template_name %}selected{% endif %}>{{ name }}</option>
+            {% endfor %}
+          </select>
+        {% else %}
+          <p style="color: #c00;">
+            Нет ни одного набора с активным EN-шаблоном. Создайте шаблон в
+            разделе «Шаблоны договоров» прежде чем выпускать соглашение.
+          </p>
+        {% endif %}
+      </div>
+    </fieldset>
+
+    <div class="submit-row">
+      <a href="{% url 'admin:catalog_partner_change' partner.pk %}" class="button" style="float: left;">
+        Отмена
+      </a>
+      {% if available_template_names %}
+        <input type="submit" value="Создать ссылку" class="default" />
+      {% endif %}
+    </div>
+  </form>
+{% endblock %}

@@ -1,0 +1,56 @@
+name: API checks
+
+# Ловит забытые миграции: модели изменились, а `makemigrations` не запускали.
+# Проверка стала возможной только после `payments/0005` — до неё автогенератор
+# всегда предлагал пересоздать `uniq_payment_provider_tx` из-за расхождения
+# сериализации `Q()`, и `--check` не мог пройти в принципе (см. docs/TECHDEBT.md).
+
+on:
+  pull_request:
+    branches: [develop, staging, main]
+    paths:
+      - 'apps/api/**'
+      - '.github/workflows/api-checks.yml'
+  push:
+    branches: [develop, staging, main]
+    paths:
+      - 'apps/api/**'
+      - '.github/workflows/api-checks.yml'
+
+concurrency:
+  group: api-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  migrations:
+    name: Migrations match models
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          # Та же версия, что в apps/api/Dockerfile.
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: apps/api/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r apps/api/requirements.txt
+
+      - name: Check for missing migrations
+        working-directory: apps/api
+        env:
+          # `makemigrations --check` читает только модели и файлы миграций —
+          # подключение к БД ему не нужно, поэтому обходимся sqlite без сервиса
+          # Postgres. Локальное хранилище медиа — чтобы settings не требовали
+          # CLOUDINARY_URL. Результат проверки от этих значений не зависит:
+          # моделей с CloudinaryField нет (сверено).
+          DJANGO_DB_ENGINE: sqlite
+          DJANGO_MEDIA_STORAGE: local
+        run: |
+          if ! python manage.py makemigrations --check --dry-run; then
+            echo "::error::Модели разошлись с миграциями. Сгенерируйте недостающую: docker compose exec api python manage.py makemigrations <app>"
+            exit 1
+          fi

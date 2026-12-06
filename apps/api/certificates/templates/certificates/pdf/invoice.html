@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="{{ ctx.locale }}">
+<head>
+  <meta charset="utf-8" />
+  <title>{{ ctx.texts.title }} — {{ ctx.invoice_number }}</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 22mm 20mm 18mm 20mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    /* Эмодзи-шрифт — ограничен unicode-range, чтобы Pango не подхватывал из него
+       ASCII-цифры (в Noto Color Emoji есть keycap-глифы для 0–9). */
+    @font-face {
+      font-family: 'AppEmoji';
+      src: local('Noto Color Emoji');
+      unicode-range:
+        U+203C, U+2049, U+20E3, U+2122, U+2139,
+        U+2194-2199, U+21A9-21AA,
+        U+231A-231B, U+2328, U+23CF, U+23E9-23F3, U+23F8-23FA,
+        U+24C2,
+        U+25AA-25AB, U+25B6, U+25C0, U+25FB-25FE,
+        U+2600-26FF, U+2700-27BF,
+        U+2934-2935, U+2B00-2BFF,
+        U+3030, U+303D, U+3297, U+3299,
+        U+1F000-1FFFF,
+        U+FE00-FE0F, U+200D;
+    }
+
+    body {
+      font-family: "DejaVu Sans", "Noto Sans", "Noto Sans Georgian", "AppEmoji", Arial, sans-serif;
+      font-size: 11pt;
+      color: #1f2937;
+      margin: 0;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+    }
+
+    .header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      /* Большой gap, чтобы логотип точно не подходил к правой колонке с заголовком. */
+      gap: 48pt;
+      border-bottom: 1pt solid #d1d5db;
+      padding-bottom: 12pt;
+      margin-bottom: 18pt;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      flex: 0 0 auto;
+    }
+
+    .brand img {
+      width: 18pt;
+      height: 18pt;
+      /* margin вместо flex gap — WeasyPrint не во всех версиях поддерживает gap. */
+      margin-right: 14pt;
+    }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 12pt;
+      letter-spacing: 0.2pt;
+    }
+
+    .invoice-meta {
+      text-align: right;
+      font-size: 10pt;
+      color: #4b5563;
+      flex: 0 1 auto;
+    }
+
+    .invoice-title {
+      font-size: 18pt;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 2pt;
+    }
+
+    .invoice-number {
+      font-family: "DejaVu Sans Mono", monospace;
+      font-size: 9.5pt;
+      color: #6b7280;
+      word-break: break-all;
+    }
+
+    /* Таблица (table-layout: fixed) — надёжный примитив WeasyPrint:
+       - колонки строго равные (не зависят от длины контента);
+       - фон/паддинги на самих ячейках-боксах (.party) → ячейки одной строки
+         автоматически одинаковой высоты (это и даёт равные серые боксы);
+       - зазор между боксами — пустыми колонками-распорками (.gap), без
+         border-spacing, чтобы не было перекоса по краям.
+       border-collapse: separate нужен, чтобы работал border-radius у ячеек. */
+    .parties {
+      width: 100%;
+      table-layout: fixed;
+      border-collapse: separate;
+      border-spacing: 0;
+      margin-bottom: 22pt;
+    }
+
+    .parties td {
+      vertical-align: top;
+    }
+
+    .parties .gap {
+      width: 18pt;
+    }
+
+    .party {
+      background: #f9fafb;
+      padding: 10pt 12pt;
+      border-radius: 4pt;
+    }
+
+    .party h3 {
+      font-size: 9.5pt;
+      font-weight: 600;
+      color: #6b7280;
+      text-transform: uppercase;
+      letter-spacing: 0.3pt;
+      margin-bottom: 6pt;
+    }
+
+    .party .name {
+      font-weight: 600;
+      color: #111827;
+      margin-bottom: 4pt;
+      /* Длинные значения переносим внутри бокса; anywhere ломает слово только
+         когда иначе был бы выход за границу (короткие поля не трогает). */
+      overflow-wrap: anywhere;
+    }
+
+    .party .field {
+      font-size: 10pt;
+      color: #374151;
+      margin-bottom: 2pt;
+      overflow-wrap: anywhere;
+    }
+
+    /* Email покупателя — длинный неразрывный токен без пробелов. В фиксированной
+       ячейке overflow-wrap: anywhere его не ломает, поэтому здесь принудительный
+       побуквенный перенос (только для email, не для полей оператора). */
+    .party .field.email {
+      word-break: break-all;
+    }
+
+    .party .field .label {
+      color: #6b7280;
+      margin-right: 4pt;
+    }
+
+    .items {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 16pt;
+    }
+
+    .items th,
+    .items td {
+      text-align: left;
+      padding: 8pt 10pt;
+      border-bottom: 1pt solid #e5e7eb;
+      vertical-align: top;
+    }
+
+    .items th {
+      font-size: 9.5pt;
+      color: #6b7280;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.3pt;
+      background: #f3f4f6;
+    }
+
+    .items .amount-cell {
+      text-align: right;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .items .item-suffix {
+      display: block;
+      color: #6b7280;
+      font-size: 9.5pt;
+      margin-top: 2pt;
+    }
+
+    .totals {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 18pt;
+    }
+
+    .totals .row {
+      display: flex;
+      gap: 16pt;
+      align-items: baseline;
+      border-top: 2pt solid #111827;
+      padding-top: 8pt;
+      min-width: 44%;
+      justify-content: space-between;
+    }
+
+    .totals .label {
+      font-size: 11pt;
+      color: #111827;
+      font-weight: 600;
+    }
+
+    .totals .value {
+      font-size: 14pt;
+      color: #111827;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .notes {
+      font-size: 9.5pt;
+      color: #4b5563;
+      line-height: 1.55;
+      border-top: 1pt solid #e5e7eb;
+      padding-top: 10pt;
+    }
+
+    .notes p {
+      margin: 0 0 6pt 0;
+    }
+
+    .notes .footer-note {
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="brand">
+      <img src="{{ ctx.brand_logo_data_url }}" alt="Expera" />
+      <div>
+        <div class="brand-name">Expera</div>
+      </div>
+    </div>
+    <div class="invoice-meta">
+      <div class="invoice-title">{{ ctx.texts.title }}</div>
+      <div>{{ ctx.texts.invoice_date_label }}: {{ ctx.invoice_date }}</div>
+      <div>{{ ctx.texts.invoice_no_label }}:</div>
+      <div class="invoice-number">{{ ctx.invoice_number }}</div>
+    </div>
+  </div>
+
+  <table class="parties">
+    <tr>
+      <td class="party">
+        <h3>{{ ctx.texts.buyer_section }}</h3>
+        <div class="field email"><span class="label">{{ ctx.texts.buyer_email_label }}:</span>{{ ctx.buyer_email }}</div>
+      </td>
+
+      {% if ctx.seller_name %}
+      <td class="gap"></td>
+      <td class="party">
+        <h3>{{ ctx.texts.seller_section }}</h3>
+        <div class="name">{{ ctx.seller_name }}</div>
+        {% if ctx.seller_tax_id %}
+        <div class="field"><span class="label">{{ ctx.texts.operator_tax_id_label }}:</span>{{ ctx.seller_tax_id }}</div>
+        {% endif %}
+      </td>
+      {% endif %}
+
+      <td class="gap"></td>
+      <td class="party">
+        <h3>{{ ctx.texts.operator_section }}</h3>
+        <div class="name">{{ ctx.operator_name }}</div>
+        {% if ctx.operator_address %}
+        <div class="field"><span class="label">{{ ctx.texts.operator_address_label }}:</span>{{ ctx.operator_address }}</div>
+        {% endif %}
+        {% if ctx.operator_tax_id %}
+        <div class="field"><span class="label">{{ ctx.texts.operator_tax_id_label }}:</span>{{ ctx.operator_tax_id }}</div>
+        {% endif %}
+        <div class="field"><span class="label">{{ ctx.texts.operator_email_label }}:</span>{{ ctx.operator_email }}</div>
+      </td>
+    </tr>
+  </table>
+
+  <table class="items">
+    <thead>
+      <tr>
+        <th>{{ ctx.texts.item_description_label }}</th>
+        <th class="amount-cell">{{ ctx.texts.item_amount_label }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          {{ ctx.item_description }}
+          {% if ctx.people_count_suffix %}
+          <span class="item-suffix">{{ ctx.people_count_suffix }}</span>
+          {% endif %}
+          {% if ctx.variant_suffix %}
+          <span class="item-suffix">{{ ctx.variant_suffix }}</span>
+          {% endif %}
+          {% if ctx.voucher_type_note %}
+          <span class="item-suffix">{{ ctx.voucher_type_note }}</span>
+          {% endif %}
+        </td>
+        <td class="amount-cell">{{ ctx.total_amount }} {{ ctx.currency_suffix }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="totals">
+    <div class="row">
+      <div class="label">{{ ctx.texts.total_label }}</div>
+      <div class="value">{{ ctx.total_amount }} {{ ctx.currency_suffix }}</div>
+    </div>
+  </div>
+
+  <div class="notes">
+    <p>{{ ctx.payment_note }}</p>
+    {% if ctx.no_cash_note %}
+    <p>{{ ctx.no_cash_note }}</p>
+    {% endif %}
+    <p class="footer-note">{{ ctx.footer_note }}</p>
+  </div>
+</body>
+</html>

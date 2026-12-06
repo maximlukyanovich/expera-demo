@@ -1,0 +1,47 @@
+{% extends "admin/base_site.html" %}
+
+{% block content %}
+<div id="content-main">
+  <p>
+    <a href="{{ change_url }}">&larr; Вернуться к редактированию шаблона</a>
+  </p>
+
+  <p style="color:#666;">
+    Предпросмотр рендерится примерными данными через тот же код, что и боевая
+    отправка (учитывает сохранённый override из админки).
+  </p>
+
+  <fieldset class="module aligned">
+    <h2>Subject</h2>
+    <div class="form-row">
+      <pre style="white-space: pre-wrap; word-break: break-word; margin: 0;">{{ rendered_subject }}</pre>
+    </div>
+  </fieldset>
+
+  <fieldset class="module aligned">
+    <h2>Body</h2>
+    <div class="form-row">
+      <pre style="white-space: pre-wrap; word-break: break-word; margin: 0;">{{ rendered_body }}</pre>
+    </div>
+  </fieldset>
+
+  <fieldset class="module aligned">
+    <h2>Тестовая отправка</h2>
+    <form method="post" action="{{ send_test_url }}">
+      {% csrf_token %}
+      <div class="form-row">
+        <label for="id_to">Email получателя:</label>
+        <input type="email" name="to" id="id_to" value="{{ default_to }}"
+               style="min-width: 280px;" required>
+      </div>
+      <div class="submit-row" style="padding-left: 0;">
+        <input type="submit" value="Отправить тестовое письмо" class="default">
+      </div>
+    </form>
+    <p style="color:#666;">
+      Письмо уходит с темой <code>[ТЕСТ] …</code> и без вложений (PDF-сертификат /
+      инвойс в тестовой копии не прикладываются).
+    </p>
+  </fieldset>
+</div>
+{% endblock %}

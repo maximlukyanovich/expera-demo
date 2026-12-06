@@ -1,0 +1,44 @@
+{
+  "attribution": { "commit": "", "pr": "" },
+  "enabledPlugins": {
+    "context7@claude-plugins-official": true,
+    "feature-dev@claude-plugins-official": true,
+    "code-simplifier@claude-plugins-official": true
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat \"$CLAUDE_PROJECT_DIR/.claude/hooks/working-rules.txt\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && pnpm web:lint:fix"
+          },
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/check_locale_parity.mjs\"",
+            "timeout": 30,
+            "statusMessage": "Checking locale parity (ru/en/ka)"
+          },
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/check_metadata_title.mjs\"",
+            "timeout": 30,
+            "statusMessage": "Checking page metadata title"
+          }
+        ]
+      }
+    ]
+  }
+}

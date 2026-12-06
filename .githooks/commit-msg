@@ -1,0 +1,53 @@
+#!/usr/bin/env bash
+set -eu
+
+# commit-msg hook: форсит формат заголовка «gitmoji + Conventional Commits»
+# и запрещает атрибуцию/со-авторство. Блокирующий (обход --no-verify не использовать).
+# Правила и маппинг shortcode↔type — в .claude/skills/commit-conventions/.
+
+msg_file="$1"
+
+# Первая непустая строка, не являющаяся git-комментарием (строки с '#').
+subject="$(grep -v '^#' "$msg_file" | grep -v '^[[:space:]]*$' | head -n1 || true)"
+
+# Пропускаем служебные коммиты, которые git формирует сам.
+case "$subject" in
+	Merge\ * | Revert\ * | "fixup! "* | "squash! "* | "amend! "*)
+		exit 0
+		;;
+esac
+
+types='feat|fix|docs|refactor|chore|test|perf|ci|build|revert|style'
+# :shortcode: type(scope)?: Subject
+pattern="^:[a-z0-9_+-]+: (${types})(\([a-z0-9._-]+\))?: .+"
+
+if ! printf '%s' "$subject" | grep -Eq "$pattern"; then
+	cat >&2 <<EOF
+✗ commit-msg: заголовок не соответствует формату.
+
+  Ожидается:  :shortcode: type(scope): Subject
+  Пример:     :sparkles: feat(web): Add voucher card to certificate page
+
+  - gitmoji в форме :shortcode: (:sparkles: :bug: :memo: :recycle: …)
+  - type: ${types}
+  - Subject: императив, с заглавной, без точки в конце, английский
+
+  Получено: '${subject}'
+
+  Правила — .claude/skills/commit-conventions/. Не обходить через --no-verify.
+EOF
+	exit 1
+fi
+
+# Запрещаем атрибуцию/со-авторство в любом виде.
+if grep -Eiq 'co-authored-by:|🤖 generated|generated with \[?claude' "$msg_file"; then
+	cat >&2 <<'EOF'
+✗ commit-msg: строка атрибуции/со-авторства запрещена.
+
+  Удалите любую строку 'Co-Authored-By:' или 'Generated with …'.
+  (Правило проекта — .claude/skills/commit-conventions/.)
+EOF
+	exit 1
+fi
+
+exit 0

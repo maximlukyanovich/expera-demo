@@ -1,0 +1,38 @@
+# Caddy-сайт демо-стенда Expera. На сервере: /etc/caddy/sites/expera.mluk.dev.caddy
+# (общий Caddy из compose-проекта `edge`, host network). Сертификат Let's Encrypt
+# Caddy получает сам — DNS-запись должна резолвиться до reload, в Cloudflare — DNS only.
+# Подробно — docs/infrastructure/DEMO.md.
+
+expera.mluk.dev {
+	encode zstd gzip
+
+	# Демо не индексируется: robots.txt и X-Robots-Tag отдаёт и сам Next, а здесь
+	# заголовок ставится на все ответы, включая админку. `>` — после ответа апстрима,
+	# с заменой его значения: иначе Next-страницы получали бы заголовок дважды.
+	header >X-Robots-Tag "noindex, nofollow"
+
+	# Админка Django — напрямую в API и за basic auth: вторая преграда перед формой
+	# входа Django. Блок basic_auth живёт на сервере, не в git:
+	# /etc/caddy/auth/expera-demo-admin.caddy (см. docs/infrastructure/DEMO.md).
+	@admin path /admin /admin/*
+	handle @admin {
+		import /etc/caddy/auth/expera-demo-admin.caddy
+		reverse_proxy 127.0.0.1:8100 {
+			header_up CF-Connecting-IP {remote_host}
+		}
+	}
+
+	# Статика админки (whitenoise) — без пароля: это только css/js.
+	handle /static/* {
+		reverse_proxy 127.0.0.1:8100
+	}
+
+	# Всё остальное — Next: страницы и /api/*, который он проксирует в Django.
+	# IP посетителя кладём в CF-Connecting-IP (присланный клиентом значения затирается):
+	# по нему API считает лимиты покупок (TRUST_PROXY_HEADERS=1).
+	handle {
+		reverse_proxy 127.0.0.1:3100 {
+			header_up CF-Connecting-IP {remote_host}
+		}
+	}
+}
