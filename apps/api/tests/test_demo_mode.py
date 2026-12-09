@@ -210,7 +210,10 @@ def test_seed_demo_refuses_without_demo_mode(demo_off):
 
 
 @pytest.mark.django_db
-def test_seed_demo_builds_scenarios_and_resets_on_rerun(client, demo_on):
+# Стенд показывает voucher mode (как был настроен прод), но сид должен работать и без него.
+@pytest.mark.parametrize("voucher_mode", [True, False])
+def test_seed_demo_builds_scenarios_and_resets_on_rerun(client, demo_on, settings, voucher_mode):
+    settings.CERTIFICATE_VOUCHER_MODE = voucher_mode
     _require_weasyprint()
     _ensure_templates_and_operator()
 
