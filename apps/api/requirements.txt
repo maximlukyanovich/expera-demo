@@ -32,4 +32,7 @@ pytest>=7.0,<9.0
 pytest-django>=4.0,<5.0
 gunicorn>=21.2,<22.0
 whitenoise>=6.6
-django-admin-sortable2>=2.1,<3.0
+# Точный пин: 2.4 убрала файлы под Django 4.2 (actions-4.2.js), и при DEBUG=False
+# админки с сортировкой (впечатления, партнёры) падали в 500 на manifest-статике.
+# Бампить вместе с Django; проверка — tests/test_admin_static_assets.py.
+django-admin-sortable2==2.3.1

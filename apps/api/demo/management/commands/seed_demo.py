@@ -24,18 +24,18 @@ from __future__ import annotations
 
 import base64
 from datetime import timedelta
-from io import BytesIO
+from pathlib import Path
 from typing import Any
 
 from django.conf import settings
+from django.core.files import File
 from django.core.management import call_command
 from django.core.management.base import BaseCommand, CommandError
 from django.test import override_settings
 from django.utils import timezone
-from PIL import Image, ImageDraw
 from rest_framework.test import APIRequestFactory
 
-from agreements.models import PartnerAgreement
+from agreements.models import OperatorProfile, PartnerAgreement
 from agreements.views import PartnerAgreementSignAPIView
 from catalog.models import Experience, ExperienceOption
 from certificates.models import Certificate, CertificateActivation, PartnerAccessToken
@@ -54,6 +54,15 @@ from demo.reset import reset_demo_content
 BUYER_EMAIL = "buyer@example.com"
 RECIPIENT_EMAIL = "recipient@example.com"
 PARTNER_EMAIL = "partner@example.com"
+
+# Заведомо несуществующий номер (код оператора 000) вместо телефона из профиля оператора.
+DEMO_OPERATOR_PHONE = "+995 000 000 000"
+# Декоративный росчерк «Expera» вместо подписи оператора: без него подписанный
+# договор и его PDF выходят без подписи платформы.
+DEMO_OPERATOR_SIGNATURE = Path(__file__).resolve().parents[2] / "assets" / "operator-signature.png"
+# Декоративный росчерк «Partner» для заранее подписанного соглашения — в стиле подписи
+# платформы, но чёрным, как перо пада подписи в интерфейсе.
+DEMO_PARTNER_SIGNATURE = Path(__file__).resolve().parents[2] / "assets" / "partner-signature.png"
 
 PARTNER_REQUISITES = {
     "partner_legal_name": "Demo Partner LLC",
@@ -75,13 +84,8 @@ def _request_host() -> str:
 
 
 def _demo_signature_base64() -> str:
-    """Подпись-росчерк для заранее подписанного соглашения (PNG в base64)."""
-    image = Image.new("RGBA", (360, 120), (255, 255, 255, 0))
-    draw = ImageDraw.Draw(image)
-    draw.line([(20, 90), (70, 30), (110, 85), (150, 35), (200, 80), (250, 40), (330, 70)], fill="black", width=4)
-    buffer = BytesIO()
-    image.save(buffer, format="PNG")
-    return base64.b64encode(buffer.getvalue()).decode("ascii")
+    """Подпись партнёра для заранее подписанного соглашения (PNG в base64)."""
+    return base64.b64encode(DEMO_PARTNER_SIGNATURE.read_bytes()).decode("ascii")
 
 
 class Command(BaseCommand):
@@ -114,6 +118,8 @@ class Command(BaseCommand):
 
         removed_files = reset_demo_content()
         self.stdout.write(f"Сброс: проверено путей к файлам в хранилище — {removed_files}")
+        self._mask_operator_contacts()
+        self._ensure_operator_signature()
 
         # Без общей транзакции: вью ставят задачи Celery сразу (не через on_commit),
         # и воркер не нашёл бы ещё не закоммиченные строки. Упавший посередине сид
@@ -127,6 +133,31 @@ class Command(BaseCommand):
             self.stdout.write(f"  [{link.group}] {link.key}: {link.path}")
 
     # --- подготовка -------------------------------------------------------
+
+    def _mask_operator_contacts(self) -> None:
+        """Телефон оператора на демо — заглушка: он печатается в договоре и его PDF.
+
+        Профиль оператора общий с рабочими окружениями и правится в админке, поэтому
+        заглушку ставит каждый сброс — ручная правка или новая база не вернут
+        настоящий номер на публичный стенд.
+        """
+        operator = OperatorProfile.get_solo()
+        if operator.phone != DEMO_OPERATOR_PHONE:
+            operator.phone = DEMO_OPERATOR_PHONE
+            operator.save(update_fields=["phone"])
+
+    def _ensure_operator_signature(self) -> None:
+        """Подпись платформы для договоров демо — декоративный росчерк из `demo/assets`.
+
+        Ставится до подписания заранее подписанного соглашения, иначе в его
+        сохранённый PDF подпись платформы не попадёт. Загруженную в админке подпись
+        не трогает — и не перезаливает файл при каждом ночном сбросе.
+        """
+        operator = OperatorProfile.get_solo()
+        if operator.signature:
+            return
+        with DEMO_OPERATOR_SIGNATURE.open("rb") as fh:
+            operator.signature.save(DEMO_OPERATOR_SIGNATURE.name, File(fh), save=True)
 
     def _pick_experiences(self) -> list[Experience]:
         """Услуги для сценариев: активные, с партнёром, по возможности разные."""
@@ -230,12 +261,12 @@ class Command(BaseCommand):
 
         # Отложенная доставка: сертификат начнёт действовать через неделю.
         scheduled = self._purchase(
-            exp(1), recipient_name="Георгий", message="К годовщине — заранее.", valid_from=now + timedelta(days=7)
+            exp(1), recipient_name="Giorgi", message="Happy anniversary — a little early.", valid_from=now + timedelta(days=7)
         )
         add("certificate-scheduled", DemoLinkGroup.RECIPIENT, f"/certificates/{scheduled.public_id}")
 
         # Услуга оказана: сертификат погашен, получатель может оставить отзыв.
-        redeemed = self._purchase(exp(2), recipient_name="Мария", message="Наконец-то отдохни!")
+        redeemed = self._purchase(exp(2), recipient_name="Mariam", message="Time to finally relax!")
         activation = self._activate(redeemed)
         self._partner_action(PartnerConfirmBookingAPIView, activation, "confirm-booking")
         self._partner_action(PartnerRedeemAPIView, activation, "redeem")
@@ -243,7 +274,7 @@ class Command(BaseCommand):
         add("certificate-review", DemoLinkGroup.RECIPIENT, f"/certificates/{redeemed.public_id}/review")
 
         # Истёкший сертификат: срок сдвигаем в прошлое — ждать год ради демо незачем.
-        expired = self._purchase(exp(3), recipient_name="Лука", message="")
+        expired = self._purchase(exp(3), recipient_name="Luka", message="")
         Certificate.objects.filter(pk=expired.pk).update(
             valid_from=now - timedelta(days=400), expires_at=now - timedelta(days=10)
         )

@@ -83,7 +83,7 @@ export function SupportFab() {
           <PopoverContent
             align="end"
             sideOffset={12}
-            className="w-72 space-y-3 bg-surface-muted"
+            className="w-72 space-y-3"
           >
             <div>
               <p className="text-sm font-semibold text-foreground">{t('title')}</p>
@@ -98,7 +98,7 @@ export function SupportFab() {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={close}
-                    className="inline-flex items-center gap-2 rounded-md border border-border bg-surface-muted px-3 py-2 text-sm text-foreground transition-colors hover:bg-muted"
+                    className="inline-flex items-center gap-2 rounded-md border border-border px-3 py-2 text-sm text-foreground transition-colors hover:bg-muted"
                   >
                     <TelegramIcon size={20} />
                     <span>{t('telegram')}</span>
@@ -110,7 +110,7 @@ export function SupportFab() {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={close}
-                    className="inline-flex items-center gap-2 rounded-md border border-border bg-surface-muted px-3 py-2 text-sm text-foreground transition-colors hover:bg-muted"
+                    className="inline-flex items-center gap-2 rounded-md border border-border px-3 py-2 text-sm text-foreground transition-colors hover:bg-muted"
                   >
                     <WhatsappIcon size={20} />
                     <span>{t('whatsapp')}</span>

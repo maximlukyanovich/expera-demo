@@ -54,7 +54,7 @@ class OperatorProfile(models.Model):
         help_text="Бренд платформы — подставляется в шаблоны как {{ platform_name }}.",
     )
     email = models.CharField("Email", max_length=200, blank=True, default="partners@expera.ge")
-    phone = models.CharField("Телефон", max_length=50, blank=True, default="+995 555 697 133")
+    phone = models.CharField("Телефон", max_length=50, blank=True, default="")
     tax_id = models.CharField(
         "Идентификационный номер",
         max_length=64,

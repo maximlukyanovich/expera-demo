@@ -2,17 +2,11 @@
 
 import { useTranslations } from 'next-intl'
 import { QRCodeSVG } from 'qrcode.react'
-import {
-  format,
-  parseISO,
-} from 'date-fns'
-import {
-  enUS, ka, ru
-} from 'date-fns/locale'
 import { useCallback } from 'react'
 
 import { BrandLogo } from '@/components/brand/brand-logo'
 import { SITE_NAME } from '@/lib/constants'
+import { useFormatDate } from '@/lib/hooks/use-format-date'
 import { CroppedImage } from '@/components/ui/cropped-image'
 import { cn } from '@/lib/utils'
 
@@ -106,15 +100,11 @@ export function CertificateCard({
 
   const printDensity = getCertificatePrintDensity(senderMessage)
 
-  const dateLocale = locale === 'en' ? enUS : locale === 'ka' ? ka : ru
-
+  // Согласует дату сервера и браузера, иначе гидратация расходится (useFormatDate).
+  const formatLocalized = useFormatDate(locale)
   const formatDate = useCallback(
-    (value: string) => {
-      const isDateOnly = /^\d{4}-\d{2}-\d{2}$/.test(value)
-      const parsed = isDateOnly ? parseISO(value) : new Date(value)
-      return format(parsed, 'd MMMM yyyy', { locale: dateLocale })
-    },
-    [dateLocale],
+    (value: string) => formatLocalized(value, 'd MMMM yyyy'),
+    [formatLocalized],
   )
 
   const formatGel = useCallback(

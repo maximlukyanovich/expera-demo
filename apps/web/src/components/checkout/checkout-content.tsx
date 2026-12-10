@@ -77,6 +77,11 @@ import {
   useRouter
 } from '@/i18n/navigation'
 import { useDemoMode } from '@/lib/hooks/use-demo-mode'
+import {
+  readCheckoutRetry,
+  saveCheckoutRetry,
+} from '@/lib/checkout-retry'
+import { isLocale } from '@/i18n/routing'
 import { useFormValidationUX } from '@/lib/forms/use-form-validation-ux'
 
 // ─── Типы ─────────────────────────────────────────────────────────────────────
@@ -316,6 +321,31 @@ export function CheckoutContent({
     validFrom: null,
     earlyPerformanceConsent: false,
   })
+
+  // Возврат после неудачной оплаты: подставляем данные, введённые до перехода
+  // в банк (lib/checkout-retry). Только после монтирования — sessionStorage на
+  // сервере нет, а начальное состояние должно совпасть с серверным рендером.
+  // Снапшот здесь не удаляем: рефреш чекаута или повторный «Попробовать снова»
+  // со страницы возврата должны снова найти данные. Его снимает успешная оплата
+  // (страница возврата), а новая попытка перезаписывает.
+  useEffect(() => {
+    const snapshot = readCheckoutRetry(experience.slug)
+    if (!snapshot) return
+
+    const saved = snapshot.form
+    const validFrom = saved.validFrom ? new Date(saved.validFrom) : null
+    setForm((prev) => ({
+      ...prev,
+      buyerEmail: saved.buyerEmail,
+      sameRecipient: saved.sameRecipient,
+      recipientEmail: saved.recipientEmail,
+      recipientName: saved.recipientName,
+      senderMessage: saved.senderMessage,
+      certificateLocale: isLocale(saved.certificateLocale) ? saved.certificateLocale : prev.certificateLocale,
+      // Дата, которая успела пройти, превратилась бы в ошибку валидации — тогда «сразу».
+      validFrom: validFrom && validFrom.getTime() > Date.now() ? validFrom : null,
+    }))
+  }, [experience.slug])
 
   // Чекбокс раннего оказания показывается, только когда дата начала действия
   // попадает в 14-дневное окно права отказа (или не указана — тогда действие
@@ -560,6 +590,19 @@ export function CheckoutContent({
         if (paymentsMode !== 'provider') {
           setPaymentsMode('provider')
         }
+        saveCheckoutRetry({
+          experienceSlug: experience.slug,
+          query: searchParams.toString(),
+          form: {
+            buyerEmail: form.buyerEmail,
+            sameRecipient: form.sameRecipient,
+            recipientEmail: form.recipientEmail,
+            recipientName: form.recipientName,
+            senderMessage: form.senderMessage,
+            certificateLocale: form.certificateLocale,
+            validFrom: form.validFrom ? form.validFrom.toISOString() : null,
+          },
+        })
         window.location.assign(result.redirect_url)
         return
       }

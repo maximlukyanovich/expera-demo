@@ -96,6 +96,11 @@ export function useSignAgreement(token: string) {
   })
 }
 
+// Имя для скачивания демо-PDF по его blob-ссылке: у blob-URL своего имени нет,
+// и без атрибута download с именем браузер сохранил бы файл под UUID. Живёт
+// столько же, сколько blob-ссылка, — до закрытия вкладки.
+const demoPdfFilenames = new Map<string, string>()
+
 /**
  * Демо-стенд: сервер подписание не сохраняет и присылает PDF в ответе. Подписанное
  * состояние собираем в кеше этой вкладки из отправленной формы — после рефреша
@@ -110,6 +115,9 @@ function applyDemoSignedState(
 ) {
   const pdfBytes = Uint8Array.from(atob(response.demo_pdf_base64 ?? ''), (char) => char.charCodeAt(0))
   const pdfUrl = URL.createObjectURL(new Blob([pdfBytes], { type: 'application/pdf' }))
+  if (response.demo_pdf_filename) {
+    demoPdfFilenames.set(pdfUrl, response.demo_pdf_filename)
+  }
 
   queryClient.setQueryData<AgreementDetailResponse>(agreementKeys.detail(token), (current) => current && {
     ...current,
@@ -125,6 +133,11 @@ function applyDemoSignedState(
     email: payload.email,
     partner_signature_url: `data:image/png;base64,${payload.signature_base64}`,
   })
+}
+
+/** Имя файла для скачивания демо-PDF; для обычной ссылки имя задаёт сервер. */
+export function getDemoSignedPdfFilename(pdfUrl: string | null): string | undefined {
+  return pdfUrl ? demoPdfFilenames.get(pdfUrl) : undefined
 }
 
 /** blob-URL подписанного PDF на демо (см. applyDemoSignedState), иначе null. */

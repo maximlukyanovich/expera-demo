@@ -5,6 +5,7 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 from rest_framework.pagination import PageNumberPagination
 from django.db.models import Count, Prefetch
+from django.conf import settings
 
 from .models import (
     Category,
@@ -250,6 +251,9 @@ class ExperienceDetailAPIView(generics.RetrieveAPIView):
     request=ReviewSubmitSerializer,
     responses={
         201: OpenApiResponse(description="Отзыв отправлен"),
+        200: OpenApiResponse(
+            description="Только демо-стенд: отзыв принят, но не сохранён (`demo_not_persisted: true`)"
+        ),
         400: OpenApiResponse(description="Некорректный запрос"),
     },
 )
@@ -257,6 +261,20 @@ class ReviewSubmitAPIView(APIView):
     def post(self, request):
         serializer = ReviewSubmitSerializer(data=request.data)
         serializer.is_valid(raise_exception=True)
+
+        if getattr(settings, "DEMO_MODE", False):
+            # Демо-стенд: отзыв посетителя не сохраняется. Сценарий «Отзыв по
+            # сертификату» в демо-меню общий для всех, и первый же сохранённый
+            # отзыв закрывал бы форму остальным до ночного сброса. Валидация
+            # выше та же, что вне демо, — ошибки формы посетитель видит.
+            return Response(
+                {
+                    "success": True,
+                    "created": False,
+                    "demo_not_persisted": True,
+                },
+                status=status.HTTP_200_OK,
+            )
 
         review = Review.objects.create(
             experience=serializer.validated_data["experience"],

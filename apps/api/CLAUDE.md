@@ -19,6 +19,11 @@ pnpm api:migrate                     # применить миграции (че
 pnpm api:pytest                      # тесты
 ```
 
+`pnpm api:pytest` наследует корневой `.env`. Если он настроен под демо-стенд или прод-подобный
+режим (`DEMO_MODE=1`, `PAYMENTS_MODE=provider`, `CAPTCHA_ENABLED=1`, `DJANGO_MEDIA_STORAGE=cloudinary`),
+десятки тестов падают не из-за кода. Нейтральный прогон:
+`docker compose run --rm -e DEMO_MODE=0 -e PAYMENTS_MODE=stub -e CAPTCHA_ENABLED=0 -e DJANGO_MEDIA_STORAGE=local --entrypoint pytest api -q`.
+
 API запускается через `gunicorn --workers 3` **без `--reload`**. Любые изменения в Python-коде или HTML-шаблонах **не подхватятся автоматически** — после правок нужен `docker compose restart api`.
 
 ## OpenAPI и типы
@@ -153,6 +158,13 @@ jQuery для этого не нужен. Парное `formset:removed` дис�
 падает на первом `{% static %}` с `Missing staticfiles manifest entry`. В тестах
 подменяем хранилище фикстурой (образец — `tests/test_catalog_admin_cover_clear.py`),
 а после добавления новых js/css локально нужен `docker compose restart api`.
+
+**С `DEBUG=True` пропажа статики не видна.** При `DEBUG` хранилище отдаёт имя без хеша и не
+сверяется с манифестом, поэтому локально админка открывается, а на стенде (`DEBUG=False`) та
+же страница — 500. Так демо потеряло разделы впечатлений и партнёров: свежая сборка подтянула
+`django-admin-sortable2` 2.4 без файлов под Django 4.2. Пакеты, чьи `Media` и шаблоны
+привязаны к версии Django, пиним точно; страховка — `tests/test_admin_static_assets.py`,
+воспроизведение — страница админки в контейнере с `DJANGO_DEBUG=0` после `collectstatic`.
 
 ## Партнёрский flow
 

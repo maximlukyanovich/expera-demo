@@ -18,6 +18,10 @@ import {
 
 import { Button } from '@/components/ui/button'
 import { getOrderStatus } from '@/lib/api/gifts-api'
+import {
+  clearCheckoutRetry,
+  readCheckoutRetry,
+} from '@/lib/checkout-retry'
 
 const TIMEOUT_MS = 60_000
 const POLL_INTERVAL_MS = 2_000
@@ -67,6 +71,8 @@ export default function CheckoutReturnPage() {
         if (cancelled) return
 
         if (response.status === 'paid' && response.certificate_public_id) {
+          // Оплачено — повторять нечего, данные формы больше не нужны.
+          clearCheckoutRetry()
           setRemoteStatus('paid')
           router.replace(`/${locale}/certificates/${response.certificate_public_id}?from=payment`)
           return
@@ -110,9 +116,25 @@ export default function CheckoutReturnPage() {
 
   const isError = viewStatus === 'failed' || viewStatus === 'cancelled' || viewStatus === 'error'
 
+  // Заголовок называет итог: «Проверяем оплату» над отказом читался как незавершённая проверка.
+  const title = viewStatus === 'failed'
+    ? t('titleFailed')
+    : viewStatus === 'cancelled'
+      ? t('titleCancelled')
+      : viewStatus === 'error'
+        ? t('titleError')
+        : t('title')
+
+  const retryCheckout = () => {
+    // Вернуть тот же вариант услуги и заполненную форму; без снапшота — чекаут услуги с нуля.
+    const snapshot = readCheckoutRetry(experienceSlug)
+    const query = snapshot?.query || `experience=${encodeURIComponent(experienceSlug)}`
+    router.push(`/${locale}/checkout?${query}`)
+  }
+
   return (
     <div className="mx-auto max-w-xl px-4 py-10">
-      <h1 className="text-2xl font-bold mb-4">{t('title')}</h1>
+      <h1 className="text-2xl font-bold mb-4">{title}</h1>
 
       {viewStatus === 'pending' && (
         <div
@@ -152,7 +174,7 @@ export default function CheckoutReturnPage() {
             {experienceSlug && (
               <Button
                 type="button"
-                onClick={() => router.push(`/${locale}/checkout?experience=${experienceSlug}`)}
+                onClick={retryCheckout}
               >
                 {t('tryAgain')}
               </Button>

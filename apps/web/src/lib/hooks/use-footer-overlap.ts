@@ -23,6 +23,12 @@ export function useFooterOverlap(): number {
     let rafId: number | null = null
     const update = () => {
       rafId = null
+      // Футер скрыт (`display: none` на print-страницах): его rect нулевой, и
+      // `innerHeight - 0` уводил кнопки за верхний край экрана.
+      if (footer.getClientRects().length === 0) {
+        setFooterOverlap(0)
+        return
+      }
       const rect = footer.getBoundingClientRect()
       setFooterOverlap(Math.max(0, window.innerHeight - rect.top))
     }

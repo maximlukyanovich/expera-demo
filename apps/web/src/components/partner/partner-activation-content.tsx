@@ -6,11 +6,6 @@ import {
   useState,
 } from 'react'
 import { format } from 'date-fns'
-import {
-  enUS,
-  ka,
-  ru,
-} from 'date-fns/locale'
 import { useTranslations } from 'next-intl'
 
 import {
@@ -56,6 +51,7 @@ import {
   SelectValue,
 } from '@/components/ui/select'
 import { RequiredAsterisk } from '@/components/ui/required-asterisk'
+import { dateFnsLocale } from '@/lib/format-date'
 import { ApiError } from '@/lib/api/api-error'
 import {
   type PartnerActionName,
@@ -80,16 +76,6 @@ type Props = {
   locale: string
   activationId: string
   token: string
-}
-
-function resolveDateLocale(locale: string) {
-  if (locale === 'en') {
-    return enUS
-  }
-  if (locale === 'ka') {
-    return ka
-  }
-  return ru
 }
 
 function getErrorCode(error: unknown): string {
@@ -123,7 +109,7 @@ export function PartnerActivationContent({
 }: Props) {
   const t = useTranslations('partner')
   const tCatalog = useTranslations('catalog')
-  const dateLocale = resolveDateLocale(locale)
+  const dateLocale = dateFnsLocale(locale)
 
   const activationQuery = usePartnerActivation(activationId, token, {
     enabled: token.length > 0,

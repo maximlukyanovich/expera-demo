@@ -14,6 +14,7 @@
     "e2e": "playwright test"
   },
   "dependencies": {
+    "@date-fns/tz": "^1.4.1",
     "@gifts/types": "workspace:*",
     "@marsidev/react-turnstile": "^1.5.1",
     "@radix-ui/react-checkbox": "^1.3.3",

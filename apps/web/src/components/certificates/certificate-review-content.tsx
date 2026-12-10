@@ -40,7 +40,9 @@ import { pickI18nString } from '@/lib/i18n/pick-i18n'
 import { AppLink } from '@/components/ui/app-link'
 import { CroppedImage } from '@/components/ui/cropped-image'
 import { useCertificate } from '@/lib/api/use-certificates'
+import { InfoNotice } from '@/components/ui/info-notice'
 import { useSubmitReview } from '@/lib/api/use-reviews'
+import { useFormatDate } from '@/lib/hooks/use-format-date'
 import { RequiredAsterisk } from '@/components/ui/required-asterisk'
 import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
@@ -93,23 +95,22 @@ export function CertificateReviewContent({
     isSuccess,
     setIsSuccess,
   ] = useState(false)
+  // Демо-стенд отзыв не сохраняет — вместо «появится после модерации» говорим об этом.
+  const [
+    isDemoNotPersisted,
+    setIsDemoNotPersisted,
+  ] = useState(false)
 
   const certificateUrl = useMemo(() => `/${locale}/certificates/${publicId}`, [
     locale,
     publicId,
   ])
 
-  const formatActivationDate = (dateValue?: string | null) => {
-    if (!dateValue) {
-      return ''
-    }
-
-    return new Date(dateValue).toLocaleDateString(locale, {
-      day: '2-digit',
-      month: 'long',
-      year: 'numeric',
-    })
-  }
+  // Тот же формат, что на странице сертификата: «9 декабря 2026».
+  const formatLocalized = useFormatDate(locale)
+  const formatActivationDate = (dateValue?: string | null) => (
+    dateValue ? formatLocalized(dateValue, 'd MMMM yyyy') : ''
+  )
 
   const redeemedActivations = useMemo(() => {
     return (certificateQuery.data?.activations ?? []).filter((activation) => activation.status === 'redeemed')
@@ -165,7 +166,7 @@ export function CertificateReviewContent({
     const ratingValue = Number.parseInt(submitState.rating, 10)
 
     try {
-      await submitMutation.mutateAsync({
+      const result = await submitMutation.mutateAsync({
         certificate_public_id: publicId,
         activation_id: resolvedActivationId,
         author_name: submitState.authorName.trim(),
@@ -176,11 +177,12 @@ export function CertificateReviewContent({
 
       setIsConfirmOpen(false)
       setIsSuccess(true)
+      setIsDemoNotPersisted(Boolean(result.demo_not_persisted))
       setSubmitState(DEFAULT_SUBMIT_STATE)
       setSubmitErrors({})
 
       toast.success(t('successTitle'), {
-        description: t('successDescription'),
+        description: result.demo_not_persisted ? undefined : t('successDescription'),
       })
     } catch (error) {
       setIsConfirmOpen(false)
@@ -220,7 +222,11 @@ export function CertificateReviewContent({
         <CardContent>
           {isSuccess ? (
             <div className="space-y-4">
-              <p className="text-sm text-muted-foreground">{t('pendingHint')}</p>
+              {isDemoNotPersisted ? (
+                <InfoNotice variant="warning">{t('demoNotSavedHint')}</InfoNotice>
+              ) : (
+                <p className="text-sm text-muted-foreground">{t('pendingHint')}</p>
+              )}
               <Button asChild variant="outline">
                 <Link href={certificateUrl} title={tCertificate('title')}>
                   {t('backToCertificate')}

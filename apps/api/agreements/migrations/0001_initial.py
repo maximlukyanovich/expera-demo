@@ -55,7 +55,7 @@ class Migration(migrations.Migration):
                 ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
                 ('legal_name', models.CharField(default='Maxim Lukyanovich (Expera)', max_length=200, verbose_name='Юридическое имя')),
                 ('email', models.CharField(blank=True, default='partners@expera.ge', max_length=200, verbose_name='Email')),
-                ('phone', models.CharField(blank=True, default='+995 555 697 133', max_length=50, verbose_name='Телефон')),
+                ('phone', models.CharField(blank=True, default='', max_length=50, verbose_name='Телефон')),
                 ('signature', models.ImageField(blank=True, upload_to=agreements.models.operator_signature_upload_to, verbose_name='Графическая подпись')),
                 ('updated_at', models.DateTimeField(auto_now=True)),
             ],

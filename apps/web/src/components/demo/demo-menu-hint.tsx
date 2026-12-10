@@ -51,6 +51,13 @@ export function DemoMenuHint({
     // Цель — fixed-кнопка, и её место не должно уезжать из выреза.
     const root = document.documentElement
     const previousOverflow = root.style.overflow
+    const previousGutter = root.style.scrollbarGutter
+    // Без полосы прокрутки страница стала бы шире, и всё по центру съехало бы
+    // на половину её ширины. Место под полосу оставляем, только если она есть:
+    // на коротких страницах и с оверлейными полосами резервировать нечего.
+    if (window.innerWidth > root.clientWidth) {
+      root.style.scrollbarGutter = 'stable'
+    }
     root.style.overflow = 'hidden'
 
     const onKeyDown = (event: KeyboardEvent) => {
@@ -63,6 +70,7 @@ export function DemoMenuHint({
       window.removeEventListener('keydown', onKeyDown)
       resizeObserver.disconnect()
       root.style.overflow = previousOverflow
+      root.style.scrollbarGutter = previousGutter
     }
   }, [
     target,

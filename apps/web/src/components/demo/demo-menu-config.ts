@@ -35,6 +35,8 @@ type EntryConfig = EntrySource & {
   key: DemoItemKey
   hasDescription?: boolean
   hasHint?: boolean
+  /** Открывать в новой вкладке: страница для печати открывается рядом, текущая остаётся. */
+  newTab?: boolean
 }
 
 export type DemoMenuEntry = {
@@ -42,6 +44,7 @@ export type DemoMenuEntry = {
   href: string
   hasDescription: boolean
   hasHint: boolean
+  newTab: boolean
 }
 
 // Порядок групп и пунктов — порядок показа в меню. Кабинет партнёра по
@@ -146,12 +149,14 @@ const GROUPS: { key: DemoMenuGroupKey, entries: EntryConfig[] }[] = [
       {
         key: 'partnerPitch',
         href: '/print/partner-pitch',
-        hasDescription: true
+        hasDescription: true,
+        newTab: true
       },
       {
         key: 'howExperaWorks',
         href: '/print/how-expera-works',
-        hasDescription: true
+        hasDescription: true,
+        newTab: true
       },
     ],
   },
@@ -178,6 +183,7 @@ export function buildDemoMenuGroups(links: DemoLink[] | undefined) {
           href,
           hasDescription: entry.hasDescription ?? false,
           hasHint: entry.hasHint ?? false,
+          newTab: entry.newTab ?? false,
         }
       ]
     }),

@@ -26,8 +26,10 @@ export function DemoIntroDialog({
 
   return (
     <Dialog open={open} onOpenChange={(nextOpen) => !nextOpen && onClose()}>
-      <DialogContent className="sm:max-w-lg">
-        <DialogHeader>
+      {/* На мобильном примитив растягивает окно во всю ширину, а шапку центрирует,
+          тогда как тело — по левому краю: здесь отступы от краёв и одно выравнивание. */}
+      <DialogContent className="max-h-[calc(100svh-2rem)] w-[calc(100%-2rem)] overflow-y-auto rounded-lg sm:max-w-lg">
+        <DialogHeader className="pr-6 text-left">
           <DialogTitle>{t('title')}</DialogTitle>
           <DialogDescription>{t('lead')}</DialogDescription>
         </DialogHeader>

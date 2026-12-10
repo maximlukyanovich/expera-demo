@@ -826,6 +826,7 @@ export interface components {
             signed_at: string;
             signed_pdf_url: string;
             demo_pdf_base64?: string;
+            demo_pdf_filename?: string;
         };
         /**
          * @description * `signed` - signed
@@ -2098,6 +2099,13 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Только демо-стенд: отзыв принят, но не сохранён (`demo_not_persisted: true`) */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
             /** @description Отзыв отправлен */
             201: {
                 headers: {

@@ -95,3 +95,5 @@ class AgreementSignResponseSerializer(serializers.Serializer):
     # Только на демо-стенде (DEMO_MODE): подписание не сохраняется, поэтому
     # ссылки на PDF нет — сам документ приходит в ответе.
     demo_pdf_base64 = serializers.CharField(required=False)
+    # Имя для скачивания: у blob-ссылки своего имени нет, браузер подставил бы UUID.
+    demo_pdf_filename = serializers.CharField(required=False)

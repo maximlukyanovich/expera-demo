@@ -38,6 +38,11 @@ type Props = {
   onHintClose: () => void
 }
 
+// Корень и вьюпорт Radix — звенья flex-колонки: вьюпорт занимает ровно то место,
+// что оставили шапка и подвал, и прокручивает список до последней карточки.
+const SCROLL_AREA_FILL =
+  'flex min-h-0 flex-1 flex-col [&>[data-radix-scroll-area-viewport]]:h-auto [&>[data-radix-scroll-area-viewport]]:min-h-0 [&>[data-radix-scroll-area-viewport]]:flex-1'
+
 /**
  * Демо-меню: плавающая кнопка в левом нижнем углу (правый занят SupportFab).
  * Показывается на всех страницах, включая чекаут, сертификат и кабинет
@@ -110,15 +115,18 @@ export function DemoMenu({
             side="top"
             align="start"
             sideOffset={12}
-            className="flex max-h-[min(78vh,680px)] w-96 flex-col gap-3 bg-surface-muted p-0"
+            className="flex max-h-[min(78vh,680px)] w-96 flex-col gap-3 p-0"
           >
             <div className="px-4 pt-4">
               <p className="text-sm font-semibold text-foreground">{t('title')}</p>
               <p className="text-xs text-muted-foreground">{t('subtitle')}</p>
             </div>
-            {/* Потолок высоты — на вьюпорте: у Radix он h-full и без заданной высоты не прокручивает. */}
-            <ScrollArea className="min-h-0 flex-1 [&>[data-radix-scroll-area-viewport]]:max-h-[calc(min(78vh,680px)-11rem)]">
-              <div className="px-4">
+            {/* Высоту вьюпорта задаёт flex-цепочка (поповер → корень → вьюпорт), а не calc
+                с оценкой шапки и подвала: оценка расходится с переносами подзаголовка,
+                и низ последней карточки уходил под край. */}
+            <ScrollArea className={SCROLL_AREA_FILL}>
+              {/* pb-2: у последней карточки граница не уходит под край прокрутки. */}
+              <div className="px-4 pb-2">
                 <DemoMenuContent onNavigate={close} />
               </div>
             </ScrollArea>
@@ -135,8 +143,9 @@ export function DemoMenu({
                 {t('subtitle')}
               </DrawerDescription>
             </div>
-            <ScrollArea className="min-h-0 flex-1 [&>[data-radix-scroll-area-viewport]]:max-h-[calc(85vh-12rem)]">
-              <div className="px-4">
+            <ScrollArea className={SCROLL_AREA_FILL}>
+              {/* pb-2: у последней карточки граница не уходит под край прокрутки. */}
+              <div className="px-4 pb-2">
                 <DemoMenuContent onNavigate={close} />
               </div>
             </ScrollArea>

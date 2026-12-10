@@ -49,6 +49,7 @@ export function DemoMenuContent({ onNavigate }: Props) {
                 href={entry.href}
                 title={t(`items.${entry.key}.title`)}
                 description={entry.hasDescription ? t(`items.${entry.key}.description`) : undefined}
+                newTabLabel={entry.newTab ? t('newTab') : undefined}
                 hint={entry.hasHint ? t(`items.${entry.key}.hint`) : undefined}
                 hintLabel={t('hint')}
                 onNavigate={onNavigate}

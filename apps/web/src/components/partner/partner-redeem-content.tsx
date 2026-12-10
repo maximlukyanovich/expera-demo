@@ -12,6 +12,7 @@ import {
   AlertDescription,
   AlertTitle,
 } from '@/components/ui/alert'
+import { VariantSnapshotLine } from '@/components/catalog/variant-snapshot-line'
 import { AppLink } from '@/components/ui/app-link'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
@@ -157,12 +158,9 @@ export function PartnerRedeemContent({ locale }: Props) {
 
   return (
     <div className="space-y-6">
+      {/* Без CardHeader: заголовок и описание уже выводит Section страницы. */}
       <Card>
-        <CardHeader>
-          <CardTitle>{t('redeemPage.title')}</CardTitle>
-          <CardDescription>{t('redeemPage.description')}</CardDescription>
-        </CardHeader>
-        <CardContent className="space-y-4">
+        <CardContent className="space-y-4 pt-6">
           {/* Именно <form>: код — единственное поле, поэтому Enter в нём
               отправляет запрос нативно, без обработчика клавиш. */}
           <form className="space-y-4" onSubmit={handleLookup}>
@@ -210,6 +208,12 @@ export function PartnerRedeemContent({ locale }: Props) {
               <Badge variant="secondary">{t(`status.${lookupResult.status}`)}</Badge>
               <span className="text-muted-foreground">{t('redeemPage.city')}: {cityLabel}</span>
               <span className="text-muted-foreground">{t('redeemPage.price')}: {lookupResult.price_total} ₾</span>
+              {/* Формат из снапшота: партнёр должен видеть, какой вариант продан. */}
+              <VariantSnapshotLine
+                snapshot={lookupResult.variant_snapshot}
+                withPersonCount
+                className="text-muted-foreground"
+              />
             </div>
 
             <div className="flex flex-wrap items-center gap-3 rounded-md border border-border/70 bg-background/40 p-3">

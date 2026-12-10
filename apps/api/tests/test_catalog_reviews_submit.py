@@ -166,3 +166,54 @@ def test_review_submit_fails_when_review_for_activation_exists(client):
 
     assert response.status_code == 400
     assert "activation_id" in response.json()
+
+
+@pytest.mark.django_db
+def test_review_submit_in_demo_mode_is_not_persisted(client, settings):
+    # Демо-стенд: сценарий отзыва общий для всех посетителей — отзыв не сохраняется,
+    # иначе первый же закрывал бы форму остальным до ночного сброса.
+    settings.DEMO_MODE = True
+    city, _ = City.objects.get_or_create(slug="tbilisi", defaults={"title": "Tbilisi"})
+    experience = Experience.objects.create(
+        slug="spa-review-demo",
+        title="SPA review demo",
+        city=city,
+        price_gel=Decimal("120.00"),
+        is_active=True,
+        is_approved=True,
+    )
+    certificate = Certificate.objects.create(
+        initial_amount_gel=Decimal("200.00"),
+        balance_gel=Decimal("200.00"),
+        expires_at=timezone.now() + timedelta(days=365),
+        selected_experience=experience,
+    )
+    activate_response = client.post(
+        f"/api/certificates/{certificate.public_id}/activate/",
+        content_type="application/json",
+    )
+    assert activate_response.status_code == 201
+    activation = CertificateActivation.objects.get(id=activate_response.json()["id"])
+    activation.mark_redeemed()
+
+    payload = {
+        "certificate_public_id": str(certificate.public_id),
+        "activation_id": str(activation.id),
+        "author_name": "Demo visitor",
+        "rating": 5,
+        "comment": "Great",
+    }
+    for _ in range(2):
+        # Второй раз — тот же ответ: отзыва нет, форма остаётся открытой.
+        response = client.post("/api/catalog/reviews/submit/", data=payload, content_type="application/json")
+        assert response.status_code == 200
+        assert response.json() == {"success": True, "created": False, "demo_not_persisted": True}
+    assert not Review.objects.filter(activation=activation).exists()
+
+    # Валидация та же, что вне демо.
+    invalid = client.post(
+        "/api/catalog/reviews/submit/",
+        data={**payload, "rating": 9},
+        content_type="application/json",
+    )
+    assert invalid.status_code == 400

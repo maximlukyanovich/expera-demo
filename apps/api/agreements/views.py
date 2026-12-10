@@ -394,11 +394,18 @@ class PartnerAgreementSignAPIView(APIView):
             # снова видит черновик. Готовый PDF отдаём прямо в ответе, чтобы его
             # можно было скачать с подписанной в браузере страницы.
             log_agreement_event(agreement=agreement, action="sign", result="demo_not_persisted", request=request)
+            # Имя файла — как у сохранённого договора. Поля подписания ставим только
+            # на объект в памяти для pretty_pdf_filename; save() здесь не вызывается.
+            agreement.signed_company_name = data.get("company_name", "")
+            agreement.signed_partner_legal_name = signing_partner_legal_name
+            agreement.signed_partner_name = signing_partner_name
+            agreement.signed_at = now
             payload = {
                 "status": "signed",
                 "signed_at": now,
                 "signed_pdf_url": "",
                 "demo_pdf_base64": base64.b64encode(pdf_bytes).decode("ascii"),
+                "demo_pdf_filename": pretty_pdf_filename(agreement),
             }
             return Response(AgreementSignResponseSerializer(payload).data, status=200)
 

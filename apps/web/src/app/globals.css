@@ -163,7 +163,9 @@ body {
   --surface-muted: #131316;
   --surface-muted-foreground: #fafafa;
 
-  --popover: #0a0a0b;
+  /* Всплывающие слои (диалоги, шторки, поповеры, меню) — на ступень светлее
+     страницы: под затемнением фон #0a0a0b сливался в сплошной чёрный. */
+  --popover: #18181b;
   --popover-foreground: #fafafa;
 
   --card: #0c0c0e;

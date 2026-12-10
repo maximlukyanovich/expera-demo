@@ -3,11 +3,6 @@
 import { useState } from 'react'
 import { format } from 'date-fns'
 import {
-  enUS,
-  ka,
-  ru,
-} from 'date-fns/locale'
-import {
   CalendarIcon,
   ChevronDownIcon,
 } from 'lucide-react'
@@ -19,13 +14,8 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from '@/components/ui/popover'
+import { dateFnsLocale } from '@/lib/format-date'
 import { cn } from '@/lib/utils'
-
-function resolveDateLocale(locale: string) {
-  if (locale === 'en') return enUS
-  if (locale === 'ka') return ka
-  return ru
-}
 
 type Props = {
   value?: Date | null
@@ -57,7 +47,7 @@ export function DateTimePicker({
   hideTime = false,
   hideLabels = false,
 }: Props) {
-  const dateLocale = resolveDateLocale(locale)
+  const dateLocale = dateFnsLocale(locale)
   const [
     open,
     setOpen,

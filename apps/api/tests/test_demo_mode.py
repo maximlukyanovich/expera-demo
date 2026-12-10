@@ -15,9 +15,14 @@ from django.core.management import call_command
 from django.core.management.base import CommandError
 from django.urls import reverse
 
-from agreements.models import AgreementStatus, PartnerAgreement
+from agreements.models import AgreementStatus, OperatorProfile, PartnerAgreement
 from catalog.models import City, Experience
 from certificates.models import Certificate, CertificateActivation, PartnerAccessToken
+from demo.management.commands.seed_demo import (
+    DEMO_OPERATOR_PHONE,
+    DEMO_OPERATOR_SIGNATURE,
+    DEMO_PARTNER_SIGNATURE,
+)
 from demo.models import DemoLink, DemoLinkGroup
 from tests.test_agreements_flow import TINY_PNG_B64, _ensure_templates_and_operator
 
@@ -177,6 +182,9 @@ def test_demo_sign_returns_pdf_and_persists_nothing(client, demo_on):
     assert payload["status"] == "signed"
     assert payload["signed_pdf_url"] == ""
     assert base64.b64decode(payload["demo_pdf_base64"]).startswith(b"%PDF")
+    # Имя для скачивания — по образцу сохранённого договора, а не UUID blob-ссылки.
+    assert payload["demo_pdf_filename"].startswith("expera-agreement-acme-llc-acme-llc-")
+    assert payload["demo_pdf_filename"].endswith(".pdf")
 
     agreement.refresh_from_db()
     assert agreement.status == AgreementStatus.DRAFT
@@ -196,6 +204,7 @@ def test_sign_without_demo_mode_has_no_inline_pdf(client, demo_off):
     payload = _sign(client, raw).json()
 
     assert "demo_pdf_base64" not in payload
+    assert "demo_pdf_filename" not in payload
     agreement.refresh_from_db()
     assert agreement.status == AgreementStatus.SIGNED
 
@@ -237,6 +246,17 @@ def test_seed_demo_builds_scenarios_and_resets_on_rerun(client, demo_on, setting
     signed_token = links["agreement-signed"].path.rsplit("/", 1)[-1]
     assert PartnerAgreement.objects.get(token=draft_token).status == AgreementStatus.DRAFT
     assert PartnerAgreement.objects.get(token=signed_token).status == AgreementStatus.SIGNED
+    # Реальный номер оператора не должен попасть ни на сайт, ни в демо-договор.
+    assert OperatorProfile.get_solo().phone == DEMO_OPERATOR_PHONE
+    # Подпись платформы — демо-росчерк; поставлена до подписания, так что попала в его PDF.
+    operator = OperatorProfile.get_solo()
+    signature_name = operator.signature.name
+    with operator.signature.open("rb") as fh:
+        assert fh.read() == DEMO_OPERATOR_SIGNATURE.read_bytes()
+    assert operator.updated_at <= PartnerAgreement.objects.get(token=signed_token).signed_at
+    # Подпись партнёра — демо-росчерк «Partner» из ассетов, без изменений.
+    with PartnerAgreement.objects.get(token=signed_token).signature_image.open("rb") as fh:
+        assert fh.read() == DEMO_PARTNER_SIGNATURE.read_bytes()
 
     # Посетитель купил сертификат — повторный сид убирает его вместе со старыми сценариями.
     _purchase(client, slug=Experience.objects.filter(is_active=True).first().slug)
@@ -245,6 +265,8 @@ def test_seed_demo_builds_scenarios_and_resets_on_rerun(client, demo_on, setting
     assert Certificate.objects.count() == certificate_count
     assert PartnerAgreement.objects.count() == 2
     assert DemoLink.objects.count() == len(links)
+    # Ночной сброс не перезаливает подпись.
+    assert OperatorProfile.get_solo().signature.name == signature_name
 
 
 # --- fail-fast в settings -------------------------------------------------

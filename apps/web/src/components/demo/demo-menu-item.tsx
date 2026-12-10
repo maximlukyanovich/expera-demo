@@ -1,7 +1,7 @@
 'use client'
 
 import {
-  ChevronDown, ChevronRight
+  ChevronDown, ChevronRight, ExternalLink
 } from 'lucide-react'
 import {
   useId, useState
@@ -13,8 +13,8 @@ import { CollapseSection } from '@/components/ui/collapse-section'
 import { cn } from '@/lib/utils'
 
 /**
- * Карточка пункта меню: белая на сером фоне меню, с рамкой и шевроном — чтобы
- * пункт читался как переход. Общая для ссылок и кнопок-действий
+ * Карточка пункта меню: с рамкой и иконкой перехода (шеврон или ↗ для новой
+ * вкладки) — чтобы пункт читался как переход. Общая для ссылок и кнопок-действий
  * (DemoPartnerShortcut).
  */
 export const demoMenuCardClassName =
@@ -23,12 +23,16 @@ export const demoMenuCardClassName =
 type TextProps = {
   title: string
   description?: string
+  /** Пункт открывается в новой вкладке: вместо шеврона — иконка ↗. */
+  external?: boolean
 }
 
-/** Заголовок, описание и шеврон перехода внутри карточки пункта. */
+/** Заголовок, описание и иконка перехода внутри карточки пункта. */
 export function DemoMenuCardText({
-  title, description
+  title, description, external = false
 }: TextProps) {
+  const Icon = external ? ExternalLink : ChevronRight
+
   return (
     <span className="flex items-start gap-2">
       <span className="min-w-0 flex-1">
@@ -37,16 +41,21 @@ export function DemoMenuCardText({
           <span className="mt-0.5 block text-xs leading-snug text-muted-foreground">{description}</span>
         ) : null}
       </span>
-      <ChevronRight
+      <Icon
         aria-hidden="true"
-        className="mt-0.5 size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-brand"
+        className={cn(
+          'mt-0.5 size-4 shrink-0 text-muted-foreground transition-transform group-hover:text-brand',
+          external ? 'group-hover:-translate-y-0.5 group-hover:translate-x-0.5' : 'group-hover:translate-x-0.5'
+        )}
       />
     </span>
   )
 }
 
-type Props = TextProps & {
+type Props = Omit<TextProps, 'external'> & {
   href: string
+  /** Подпись для скринридера у пункта, открывающегося в новой вкладке; задана — пункт открывается в ней. */
+  newTabLabel?: string
   /** Пошаговая подсказка, раскрывается кнопкой внутри карточки. */
   hint?: string
   hintLabel: string
@@ -55,8 +64,9 @@ type Props = TextProps & {
 
 /** Пункт демо-меню: карточка-ссылка и, при необходимости, раскрываемая подсказка. */
 export function DemoMenuItem({
-  href, title, description, hint, hintLabel, onNavigate
+  href, title, description, newTabLabel, hint, hintLabel, onNavigate
 }: Props) {
+  const newTab = Boolean(newTabLabel)
   const hintId = useId()
   const [
     isHintOpen,
@@ -66,12 +76,17 @@ export function DemoMenuItem({
   return (
     <li className={demoMenuCardClassName}>
       {/* Ссылка растянута на всю карточку (after:inset-0); кнопка подсказки лежит поверх (z-10). */}
+      {/* Новая вкладка не уводит с текущей страницы, поэтому меню не закрываем —
+          как у ссылки на сайт разработчика. */}
       <Link
         href={href}
-        onClick={onNavigate}
+        target={newTab ? '_blank' : undefined}
+        rel={newTab ? 'noopener noreferrer' : undefined}
+        onClick={newTab ? undefined : onNavigate}
         className="block focus:outline-none after:absolute after:inset-0 after:rounded-[inherit]"
       >
-        <DemoMenuCardText title={title} description={description} />
+        <DemoMenuCardText title={title} description={description} external={newTab} />
+        {newTab ? <span className="sr-only"> ({newTabLabel})</span> : null}
       </Link>
       {hint ? (
         <>

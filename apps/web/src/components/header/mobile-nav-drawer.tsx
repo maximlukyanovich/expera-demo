@@ -53,7 +53,7 @@ export function MobileNavDrawer() {
         </Button>
       </DrawerTrigger>
 
-      <DrawerContent className="inset-y-0 right-0 h-full w-[84vw] max-w-sm rounded-l-lg border-l border-border bg-surface-muted">
+      <DrawerContent className="inset-y-0 right-0 h-full w-[84vw] max-w-sm rounded-l-lg border-l border-border">
         <div className="flex h-full flex-col">
           <DrawerHeader className="border-b border-border/60 px-4 py-4">
             <DrawerTitle>{tHeader('menu')}</DrawerTitle>

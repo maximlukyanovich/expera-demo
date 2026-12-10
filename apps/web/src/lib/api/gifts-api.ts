@@ -140,6 +140,8 @@ export type ReviewSubmitResponse = {
   success: boolean
   created: boolean
   review_id?: string
+  /** Только на демо-стенде: отзыв принят, но не сохранён. */
+  demo_not_persisted?: boolean
 }
 
 export type ExperienceListFilters = {

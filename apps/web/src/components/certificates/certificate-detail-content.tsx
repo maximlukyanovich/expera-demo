@@ -4,21 +4,12 @@ import Image from 'next/image'
 import { useTranslations } from 'next-intl'
 import Link from 'next/link'
 import {
-  format,
-  parseISO,
-} from 'date-fns'
-import {
   Share2,
   Copy,
   Info,
   AlertTriangle,
   CheckCircle2,
 } from 'lucide-react'
-import {
-  enUS,
-  ka,
-  ru,
-} from 'date-fns/locale'
 import {
   useEffect,
   useState,
@@ -37,6 +28,7 @@ import { useExperience } from '@/lib/api/use-catalog'
 import { shouldShowSkeleton } from '@/lib/api/hydration'
 import { ExperienceThumbnail } from '@/components/ui/experience-thumbnail'
 import { pickI18nString } from '@/lib/i18n/pick-i18n'
+import { useFormatDate } from '@/lib/hooks/use-format-date'
 import type { CertificateResponse } from '@/lib/api/gifts-api'
 import { CertificatePostActivationGuide } from '@/components/certificates/certificate-post-activation-guide'
 import { VariantSnapshotLine } from '@/components/catalog/variant-snapshot-line'
@@ -160,6 +152,8 @@ export function CertificateDetailContent({
   })
 
   const activateMutation = useActivateCertificate(publicId)
+  // Согласует время сервера и браузера, иначе гидратация расходится (useFormatDate).
+  const formatLocalized = useFormatDate(locale)
   const certificateData = certificateQuery.data ?? initialData
   const giftedSlug = certificateData?.gifted_experience?.slug
   const selectedSlug = certificateData?.selected_experience?.slug
@@ -312,21 +306,8 @@ export function CertificateDetailContent({
   // Сертификат ещё можно активировать (для нейтральной подсказки про срок).
   const canStillActivate =
     !isExpired && !isRefunded && !isDepleted && !isNotYetValid && !hasPendingActivation
-  const dateLocale = locale === 'en'
-    ? enUS
-    : locale === 'ka'
-      ? ka
-      : ru
-
-  const formatDate = (dateString: string) => {
-    const isDateOnly = /^\d{4}-\d{2}-\d{2}$/.test(dateString)
-    const parsed = isDateOnly ? parseISO(dateString) : new Date(dateString)
-    return format(parsed, 'd MMMM yyyy', { locale: dateLocale })
-  }
-
-  const formatDateTime = (dateString: string) => {
-    return format(new Date(dateString), 'd MMMM yyyy HH:mm', { locale: dateLocale })
-  }
+  const formatDate = (dateString: string) => formatLocalized(dateString, 'd MMMM yyyy')
+  const formatDateTime = (dateString: string) => formatLocalized(dateString, 'd MMMM yyyy HH:mm')
 
   const handleActivate = async () => {
     try {

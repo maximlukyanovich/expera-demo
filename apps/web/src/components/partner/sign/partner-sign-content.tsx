@@ -34,6 +34,7 @@ import { ApiError } from '@/lib/api/api-error'
 import {
   buildAgreementDownloadUrl,
   buildAgreementViewUrl,
+  getDemoSignedPdfFilename,
   getDemoSignedPdfUrl,
   useAgreement,
   useSignAgreement,
@@ -310,6 +311,8 @@ export function PartnerSignContent({
   const demoPdfUrl = getDemoSignedPdfUrl(data)
   const viewUrl = demoPdfUrl ?? buildAgreementViewUrl(token)
   const downloadUrl = demoPdfUrl ?? buildAgreementDownloadUrl(token)
+  // Пустой download у серверной ссылки: имя приходит в Content-Disposition.
+  const downloadName = getDemoSignedPdfFilename(demoPdfUrl) ?? ''
   const labels = SECONDARY_LABELS[viewLanguage]
 
   // Имя/компания для основного блока: после signing — финальные snapshot-значения,
@@ -494,7 +497,7 @@ export function PartnerSignContent({
                   </a>
                 </Button>
                 <Button asChild type="button" variant="outline" size="sm" className="gap-2">
-                  <a href={downloadUrl} download aria-label={t('signed.downloadBtn')}>
+                  <a href={downloadUrl} download={downloadName} aria-label={t('signed.downloadBtn')}>
                     <Download className="size-4" aria-hidden />
                     {t('signed.downloadBtn')}
                   </a>
@@ -513,7 +516,7 @@ export function PartnerSignContent({
                 </a>
               </Button>
               <Button asChild type="button" variant="outline" size="sm" className="gap-2">
-                <a href={downloadUrl} download aria-label={t('signed.downloadBtn')}>
+                <a href={downloadUrl} download={downloadName} aria-label={t('signed.downloadBtn')}>
                   <Download className="size-4" aria-hidden />
                   {t('signed.downloadBtn')}
                 </a>
